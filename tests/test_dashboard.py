@@ -1,5 +1,4 @@
-"""Dashboard tests in CSV-fallback mode: Hive is pointed at a closed port."""
-import os
+﻿"""Dashboard tests in CSV-fallback mode: Hive is pointed at a closed port."""
 import socket
 import sys
 from pathlib import Path
@@ -18,13 +17,16 @@ def _closed_port() -> int:
 
 
 CLOSED_PORT = _closed_port()
-os.environ["HIVE_PORT"] = str(CLOSED_PORT)
-os.environ["HIVE_HOST"] = "127.0.0.1"
 sys.path.insert(0, str(ROOT / "app"))
 
 from streamlit.testing.v1 import AppTest  # noqa: E402
 
 import data  # noqa: E402
+
+# Point only the dashboard's data module at the closed port (AppTest runs the app in this
+# process and reuses this module); the warehouse tests keep talking to the real HiveServer2.
+data.HIVE_HOST = "127.0.0.1"
+data.HIVE_PORT = CLOSED_PORT
 
 PAGES = ["Sales Overview", "Products and Stores", "Customers", "Optimization Benchmark"]
 
