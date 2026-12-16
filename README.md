@@ -6,6 +6,7 @@ ORC star schema → a partitioned and bucketed fact table, with a benchmark agai
 baseline, a data-quality report, 6 window-function analytics queries and a Streamlit dashboard.
 
 - **GitHub:** https://github.com/Dhruvkumar4818/retail-sales-dwh
+- **Website on GitHub Pages (runs in your browser, no server):** https://dhruvkumar4818.github.io/retail-sales-dwh/ (Streamlit + Pyodide via [stlite](https://github.com/whitphx/stlite), same `app/` code and `outputs/*.csv`; first load takes 20-60 s)
 - **Live dashboard (Streamlit Community Cloud, CSV snapshot):** https://retail-sales-dwh-ds4vo74jykhyarycmuuiou.streamlit.app (main file `app/dashboard.py`, Python 3.11, reads the committed `outputs/*.csv`)
 
 Tested on **Hive 3.1.3 on Windows 11** (Hadoop 3.2.4 jars, JDK 8, Python 3.11), no Docker,
