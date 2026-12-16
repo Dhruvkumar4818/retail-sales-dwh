@@ -26,7 +26,7 @@ BASE_CSS = """
   background: rgba(12,16,32,0.72); backdrop-filter: blur(14px);
   border-right: 1px solid var(--glass-brd);
 }
-.orbs { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.orbs { position: fixed; inset: 0; pointer-events: none; z-index: -1; overflow: hidden; }  /* behind the content of the container it is injected into */
 .orb { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .45;
        animation: float 18s ease-in-out infinite alternate; }
 .orb.o1 { width: 360px; height: 360px; left: -80px; top: 15%; background: #2f6fe0; }

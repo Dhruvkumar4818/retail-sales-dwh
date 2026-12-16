@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Retail Sales DWH · Hive 3.1.3 dashboard</title>
+  <meta name="description" content="Hive-based retail sales data warehouse with partitioning and bucketing: Streamlit dashboard running in the browser (stlite)." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css" />
+  <style>
+    html, body { margin: 0; background: #0b1020; color: #e8ecf6; font-family: "Segoe UI", Inter, sans-serif; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; text-align: center;
+               background: radial-gradient(900px 600px at 15% 0%, #1f2a52 0%, transparent 60%),
+                           linear-gradient(160deg, #0b1020 0%, #141a2e 50%, #0d1326 100%); z-index: 0; }
+    #loading h1 { font-size: 1.6rem; margin: 0 0 .4rem; }
+    #loading p { color: #9aa3b8; margin: .2rem 0; }
+    .spin { width: 38px; height: 38px; margin: 18px auto 0; border-radius: 50%;
+            border: 3px solid rgba(255,255,255,.15); border-top-color: #338ced; animation: s 1s linear infinite; }
+    @keyframes s { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
+    html, body, #root { height: 100%; }
+    #loading { z-index: 10; }
+  </style>
+</head>
+<body>
+  <div id="loading" aria-live="polite">
+    <div>
+      <h1>Retail Sales DWH dashboard</h1>
+      <p>Starting Python in your browser (Pyodide + Streamlit via stlite)…</p>
+      <p>The first visit downloads the runtime and can take 20–60 seconds.</p>
+      <div class="spin"></div>
+      <p style="margin-top:18px"><a style="color:#8fb8ff" href="https://github.com/Dhruvkumar4818/retail-sales-dwh">Source on GitHub</a></p>
+    </div>
+  </div>
+  <div id="root"></div>
+  <script type="module">
+    import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
+
+    // Same app as Streamlit Cloud: app/*.py read the committed CSV snapshot in outputs/.
+    const files = {};
+    for (const f of ["app/dashboard.py", "app/data.py", "app/theme.py"]) files[f] = { url: "./" + f };
+    for (const name of ["q1_sales_trend", "q2_top_products", "q3_store_region", "q4_rfm",
+                        "q5_discount_impact", "q6_running_total", "benchmark", "dq_report",
+                        "warehouse_summary"]) {
+      files[`outputs/${name}.csv`] = { url: `./outputs/${name}.csv` };
+    }
+
+    mount(
+      {
+        requirements: ["plotly"],
+        entrypoint: "app/dashboard.py",
+        files,
+        streamlitConfig: {
+          "theme.base": "dark",
+          "theme.primaryColor": "#338ced",
+          "theme.backgroundColor": "#0b1020",
+          "theme.secondaryBackgroundColor": "#141a2e",
+          "theme.textColor": "#e8ecf6",
+          "client.toolbarMode": "viewer",
+        },
+      },
+      document.getElementById("root"),
+    );
+
+    // Remove the loading screen as soon as the Streamlit app has rendered.
+    const obs = new MutationObserver(() => {
+      if (document.querySelector('.hero, [data-testid="stException"]')) {
+        document.getElementById("loading")?.remove();
+        obs.disconnect();
+      }
+    });
+    obs.observe(document.body, { childList: true, subtree: true });
+  </script>
+</body>
+</html>

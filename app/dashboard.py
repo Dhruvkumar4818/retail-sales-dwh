@@ -56,9 +56,10 @@ def headroom(fig: go.Figure, values, axis: str = "x", factor: float = 1.18) -> N
 
 
 def chart(fig: go.Figure, height: int = 380) -> None:
-    fig.update_layout(height=height, legend_title_text="")
+    fig.update_layout(height=height, legend_title_text="",
+                      paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
     # theme=None: keep our transparent "glass" template instead of Streamlit's chart theme
-    st.plotly_chart(fig, use_container_width=True, theme=None, config={"displayModeBar": False})
+    st.plotly_chart(fig, width="stretch", theme=None, config={"displayModeBar": False})
 
 
 def apply_filters(df: pd.DataFrame, f: dict, year_col: str = "year") -> pd.DataFrame:
@@ -255,7 +256,7 @@ def page_customers(f: dict, mode: str) -> None:
         st.markdown("**Top 15 customers by monetary value**")
         cols = ["customer_id", "country", "region", "recency_days", "frequency", "monetary",
                 "rfm_code", "rfm_segment"]
-        st.dataframe(r.nlargest(15, "monetary")[cols], hide_index=True, use_container_width=True,
+        st.dataframe(r.nlargest(15, "monetary")[cols], hide_index=True, width="stretch",
                      column_config={"monetary": st.column_config.NumberColumn("monetary (£)", format="%.2f")})
 
 
@@ -306,7 +307,7 @@ def page_benchmark(f: dict, mode: str) -> None:  # noqa: ARG001 - filters do not
             summary["fewer bytes"] = 1 - wide["input_mb_optimized"] / wide["input_mb_flat"]
         st.markdown("**Summary**")
         pct = st.column_config.NumberColumn(format="percent")
-        st.dataframe(summary, hide_index=True, use_container_width=True,
+        st.dataframe(summary, hide_index=True, width="stretch",
                      column_config={"fewer rows": pct, "fewer bytes": pct,
                                     "speed-up": st.column_config.NumberColumn(format="%.2f×")})
         for _, row in bench.iterrows():
@@ -320,7 +321,7 @@ def page_benchmark(f: dict, mode: str) -> None:  # noqa: ARG001 - filters do not
     with left.container(border=True):
         dq, _ = get("dq_report", mode)
         st.markdown("**Data-quality report** (`dq_report`)")
-        st.dataframe(dq, hide_index=True, use_container_width=True)
+        st.dataframe(dq, hide_index=True, width="stretch")
         gates = dq[dq["severity"] == "GATE"]
         ok = (gates["status"] == "PASS").all()
         st.markdown(f'<span class="badge">{"✅ all" if ok else "❌ not all"} {len(gates)} '
@@ -328,7 +329,7 @@ def page_benchmark(f: dict, mode: str) -> None:  # noqa: ARG001 - filters do not
     with right.container(border=True):
         summary = data.read_csv("warehouse_summary")
         st.markdown("**Warehouse row counts**")
-        st.dataframe(summary, hide_index=True, use_container_width=True)
+        st.dataframe(summary, hide_index=True, width="stretch")
 
 
 RENDER = dict(zip(PAGES, [page_overview, page_products, page_customers, page_benchmark]))

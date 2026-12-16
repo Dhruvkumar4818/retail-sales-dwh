@@ -9,6 +9,7 @@ from __future__ import annotations
 import os
 import re
 import socket
+import sys
 from decimal import Decimal
 from pathlib import Path
 
@@ -37,10 +38,12 @@ EXTRA_SQL = {
 
 
 def hive_reachable(timeout: float = 0.8) -> bool:
+    if sys.platform == "emscripten":  # running in the browser (stlite / GitHub Pages)
+        return False
     try:
         with socket.create_connection((HIVE_HOST, HIVE_PORT), timeout=timeout):
             return True
-    except OSError:
+    except Exception:  # noqa: BLE001 - any failure means "use the CSV snapshot"
         return False
 
 
