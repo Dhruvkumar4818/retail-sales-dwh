@@ -1,0 +1,1201 @@
+year,month,year_month,region,category,revenue,running_revenue,mom_change,moving_avg_3m
+2009,12,2009-12,Northern Europe,Bags & Storage,147.15,147.15,,147.15
+2010,1,2010-01,Northern Europe,Bags & Storage,565.57,565.57,418.42,356.36
+2010,2,2010-02,Northern Europe,Bags & Storage,3741.24,4306.81,3175.67,1484.65
+2010,3,2010-03,Northern Europe,Bags & Storage,227.90,4534.71,-3513.34,1511.57
+2010,4,2010-04,Northern Europe,Bags & Storage,4239.70,8774.41,4011.80,2736.28
+2010,5,2010-05,Northern Europe,Bags & Storage,720.90,9495.31,-3518.80,1729.50
+2010,6,2010-06,Northern Europe,Bags & Storage,948.44,10443.75,227.54,1969.68
+2010,7,2010-07,Northern Europe,Bags & Storage,1341.82,11785.57,393.38,1003.72
+2010,8,2010-08,Northern Europe,Bags & Storage,1143.51,12929.08,-198.31,1144.59
+2010,9,2010-09,Northern Europe,Bags & Storage,1351.51,14280.59,208.00,1278.95
+2010,10,2010-10,Northern Europe,Bags & Storage,2664.08,16944.67,1312.57,1719.70
+2010,11,2010-11,Northern Europe,Bags & Storage,1626.19,18570.86,-1037.89,1880.59
+2010,12,2010-12,Northern Europe,Bags & Storage,3528.37,22099.23,1902.18,2606.21
+2011,1,2011-01,Northern Europe,Bags & Storage,1084.44,1084.44,-2443.93,2079.67
+2011,2,2011-02,Northern Europe,Bags & Storage,221.20,1305.64,-863.24,1611.34
+2011,3,2011-03,Northern Europe,Bags & Storage,1484.09,2789.73,1262.89,929.91
+2011,4,2011-04,Northern Europe,Bags & Storage,226.30,3016.03,-1257.79,643.86
+2011,5,2011-05,Northern Europe,Bags & Storage,663.80,3679.83,437.50,791.40
+2011,6,2011-06,Northern Europe,Bags & Storage,1799.91,5479.74,1136.11,896.67
+2011,7,2011-07,Northern Europe,Bags & Storage,1894.39,7374.13,94.48,1452.70
+2011,8,2011-08,Northern Europe,Bags & Storage,859.10,8233.23,-1035.29,1517.80
+2011,9,2011-09,Northern Europe,Bags & Storage,4004.40,12237.63,3145.30,2252.63
+2011,10,2011-10,Northern Europe,Bags & Storage,1282.91,13520.54,-2721.49,2048.80
+2011,11,2011-11,Northern Europe,Bags & Storage,2266.47,15787.01,983.56,2517.93
+2011,12,2011-12,Northern Europe,Bags & Storage,724.08,16511.09,-1542.39,1424.49
+2009,12,2009-12,Northern Europe,Christmas & Seasonal,15.00,15.00,,15.00
+2010,2,2010-02,Northern Europe,Christmas & Seasonal,1332.00,1332.00,1317.00,673.50
+2010,6,2010-06,Northern Europe,Christmas & Seasonal,17.70,1349.70,-1314.30,454.90
+2010,8,2010-08,Northern Europe,Christmas & Seasonal,207.72,1557.42,190.02,519.14
+2010,9,2010-09,Northern Europe,Christmas & Seasonal,472.80,2030.22,265.08,232.74
+2010,10,2010-10,Northern Europe,Christmas & Seasonal,1057.07,3087.29,584.27,579.20
+2010,11,2010-11,Northern Europe,Christmas & Seasonal,2261.74,5349.03,1204.67,1263.87
+2010,12,2010-12,Northern Europe,Christmas & Seasonal,273.80,5622.83,-1987.94,1197.54
+2011,3,2011-03,Northern Europe,Christmas & Seasonal,24.90,24.90,-248.90,853.48
+2011,6,2011-06,Northern Europe,Christmas & Seasonal,41.40,66.30,16.50,113.37
+2011,7,2011-07,Northern Europe,Christmas & Seasonal,490.90,557.20,449.50,185.73
+2011,8,2011-08,Northern Europe,Christmas & Seasonal,52.70,609.90,-438.20,195.00
+2011,9,2011-09,Northern Europe,Christmas & Seasonal,286.20,896.10,233.50,276.60
+2011,10,2011-10,Northern Europe,Christmas & Seasonal,730.16,1626.26,443.96,356.35
+2011,11,2011-11,Northern Europe,Christmas & Seasonal,552.05,2178.31,-178.11,522.80
+2011,12,2011-12,Northern Europe,Christmas & Seasonal,13.28,2191.59,-538.77,431.83
+2010,2,2010-02,Northern Europe,Garden & Outdoor,288.00,288.00,,288.00
+2010,3,2010-03,Northern Europe,Garden & Outdoor,192.40,480.40,-95.60,240.20
+2010,4,2010-04,Northern Europe,Garden & Outdoor,53.40,533.80,-139.00,177.93
+2010,5,2010-05,Northern Europe,Garden & Outdoor,37.65,571.45,-15.75,94.48
+2010,6,2010-06,Northern Europe,Garden & Outdoor,167.00,738.45,129.35,86.02
+2010,7,2010-07,Northern Europe,Garden & Outdoor,211.25,949.70,44.25,138.63
+2010,9,2010-09,Northern Europe,Garden & Outdoor,251.70,1201.40,40.45,209.98
+2010,10,2010-10,Northern Europe,Garden & Outdoor,12.50,1213.90,-239.20,158.48
+2010,11,2010-11,Northern Europe,Garden & Outdoor,339.81,1553.71,327.31,201.34
+2010,12,2010-12,Northern Europe,Garden & Outdoor,345.96,1899.67,6.15,232.76
+2011,3,2011-03,Northern Europe,Garden & Outdoor,511.00,511.00,165.04,398.92
+2011,4,2011-04,Northern Europe,Garden & Outdoor,42.55,553.55,-468.45,299.84
+2011,6,2011-06,Northern Europe,Garden & Outdoor,270.92,824.47,228.37,274.82
+2011,8,2011-08,Northern Europe,Garden & Outdoor,125.47,949.94,-145.45,146.31
+2011,9,2011-09,Northern Europe,Garden & Outdoor,185.00,1134.94,59.53,193.80
+2011,10,2011-10,Northern Europe,Garden & Outdoor,124.50,1259.44,-60.50,144.99
+2011,11,2011-11,Northern Europe,Garden & Outdoor,6.00,1265.44,-118.50,105.17
+2009,12,2009-12,Northern Europe,Gifts & Other,69.54,69.54,,69.54
+2010,1,2010-01,Northern Europe,Gifts & Other,2536.98,2536.98,2467.44,1303.26
+2010,2,2010-02,Northern Europe,Gifts & Other,6006.58,8543.56,3469.60,2871.03
+2010,3,2010-03,Northern Europe,Gifts & Other,111.45,8655.01,-5895.13,2885.00
+2010,4,2010-04,Northern Europe,Gifts & Other,3533.48,12188.49,3422.03,3217.17
+2010,5,2010-05,Northern Europe,Gifts & Other,623.70,12812.19,-2909.78,1422.88
+2010,6,2010-06,Northern Europe,Gifts & Other,367.70,13179.89,-256.00,1508.29
+2010,7,2010-07,Northern Europe,Gifts & Other,836.17,14016.06,468.47,609.19
+2010,8,2010-08,Northern Europe,Gifts & Other,779.70,14795.76,-56.47,661.19
+2010,9,2010-09,Northern Europe,Gifts & Other,1334.44,16130.20,554.74,983.44
+2010,10,2010-10,Northern Europe,Gifts & Other,940.06,17070.26,-394.38,1018.07
+2010,11,2010-11,Northern Europe,Gifts & Other,975.56,18045.82,35.50,1083.35
+2010,12,2010-12,Northern Europe,Gifts & Other,1186.76,19232.58,211.20,1034.13
+2011,1,2011-01,Northern Europe,Gifts & Other,595.82,595.82,-590.94,919.38
+2011,2,2011-02,Northern Europe,Gifts & Other,349.95,945.77,-245.87,710.84
+2011,3,2011-03,Northern Europe,Gifts & Other,1985.05,2930.82,1635.10,976.94
+2011,4,2011-04,Northern Europe,Gifts & Other,651.40,3582.22,-1333.65,995.47
+2011,5,2011-05,Northern Europe,Gifts & Other,830.64,4412.86,179.24,1155.70
+2011,6,2011-06,Northern Europe,Gifts & Other,1516.32,5929.18,685.68,999.45
+2011,7,2011-07,Northern Europe,Gifts & Other,794.53,6723.71,-721.79,1047.16
+2011,8,2011-08,Northern Europe,Gifts & Other,695.47,7419.18,-99.06,1002.11
+2011,9,2011-09,Northern Europe,Gifts & Other,1892.12,9311.30,1196.65,1127.37
+2011,10,2011-10,Northern Europe,Gifts & Other,1183.05,10494.35,-709.07,1256.88
+2011,11,2011-11,Northern Europe,Gifts & Other,1398.09,11892.44,215.04,1491.09
+2011,12,2011-12,Northern Europe,Gifts & Other,620.42,12512.86,-777.67,1067.19
+2009,12,2009-12,Northern Europe,Home Decor,17.00,17.00,,17.00
+2010,1,2010-01,Northern Europe,Home Decor,68.10,68.10,51.10,42.55
+2010,2,2010-02,Northern Europe,Home Decor,57.54,125.64,-10.56,47.55
+2010,3,2010-03,Northern Europe,Home Decor,451.40,577.04,393.86,192.35
+2010,4,2010-04,Northern Europe,Home Decor,264.90,841.94,-186.50,257.95
+2010,5,2010-05,Northern Europe,Home Decor,100.60,942.54,-164.30,272.30
+2010,6,2010-06,Northern Europe,Home Decor,540.30,1482.84,439.70,301.93
+2010,7,2010-07,Northern Europe,Home Decor,93.90,1576.74,-446.40,244.93
+2010,8,2010-08,Northern Europe,Home Decor,505.44,2082.18,411.54,379.88
+2010,9,2010-09,Northern Europe,Home Decor,772.22,2854.40,266.78,457.19
+2010,10,2010-10,Northern Europe,Home Decor,253.80,3108.20,-518.42,510.49
+2010,11,2010-11,Northern Europe,Home Decor,1257.54,4365.74,1003.74,761.19
+2010,12,2010-12,Northern Europe,Home Decor,1133.16,5498.90,-124.38,881.50
+2011,1,2011-01,Northern Europe,Home Decor,172.64,172.64,-960.52,854.45
+2011,2,2011-02,Northern Europe,Home Decor,98.40,271.04,-74.24,468.07
+2011,3,2011-03,Northern Europe,Home Decor,1031.30,1302.34,932.90,434.11
+2011,5,2011-05,Northern Europe,Home Decor,75.60,1377.94,-955.70,401.77
+2011,6,2011-06,Northern Europe,Home Decor,1330.57,2708.51,1254.97,812.49
+2011,7,2011-07,Northern Europe,Home Decor,249.00,2957.51,-1081.57,551.72
+2011,8,2011-08,Northern Europe,Home Decor,285.06,3242.57,36.06,621.54
+2011,9,2011-09,Northern Europe,Home Decor,2411.20,5653.77,2126.14,981.75
+2011,10,2011-10,Northern Europe,Home Decor,933.19,6586.96,-1478.01,1209.82
+2011,11,2011-11,Northern Europe,Home Decor,2016.77,8603.73,1083.58,1787.05
+2011,12,2011-12,Northern Europe,Home Decor,728.52,9332.25,-1288.25,1226.16
+2010,1,2010-01,Northern Europe,Jewellery & Fashion,144.30,144.30,,144.30
+2010,4,2010-04,Northern Europe,Jewellery & Fashion,72.30,216.60,-72.00,108.30
+2010,5,2010-05,Northern Europe,Jewellery & Fashion,66.15,282.75,-6.15,94.25
+2010,6,2010-06,Northern Europe,Jewellery & Fashion,51.60,334.35,-14.55,63.35
+2010,7,2010-07,Northern Europe,Jewellery & Fashion,181.05,515.40,129.45,99.60
+2010,8,2010-08,Northern Europe,Jewellery & Fashion,72.20,587.60,-108.85,101.62
+2010,9,2010-09,Northern Europe,Jewellery & Fashion,19.50,607.10,-52.70,90.92
+2010,10,2010-10,Northern Europe,Jewellery & Fashion,123.00,730.10,103.50,71.57
+2010,11,2010-11,Northern Europe,Jewellery & Fashion,142.50,872.60,19.50,95.00
+2010,12,2010-12,Northern Europe,Jewellery & Fashion,19.50,892.10,-123.00,95.00
+2011,3,2011-03,Northern Europe,Jewellery & Fashion,96.00,96.00,76.50,86.00
+2011,4,2011-04,Northern Europe,Jewellery & Fashion,17.70,113.70,-78.30,44.40
+2011,6,2011-06,Northern Europe,Jewellery & Fashion,92.90,206.60,75.20,68.87
+2011,7,2011-07,Northern Europe,Jewellery & Fashion,186.24,392.84,93.34,98.95
+2011,9,2011-09,Northern Europe,Jewellery & Fashion,429.12,821.96,242.88,236.09
+2011,10,2011-10,Northern Europe,Jewellery & Fashion,566.50,1388.46,137.38,393.95
+2009,12,2009-12,Northern Europe,Kitchen & Dining,593.53,593.53,,593.53
+2010,1,2010-01,Northern Europe,Kitchen & Dining,2282.68,2282.68,1689.15,1438.11
+2010,2,2010-02,Northern Europe,Kitchen & Dining,11131.22,13413.90,8848.54,4669.14
+2010,3,2010-03,Northern Europe,Kitchen & Dining,7249.18,20663.08,-3882.04,6887.69
+2010,4,2010-04,Northern Europe,Kitchen & Dining,4207.75,24870.83,-3041.43,7529.38
+2010,5,2010-05,Northern Europe,Kitchen & Dining,2129.67,27000.50,-2078.08,4528.87
+2010,6,2010-06,Northern Europe,Kitchen & Dining,861.69,27862.19,-1267.98,2399.70
+2010,7,2010-07,Northern Europe,Kitchen & Dining,1916.79,29778.98,1055.10,1636.05
+2010,8,2010-08,Northern Europe,Kitchen & Dining,824.87,30603.85,-1091.92,1201.12
+2010,9,2010-09,Northern Europe,Kitchen & Dining,1364.25,31968.10,539.38,1368.64
+2010,10,2010-10,Northern Europe,Kitchen & Dining,1305.28,33273.38,-58.97,1164.80
+2010,11,2010-11,Northern Europe,Kitchen & Dining,3644.25,36917.63,2338.97,2104.59
+2010,12,2010-12,Northern Europe,Kitchen & Dining,3100.66,40018.29,-543.59,2683.40
+2011,1,2011-01,Northern Europe,Kitchen & Dining,1338.03,1338.03,-1762.63,2694.31
+2011,2,2011-02,Northern Europe,Kitchen & Dining,426.11,1764.14,-911.92,1621.60
+2011,3,2011-03,Northern Europe,Kitchen & Dining,4625.42,6389.56,4199.31,2129.85
+2011,4,2011-04,Northern Europe,Kitchen & Dining,1384.10,7773.66,-3241.32,2145.21
+2011,5,2011-05,Northern Europe,Kitchen & Dining,777.90,8551.56,-606.20,2262.47
+2011,6,2011-06,Northern Europe,Kitchen & Dining,2995.90,11547.46,2218.00,1719.30
+2011,7,2011-07,Northern Europe,Kitchen & Dining,5513.73,17061.19,2517.83,3095.84
+2011,8,2011-08,Northern Europe,Kitchen & Dining,1365.64,18426.83,-4148.09,3291.76
+2011,9,2011-09,Northern Europe,Kitchen & Dining,6536.47,24963.30,5170.83,4471.95
+2011,10,2011-10,Northern Europe,Kitchen & Dining,5914.06,30877.36,-622.41,4605.39
+2011,11,2011-11,Northern Europe,Kitchen & Dining,4743.62,35620.98,-1170.44,5731.38
+2011,12,2011-12,Northern Europe,Kitchen & Dining,1929.18,37550.16,-2814.44,4195.62
+2009,12,2009-12,Northern Europe,Lighting & Candles,1558.83,1558.83,,1558.83
+2010,1,2010-01,Northern Europe,Lighting & Candles,1344.40,1344.40,-214.43,1451.62
+2010,2,2010-02,Northern Europe,Lighting & Candles,19.80,1364.20,-1324.60,974.34
+2010,3,2010-03,Northern Europe,Lighting & Candles,404.10,1768.30,384.30,589.43
+2010,4,2010-04,Northern Europe,Lighting & Candles,552.60,2320.90,148.50,325.50
+2010,6,2010-06,Northern Europe,Lighting & Candles,172.80,2493.70,-379.80,376.50
+2010,7,2010-07,Northern Europe,Lighting & Candles,33.30,2527.00,-139.50,252.90
+2010,8,2010-08,Northern Europe,Lighting & Candles,616.80,3143.80,583.50,274.30
+2010,9,2010-09,Northern Europe,Lighting & Candles,181.80,3325.60,-435.00,277.30
+2010,10,2010-10,Northern Europe,Lighting & Candles,488.10,3813.70,306.30,428.90
+2010,11,2010-11,Northern Europe,Lighting & Candles,540.40,4354.10,52.30,403.43
+2010,12,2010-12,Northern Europe,Lighting & Candles,299.40,4653.50,-241.00,442.63
+2011,1,2011-01,Northern Europe,Lighting & Candles,206.04,206.04,-93.36,348.61
+2011,2,2011-02,Northern Europe,Lighting & Candles,94.00,300.04,-112.04,199.81
+2011,3,2011-03,Northern Europe,Lighting & Candles,923.60,1223.64,829.60,407.88
+2011,4,2011-04,Northern Europe,Lighting & Candles,101.20,1324.84,-822.40,372.93
+2011,5,2011-05,Northern Europe,Lighting & Candles,8.50,1333.34,-92.70,344.43
+2011,6,2011-06,Northern Europe,Lighting & Candles,564.64,1897.98,556.14,224.78
+2011,7,2011-07,Northern Europe,Lighting & Candles,34.68,1932.66,-529.96,202.61
+2011,8,2011-08,Northern Europe,Lighting & Candles,312.67,2245.33,277.99,304.00
+2011,9,2011-09,Northern Europe,Lighting & Candles,650.88,2896.21,338.21,332.74
+2011,10,2011-10,Northern Europe,Lighting & Candles,715.54,3611.75,64.66,559.70
+2011,11,2011-11,Northern Europe,Lighting & Candles,1133.55,4745.30,418.01,833.32
+2011,12,2011-12,Northern Europe,Lighting & Candles,280.80,5026.10,-852.75,709.96
+2009,12,2009-12,Northern Europe,Stationery & Wrap,84.30,84.30,,84.30
+2010,1,2010-01,Northern Europe,Stationery & Wrap,3189.80,3189.80,3105.50,1637.05
+2010,2,2010-02,Northern Europe,Stationery & Wrap,3909.60,7099.40,719.80,2394.57
+2010,3,2010-03,Northern Europe,Stationery & Wrap,157.98,7257.38,-3751.62,2419.13
+2010,4,2010-04,Northern Europe,Stationery & Wrap,1737.60,8994.98,1579.62,1935.06
+2010,5,2010-05,Northern Europe,Stationery & Wrap,680.10,9675.08,-1057.50,858.56
+2010,6,2010-06,Northern Europe,Stationery & Wrap,453.78,10128.86,-226.32,957.16
+2010,7,2010-07,Northern Europe,Stationery & Wrap,606.32,10735.18,152.54,580.07
+2010,8,2010-08,Northern Europe,Stationery & Wrap,508.28,11243.46,-98.04,522.79
+2010,9,2010-09,Northern Europe,Stationery & Wrap,556.98,11800.44,48.70,557.19
+2010,10,2010-10,Northern Europe,Stationery & Wrap,2911.20,14711.64,2354.22,1325.49
+2010,11,2010-11,Northern Europe,Stationery & Wrap,349.64,15061.28,-2561.56,1272.61
+2010,12,2010-12,Northern Europe,Stationery & Wrap,869.16,15930.44,519.52,1376.67
+2011,1,2011-01,Northern Europe,Stationery & Wrap,574.08,574.08,-295.08,597.63
+2011,2,2011-02,Northern Europe,Stationery & Wrap,69.90,643.98,-504.18,504.38
+2011,3,2011-03,Northern Europe,Stationery & Wrap,1444.46,2088.44,1374.56,696.15
+2011,4,2011-04,Northern Europe,Stationery & Wrap,214.02,2302.46,-1230.44,576.13
+2011,5,2011-05,Northern Europe,Stationery & Wrap,765.24,3067.70,551.22,807.91
+2011,6,2011-06,Northern Europe,Stationery & Wrap,176.76,3244.46,-588.48,385.34
+2011,7,2011-07,Northern Europe,Stationery & Wrap,763.46,4007.92,586.70,568.49
+2011,8,2011-08,Northern Europe,Stationery & Wrap,636.64,4644.56,-126.82,525.62
+2011,9,2011-09,Northern Europe,Stationery & Wrap,730.52,5375.08,93.88,710.21
+2011,10,2011-10,Northern Europe,Stationery & Wrap,2193.10,7568.18,1462.58,1186.75
+2011,11,2011-11,Northern Europe,Stationery & Wrap,517.00,8085.18,-1676.10,1146.87
+2011,12,2011-12,Northern Europe,Stationery & Wrap,135.90,8221.08,-381.10,948.67
+2010,1,2010-01,Northern Europe,Toys & Games,59.10,59.10,,59.10
+2010,2,2010-02,Northern Europe,Toys & Games,1486.50,1545.60,1427.40,772.80
+2010,3,2010-03,Northern Europe,Toys & Games,134.95,1680.55,-1351.55,560.18
+2010,4,2010-04,Northern Europe,Toys & Games,3129.84,4810.39,2994.89,1583.76
+2010,5,2010-05,Northern Europe,Toys & Games,35.10,4845.49,-3094.74,1099.96
+2010,6,2010-06,Northern Europe,Toys & Games,450.94,5296.43,415.84,1205.29
+2010,7,2010-07,Northern Europe,Toys & Games,268.30,5564.73,-182.64,251.45
+2010,8,2010-08,Northern Europe,Toys & Games,359.85,5924.58,91.55,359.70
+2010,9,2010-09,Northern Europe,Toys & Games,76.98,6001.56,-282.87,235.04
+2010,10,2010-10,Northern Europe,Toys & Games,1035.14,7036.70,958.16,490.66
+2010,11,2010-11,Northern Europe,Toys & Games,887.93,7924.63,-147.21,666.68
+2010,12,2010-12,Northern Europe,Toys & Games,1027.80,8952.43,139.87,983.62
+2011,1,2011-01,Northern Europe,Toys & Games,559.68,559.68,-468.12,825.14
+2011,2,2011-02,Northern Europe,Toys & Games,329.22,888.90,-230.46,638.90
+2011,3,2011-03,Northern Europe,Toys & Games,1744.38,2633.28,1415.16,877.76
+2011,4,2011-04,Northern Europe,Toys & Games,17.00,2650.28,-1727.38,696.87
+2011,6,2011-06,Northern Europe,Toys & Games,808.77,3459.05,791.77,856.72
+2011,7,2011-07,Northern Europe,Toys & Games,330.20,3789.25,-478.57,385.32
+2011,8,2011-08,Northern Europe,Toys & Games,199.98,3989.23,-130.22,446.32
+2011,9,2011-09,Northern Europe,Toys & Games,1205.85,5195.08,1005.87,578.68
+2011,10,2011-10,Northern Europe,Toys & Games,180.08,5375.16,-1025.77,528.64
+2011,11,2011-11,Northern Europe,Toys & Games,651.99,6027.15,471.91,679.31
+2009,12,2009-12,Rest of World,Bags & Storage,97.96,97.96,,97.96
+2010,1,2010-01,Rest of World,Bags & Storage,296.55,296.55,198.59,197.26
+2010,2,2010-02,Rest of World,Bags & Storage,701.83,998.38,405.28,365.45
+2010,3,2010-03,Rest of World,Bags & Storage,348.70,1347.08,-353.13,449.03
+2010,4,2010-04,Rest of World,Bags & Storage,812.55,2159.63,463.85,621.03
+2010,5,2010-05,Rest of World,Bags & Storage,498.35,2657.98,-314.20,553.20
+2010,6,2010-06,Rest of World,Bags & Storage,3027.40,5685.38,2529.05,1446.10
+2010,7,2010-07,Rest of World,Bags & Storage,737.40,6422.78,-2290.00,1421.05
+2010,8,2010-08,Rest of World,Bags & Storage,216.19,6638.97,-521.21,1327.00
+2010,9,2010-09,Rest of World,Bags & Storage,1695.97,8334.94,1479.78,883.19
+2010,10,2010-10,Rest of World,Bags & Storage,782.14,9117.08,-913.83,898.10
+2010,11,2010-11,Rest of World,Bags & Storage,2501.74,11618.82,1719.60,1659.95
+2010,12,2010-12,Rest of World,Bags & Storage,4618.84,16237.66,2117.10,2634.24
+2011,1,2011-01,Rest of World,Bags & Storage,2130.52,2130.52,-2488.32,3083.70
+2011,2,2011-02,Rest of World,Bags & Storage,4310.92,6441.44,2180.40,3686.76
+2011,3,2011-03,Rest of World,Bags & Storage,3171.96,9613.40,-1138.96,3204.47
+2011,4,2011-04,Rest of World,Bags & Storage,2084.68,11698.08,-1087.28,3189.19
+2011,5,2011-05,Rest of World,Bags & Storage,2651.29,14349.37,566.61,2635.98
+2011,6,2011-06,Rest of World,Bags & Storage,5794.33,20143.70,3143.04,3510.10
+2011,7,2011-07,Rest of World,Bags & Storage,3068.91,23212.61,-2725.42,3838.18
+2011,8,2011-08,Rest of World,Bags & Storage,8027.57,31240.18,4958.66,5630.27
+2011,9,2011-09,Rest of World,Bags & Storage,1490.09,32730.27,-6537.48,4195.52
+2011,10,2011-10,Rest of World,Bags & Storage,1356.64,34086.91,-133.45,3624.77
+2011,11,2011-11,Rest of World,Bags & Storage,1665.50,35752.41,308.86,1504.08
+2011,12,2011-12,Rest of World,Bags & Storage,102.16,35854.57,-1563.34,1041.43
+2009,12,2009-12,Rest of World,Christmas & Seasonal,9.90,9.90,,9.90
+2010,1,2010-01,Rest of World,Christmas & Seasonal,37.20,37.20,27.30,23.55
+2010,2,2010-02,Rest of World,Christmas & Seasonal,414.60,451.80,377.40,153.90
+2010,3,2010-03,Rest of World,Christmas & Seasonal,19.80,471.60,-394.80,157.20
+2010,4,2010-04,Rest of World,Christmas & Seasonal,53.10,524.70,33.30,162.50
+2010,5,2010-05,Rest of World,Christmas & Seasonal,48.15,572.85,-4.95,40.35
+2010,6,2010-06,Rest of World,Christmas & Seasonal,106.20,679.05,58.05,69.15
+2010,8,2010-08,Rest of World,Christmas & Seasonal,411.70,1090.75,305.50,188.68
+2010,9,2010-09,Rest of World,Christmas & Seasonal,369.05,1459.80,-42.65,295.65
+2010,10,2010-10,Rest of World,Christmas & Seasonal,616.76,2076.56,247.71,465.84
+2010,11,2010-11,Rest of World,Christmas & Seasonal,342.98,2419.54,-273.78,442.93
+2010,12,2010-12,Rest of World,Christmas & Seasonal,410.80,2830.34,67.82,456.85
+2011,1,2011-01,Rest of World,Christmas & Seasonal,585.78,585.78,174.98,446.52
+2011,2,2011-02,Rest of World,Christmas & Seasonal,483.00,1068.78,-102.78,493.19
+2011,3,2011-03,Rest of World,Christmas & Seasonal,23.40,1092.18,-459.60,364.06
+2011,5,2011-05,Rest of World,Christmas & Seasonal,9.90,1102.08,-13.50,172.10
+2011,6,2011-06,Rest of World,Christmas & Seasonal,126.60,1228.68,116.70,53.30
+2011,7,2011-07,Rest of World,Christmas & Seasonal,1349.24,2577.92,1222.64,495.25
+2011,8,2011-08,Rest of World,Christmas & Seasonal,6619.61,9197.53,5270.37,2698.48
+2011,9,2011-09,Rest of World,Christmas & Seasonal,317.20,9514.73,-6302.41,2762.02
+2011,10,2011-10,Rest of World,Christmas & Seasonal,344.38,9859.11,27.18,2427.06
+2011,11,2011-11,Rest of World,Christmas & Seasonal,1051.04,10910.15,706.66,570.87
+2011,12,2011-12,Rest of World,Christmas & Seasonal,20.80,10930.95,-1030.24,472.07
+2009,12,2009-12,Rest of World,Garden & Outdoor,15.85,15.85,,15.85
+2010,1,2010-01,Rest of World,Garden & Outdoor,72.80,72.80,56.95,44.33
+2010,2,2010-02,Rest of World,Garden & Outdoor,268.35,341.15,195.55,119.00
+2010,4,2010-04,Rest of World,Garden & Outdoor,154.00,495.15,-114.35,165.05
+2010,5,2010-05,Rest of World,Garden & Outdoor,52.80,547.95,-101.20,158.38
+2010,6,2010-06,Rest of World,Garden & Outdoor,47.40,595.35,-5.40,84.73
+2010,7,2010-07,Rest of World,Garden & Outdoor,16.80,612.15,-30.60,39.00
+2010,8,2010-08,Rest of World,Garden & Outdoor,64.80,676.95,48.00,43.00
+2010,9,2010-09,Rest of World,Garden & Outdoor,100.89,777.84,36.09,60.83
+2010,10,2010-10,Rest of World,Garden & Outdoor,46.35,824.19,-54.54,70.68
+2010,11,2010-11,Rest of World,Garden & Outdoor,507.64,1331.83,461.29,218.29
+2010,12,2010-12,Rest of World,Garden & Outdoor,71.40,1403.23,-436.24,208.46
+2011,1,2011-01,Rest of World,Garden & Outdoor,249.50,249.50,178.10,276.18
+2011,2,2011-02,Rest of World,Garden & Outdoor,70.35,319.85,-179.15,130.42
+2011,3,2011-03,Rest of World,Garden & Outdoor,30.52,350.37,-39.83,116.79
+2011,4,2011-04,Rest of World,Garden & Outdoor,125.20,475.57,94.68,75.36
+2011,5,2011-05,Rest of World,Garden & Outdoor,822.49,1298.06,697.29,326.07
+2011,6,2011-06,Rest of World,Garden & Outdoor,180.00,1478.06,-642.49,375.90
+2011,7,2011-07,Rest of World,Garden & Outdoor,334.31,1812.37,154.31,445.60
+2011,8,2011-08,Rest of World,Garden & Outdoor,142.38,1954.75,-191.93,218.90
+2011,9,2011-09,Rest of World,Garden & Outdoor,115.20,2069.95,-27.18,197.30
+2011,10,2011-10,Rest of World,Garden & Outdoor,310.30,2380.25,195.10,189.29
+2009,12,2009-12,Rest of World,Gifts & Other,136.56,136.56,,136.56
+2010,1,2010-01,Rest of World,Gifts & Other,826.19,826.19,689.63,481.38
+2010,2,2010-02,Rest of World,Gifts & Other,582.70,1408.89,-243.49,515.15
+2010,3,2010-03,Rest of World,Gifts & Other,970.80,2379.69,388.10,793.23
+2010,4,2010-04,Rest of World,Gifts & Other,423.15,2802.84,-547.65,658.88
+2010,5,2010-05,Rest of World,Gifts & Other,141.07,2943.91,-282.08,511.67
+2010,6,2010-06,Rest of World,Gifts & Other,809.96,3753.87,668.89,458.06
+2010,7,2010-07,Rest of World,Gifts & Other,1255.90,5009.77,445.94,735.64
+2010,8,2010-08,Rest of World,Gifts & Other,481.65,5491.42,-774.25,849.17
+2010,9,2010-09,Rest of World,Gifts & Other,1188.20,6679.62,706.55,975.25
+2010,10,2010-10,Rest of World,Gifts & Other,1061.68,7741.30,-126.52,910.51
+2010,11,2010-11,Rest of World,Gifts & Other,1753.73,9495.03,692.05,1334.54
+2010,12,2010-12,Rest of World,Gifts & Other,567.17,10062.20,-1186.56,1127.53
+2011,1,2011-01,Rest of World,Gifts & Other,1744.45,1744.45,1177.28,1355.12
+2011,2,2011-02,Rest of World,Gifts & Other,1867.36,3611.81,122.91,1392.99
+2011,3,2011-03,Rest of World,Gifts & Other,765.22,4377.03,-1102.14,1459.01
+2011,4,2011-04,Rest of World,Gifts & Other,1711.89,6088.92,946.67,1448.16
+2011,5,2011-05,Rest of World,Gifts & Other,2792.44,8881.36,1080.55,1756.52
+2011,6,2011-06,Rest of World,Gifts & Other,2892.28,11773.64,99.84,2465.54
+2011,7,2011-07,Rest of World,Gifts & Other,2050.35,13823.99,-841.93,2578.36
+2011,8,2011-08,Rest of World,Gifts & Other,2249.42,16073.41,199.07,2397.35
+2011,9,2011-09,Rest of World,Gifts & Other,1560.53,17633.94,-688.89,1953.43
+2011,10,2011-10,Rest of World,Gifts & Other,1417.79,19051.73,-142.74,1742.58
+2011,11,2011-11,Rest of World,Gifts & Other,1339.36,20391.09,-78.43,1439.23
+2011,12,2011-12,Rest of World,Gifts & Other,104.88,20495.97,-1234.48,954.01
+2009,12,2009-12,Rest of World,Home Decor,33.95,33.95,,33.95
+2010,1,2010-01,Rest of World,Home Decor,149.80,149.80,115.85,91.88
+2010,2,2010-02,Rest of World,Home Decor,810.23,960.03,660.43,331.33
+2010,3,2010-03,Rest of World,Home Decor,154.34,1114.37,-655.89,371.46
+2010,4,2010-04,Rest of World,Home Decor,224.60,1338.97,70.26,396.39
+2010,5,2010-05,Rest of World,Home Decor,110.00,1448.97,-114.60,162.98
+2010,6,2010-06,Rest of World,Home Decor,262.28,1711.25,152.28,198.96
+2010,7,2010-07,Rest of World,Home Decor,559.62,2270.87,297.34,310.63
+2010,8,2010-08,Rest of World,Home Decor,802.98,3073.85,243.36,541.63
+2010,9,2010-09,Rest of World,Home Decor,545.83,3619.68,-257.15,636.14
+2010,10,2010-10,Rest of World,Home Decor,379.08,3998.76,-166.75,575.96
+2010,11,2010-11,Rest of World,Home Decor,1304.38,5303.14,925.30,743.10
+2010,12,2010-12,Rest of World,Home Decor,245.10,5548.24,-1059.28,642.85
+2011,1,2011-01,Rest of World,Home Decor,1316.48,1316.48,1071.38,955.32
+2011,2,2011-02,Rest of World,Home Decor,853.64,2170.12,-462.84,805.07
+2011,3,2011-03,Rest of World,Home Decor,96.05,2266.17,-757.59,755.39
+2011,4,2011-04,Rest of World,Home Decor,1177.28,3443.45,1081.23,708.99
+2011,5,2011-05,Rest of World,Home Decor,2200.35,5643.80,1023.07,1157.89
+2011,6,2011-06,Rest of World,Home Decor,920.33,6564.13,-1280.02,1432.65
+2011,7,2011-07,Rest of World,Home Decor,1786.01,8350.14,865.68,1635.56
+2011,8,2011-08,Rest of World,Home Decor,348.04,8698.18,-1437.97,1018.13
+2011,9,2011-09,Rest of World,Home Decor,236.69,8934.87,-111.35,790.25
+2011,10,2011-10,Rest of World,Home Decor,6164.99,15099.86,5928.30,2249.91
+2011,11,2011-11,Rest of World,Home Decor,730.14,15830.00,-5434.85,2377.27
+2009,12,2009-12,Rest of World,Jewellery & Fashion,17.70,17.70,,17.70
+2010,1,2010-01,Rest of World,Jewellery & Fashion,39.75,39.75,22.05,28.73
+2010,2,2010-02,Rest of World,Jewellery & Fashion,30.23,69.98,-9.52,29.23
+2010,4,2010-04,Rest of World,Jewellery & Fashion,58.50,128.48,28.27,42.83
+2010,5,2010-05,Rest of World,Jewellery & Fashion,35.70,164.18,-22.80,41.48
+2010,6,2010-06,Rest of World,Jewellery & Fashion,191.16,355.34,155.46,95.12
+2010,7,2010-07,Rest of World,Jewellery & Fashion,185.00,540.34,-6.16,137.29
+2010,8,2010-08,Rest of World,Jewellery & Fashion,40.26,580.60,-144.74,138.81
+2010,9,2010-09,Rest of World,Jewellery & Fashion,21.36,601.96,-18.90,82.21
+2010,10,2010-10,Rest of World,Jewellery & Fashion,62.95,664.91,41.59,41.52
+2010,11,2010-11,Rest of World,Jewellery & Fashion,65.70,730.61,2.75,50.00
+2010,12,2010-12,Rest of World,Jewellery & Fashion,53.55,784.16,-12.15,60.73
+2011,1,2011-01,Rest of World,Jewellery & Fashion,256.20,256.20,202.65,125.15
+2011,3,2011-03,Rest of World,Jewellery & Fashion,17.70,273.90,-238.50,109.15
+2011,4,2011-04,Rest of World,Jewellery & Fashion,71.70,345.60,54.00,115.20
+2011,5,2011-05,Rest of World,Jewellery & Fashion,324.45,670.05,252.75,137.95
+2011,7,2011-07,Rest of World,Jewellery & Fashion,205.84,875.89,-118.61,200.66
+2011,8,2011-08,Rest of World,Jewellery & Fashion,19.50,895.39,-186.34,183.26
+2011,9,2011-09,Rest of World,Jewellery & Fashion,55.32,950.71,35.82,93.55
+2011,10,2011-10,Rest of World,Jewellery & Fashion,148.75,1099.46,93.43,74.52
+2009,12,2009-12,Rest of World,Kitchen & Dining,124.55,124.55,,124.55
+2010,1,2010-01,Rest of World,Kitchen & Dining,1149.95,1149.95,1025.40,637.25
+2010,2,2010-02,Rest of World,Kitchen & Dining,1187.72,2337.67,37.77,820.74
+2010,3,2010-03,Rest of World,Kitchen & Dining,1563.43,3901.10,375.71,1300.37
+2010,4,2010-04,Rest of World,Kitchen & Dining,2047.51,5948.61,484.08,1599.55
+2010,5,2010-05,Rest of World,Kitchen & Dining,537.34,6485.95,-1510.17,1382.76
+2010,6,2010-06,Rest of World,Kitchen & Dining,1379.06,7865.01,841.72,1321.30
+2010,7,2010-07,Rest of World,Kitchen & Dining,3520.80,11385.81,2141.74,1812.40
+2010,8,2010-08,Rest of World,Kitchen & Dining,363.86,11749.67,-3156.94,1754.57
+2010,9,2010-09,Rest of World,Kitchen & Dining,2898.50,14648.17,2534.64,2261.05
+2010,10,2010-10,Rest of World,Kitchen & Dining,2735.11,17383.28,-163.39,1999.16
+2010,11,2010-11,Rest of World,Kitchen & Dining,10630.15,28013.43,7895.04,5421.25
+2010,12,2010-12,Rest of World,Kitchen & Dining,806.60,28820.03,-9823.55,4723.95
+2011,1,2011-01,Rest of World,Kitchen & Dining,5597.35,5597.35,4790.75,5678.03
+2011,2,2011-02,Rest of World,Kitchen & Dining,9463.83,15061.18,3866.48,5289.26
+2011,3,2011-03,Rest of World,Kitchen & Dining,8533.70,23594.88,-930.13,7864.96
+2011,4,2011-04,Rest of World,Kitchen & Dining,4956.99,28551.87,-3576.71,7651.51
+2011,5,2011-05,Rest of World,Kitchen & Dining,6203.10,34754.97,1246.11,6564.60
+2011,6,2011-06,Rest of World,Kitchen & Dining,12041.15,46796.12,5838.05,7733.75
+2011,7,2011-07,Rest of World,Kitchen & Dining,5115.26,51911.38,-6925.89,7786.50
+2011,8,2011-08,Rest of World,Kitchen & Dining,7190.02,59101.40,2074.76,8115.48
+2011,9,2011-09,Rest of World,Kitchen & Dining,958.80,60060.20,-6231.22,4421.36
+2011,10,2011-10,Rest of World,Kitchen & Dining,6161.36,66221.56,5202.56,4770.06
+2011,11,2011-11,Rest of World,Kitchen & Dining,2358.63,68580.19,-3802.73,3159.60
+2011,12,2011-12,Rest of World,Kitchen & Dining,463.36,69043.55,-1895.27,2994.45
+2009,12,2009-12,Rest of World,Lighting & Candles,44.81,44.81,,44.81
+2010,1,2010-01,Rest of World,Lighting & Candles,283.25,283.25,238.44,164.03
+2010,2,2010-02,Rest of World,Lighting & Candles,249.80,533.05,-33.45,192.62
+2010,3,2010-03,Rest of World,Lighting & Candles,220.50,753.55,-29.30,251.18
+2010,4,2010-04,Rest of World,Lighting & Candles,143.92,897.47,-76.58,204.74
+2010,5,2010-05,Rest of World,Lighting & Candles,440.90,1338.37,296.98,268.44
+2010,6,2010-06,Rest of World,Lighting & Candles,774.00,2112.37,333.10,452.94
+2010,7,2010-07,Rest of World,Lighting & Candles,375.60,2487.97,-398.40,530.17
+2010,8,2010-08,Rest of World,Lighting & Candles,306.35,2794.32,-69.25,485.32
+2010,9,2010-09,Rest of World,Lighting & Candles,564.44,3358.76,258.09,415.46
+2010,10,2010-10,Rest of World,Lighting & Candles,324.65,3683.41,-239.79,398.48
+2010,11,2010-11,Rest of World,Lighting & Candles,1843.15,5526.56,1518.50,910.75
+2010,12,2010-12,Rest of World,Lighting & Candles,205.74,5732.30,-1637.41,791.18
+2011,1,2011-01,Rest of World,Lighting & Candles,239.70,239.70,33.96,762.86
+2011,2,2011-02,Rest of World,Lighting & Candles,864.60,1104.30,624.90,436.68
+2011,3,2011-03,Rest of World,Lighting & Candles,459.50,1563.80,-405.10,521.27
+2011,4,2011-04,Rest of World,Lighting & Candles,343.40,1907.20,-116.10,555.83
+2011,5,2011-05,Rest of World,Lighting & Candles,951.61,2858.81,608.21,584.84
+2011,6,2011-06,Rest of World,Lighting & Candles,1654.12,4512.93,702.51,983.04
+2011,7,2011-07,Rest of World,Lighting & Candles,723.46,5236.39,-930.66,1109.73
+2011,8,2011-08,Rest of World,Lighting & Candles,1750.34,6986.73,1026.88,1375.97
+2011,9,2011-09,Rest of World,Lighting & Candles,168.22,7154.95,-1582.12,880.67
+2011,10,2011-10,Rest of World,Lighting & Candles,2773.90,9928.85,2605.68,1564.15
+2011,11,2011-11,Rest of World,Lighting & Candles,8040.60,17969.45,5266.70,3660.91
+2009,12,2009-12,Rest of World,Stationery & Wrap,303.57,303.57,,303.57
+2010,1,2010-01,Rest of World,Stationery & Wrap,388.15,388.15,84.58,345.86
+2010,2,2010-02,Rest of World,Stationery & Wrap,472.10,860.25,83.95,387.94
+2010,3,2010-03,Rest of World,Stationery & Wrap,183.48,1043.73,-288.62,347.91
+2010,4,2010-04,Rest of World,Stationery & Wrap,35.40,1079.13,-148.08,230.33
+2010,5,2010-05,Rest of World,Stationery & Wrap,218.76,1297.89,183.36,145.88
+2010,6,2010-06,Rest of World,Stationery & Wrap,1379.40,2677.29,1160.64,544.52
+2010,7,2010-07,Rest of World,Stationery & Wrap,916.36,3593.65,-463.04,838.17
+2010,8,2010-08,Rest of World,Stationery & Wrap,58.07,3651.72,-858.29,784.61
+2010,9,2010-09,Rest of World,Stationery & Wrap,562.17,4213.89,504.10,512.20
+2010,10,2010-10,Rest of World,Stationery & Wrap,1078.43,5292.32,516.26,566.22
+2010,11,2010-11,Rest of World,Stationery & Wrap,1830.01,7122.33,751.58,1156.87
+2010,12,2010-12,Rest of World,Stationery & Wrap,921.60,8043.93,-908.41,1276.68
+2011,1,2011-01,Rest of World,Stationery & Wrap,1255.14,1255.14,333.54,1335.58
+2011,2,2011-02,Rest of World,Stationery & Wrap,2378.68,3633.82,1123.54,1518.47
+2011,3,2011-03,Rest of World,Stationery & Wrap,929.52,4563.34,-1449.16,1521.11
+2011,4,2011-04,Rest of World,Stationery & Wrap,688.77,5252.11,-240.75,1332.32
+2011,5,2011-05,Rest of World,Stationery & Wrap,1179.60,6431.71,490.83,932.63
+2011,6,2011-06,Rest of World,Stationery & Wrap,3116.20,9547.91,1936.60,1661.52
+2011,7,2011-07,Rest of World,Stationery & Wrap,1267.87,10815.78,-1848.33,1854.56
+2011,8,2011-08,Rest of World,Stationery & Wrap,1598.52,12414.30,330.65,1994.20
+2011,9,2011-09,Rest of World,Stationery & Wrap,351.87,12766.17,-1246.65,1072.75
+2011,10,2011-10,Rest of World,Stationery & Wrap,3794.16,16560.33,3442.29,1914.85
+2011,11,2011-11,Rest of World,Stationery & Wrap,724.76,17285.09,-3069.40,1623.60
+2011,12,2011-12,Rest of World,Stationery & Wrap,144.12,17429.21,-580.64,1554.35
+2009,12,2009-12,Rest of World,Toys & Games,3.95,3.95,,3.95
+2010,1,2010-01,Rest of World,Toys & Games,79.00,79.00,75.05,41.48
+2010,2,2010-02,Rest of World,Toys & Games,195.20,274.20,116.20,92.72
+2010,3,2010-03,Rest of World,Toys & Games,82.20,356.40,-113.00,118.80
+2010,4,2010-04,Rest of World,Toys & Games,420.30,776.70,338.10,232.57
+2010,5,2010-05,Rest of World,Toys & Games,231.90,1008.60,-188.40,244.80
+2010,6,2010-06,Rest of World,Toys & Games,534.44,1543.04,302.54,395.55
+2010,7,2010-07,Rest of World,Toys & Games,268.75,1811.79,-265.69,345.03
+2010,8,2010-08,Rest of World,Toys & Games,126.40,1938.19,-142.35,309.86
+2010,9,2010-09,Rest of World,Toys & Games,514.29,2452.48,387.89,303.15
+2010,10,2010-10,Rest of World,Toys & Games,656.55,3109.03,142.26,432.41
+2010,11,2010-11,Rest of World,Toys & Games,2448.51,5557.54,1791.96,1206.45
+2010,12,2010-12,Rest of World,Toys & Games,975.36,6532.90,-1473.15,1360.14
+2011,1,2011-01,Rest of World,Toys & Games,2000.34,2000.34,1024.98,1808.07
+2011,2,2011-02,Rest of World,Toys & Games,1998.11,3998.45,-2.23,1657.94
+2011,3,2011-03,Rest of World,Toys & Games,3385.86,7384.31,1387.75,2461.44
+2011,4,2011-04,Rest of World,Toys & Games,1405.22,8789.53,-1980.64,2263.06
+2011,5,2011-05,Rest of World,Toys & Games,1959.30,10748.83,554.08,2250.13
+2011,6,2011-06,Rest of World,Toys & Games,2046.00,12794.83,86.70,1803.51
+2011,7,2011-07,Rest of World,Toys & Games,934.35,13729.18,-1111.65,1646.55
+2011,8,2011-08,Rest of World,Toys & Games,2654.15,16383.33,1719.80,1878.17
+2011,9,2011-09,Rest of World,Toys & Games,1648.46,18031.79,-1005.69,1745.65
+2011,10,2011-10,Rest of World,Toys & Games,1805.77,19837.56,157.31,2036.13
+2011,11,2011-11,Rest of World,Toys & Games,758.52,20596.08,-1047.25,1404.25
+2011,12,2011-12,Rest of World,Toys & Games,49.92,20646.00,-708.60,871.40
+2009,12,2009-12,Southern & Eastern Europe,Bags & Storage,2361.06,2361.06,,2361.06
+2010,1,2010-01,Southern & Eastern Europe,Bags & Storage,281.25,281.25,-2079.81,1321.16
+2010,2,2010-02,Southern & Eastern Europe,Bags & Storage,296.80,578.05,15.55,979.70
+2010,3,2010-03,Southern & Eastern Europe,Bags & Storage,1582.53,2160.58,1285.73,720.19
+2010,4,2010-04,Southern & Eastern Europe,Bags & Storage,619.85,2780.43,-962.68,833.06
+2010,5,2010-05,Southern & Eastern Europe,Bags & Storage,904.31,3684.74,284.46,1035.56
+2010,6,2010-06,Southern & Eastern Europe,Bags & Storage,1586.35,5271.09,682.04,1036.84
+2010,7,2010-07,Southern & Eastern Europe,Bags & Storage,274.15,5545.24,-1312.20,921.60
+2010,8,2010-08,Southern & Eastern Europe,Bags & Storage,367.94,5913.18,93.79,742.81
+2010,9,2010-09,Southern & Eastern Europe,Bags & Storage,2435.87,8349.05,2067.93,1025.99
+2010,10,2010-10,Southern & Eastern Europe,Bags & Storage,2339.71,10688.76,-96.16,1714.51
+2010,11,2010-11,Southern & Eastern Europe,Bags & Storage,1847.22,12535.98,-492.49,2207.60
+2010,12,2010-12,Southern & Eastern Europe,Bags & Storage,865.97,13401.95,-981.25,1684.30
+2011,1,2011-01,Southern & Eastern Europe,Bags & Storage,1908.27,1908.27,1042.30,1540.49
+2011,2,2011-02,Southern & Eastern Europe,Bags & Storage,1328.98,3237.25,-579.29,1367.74
+2011,3,2011-03,Southern & Eastern Europe,Bags & Storage,2125.45,5362.70,796.47,1787.57
+2011,4,2011-04,Southern & Eastern Europe,Bags & Storage,890.60,6253.30,-1234.85,1448.34
+2011,5,2011-05,Southern & Eastern Europe,Bags & Storage,1517.81,7771.11,627.21,1511.29
+2011,6,2011-06,Southern & Eastern Europe,Bags & Storage,1285.73,9056.84,-232.08,1231.38
+2011,7,2011-07,Southern & Eastern Europe,Bags & Storage,1390.66,10447.50,104.93,1398.07
+2011,8,2011-08,Southern & Eastern Europe,Bags & Storage,1230.42,11677.92,-160.24,1302.27
+2011,9,2011-09,Southern & Eastern Europe,Bags & Storage,947.21,12625.13,-283.21,1189.43
+2011,10,2011-10,Southern & Eastern Europe,Bags & Storage,4440.93,17066.06,3493.72,2206.19
+2011,11,2011-11,Southern & Eastern Europe,Bags & Storage,1670.06,18736.12,-2770.87,2352.73
+2011,12,2011-12,Southern & Eastern Europe,Bags & Storage,367.85,19103.97,-1302.21,2159.61
+2009,12,2009-12,Southern & Eastern Europe,Christmas & Seasonal,157.38,157.38,,157.38
+2010,1,2010-01,Southern & Eastern Europe,Christmas & Seasonal,299.84,299.84,142.46,228.61
+2010,2,2010-02,Southern & Eastern Europe,Christmas & Seasonal,35.30,335.14,-264.54,164.17
+2010,5,2010-05,Southern & Eastern Europe,Christmas & Seasonal,20.40,355.54,-14.90,118.51
+2010,8,2010-08,Southern & Eastern Europe,Christmas & Seasonal,427.25,782.79,406.85,160.98
+2010,9,2010-09,Southern & Eastern Europe,Christmas & Seasonal,42.39,825.18,-384.86,163.35
+2010,10,2010-10,Southern & Eastern Europe,Christmas & Seasonal,1272.85,2098.03,1230.46,580.83
+2010,11,2010-11,Southern & Eastern Europe,Christmas & Seasonal,527.77,2625.80,-745.08,614.34
+2010,12,2010-12,Southern & Eastern Europe,Christmas & Seasonal,100.40,2726.20,-427.37,633.67
+2011,1,2011-01,Southern & Eastern Europe,Christmas & Seasonal,42.45,42.45,-57.95,223.54
+2011,2,2011-02,Southern & Eastern Europe,Christmas & Seasonal,120.00,162.45,77.55,87.62
+2011,3,2011-03,Southern & Eastern Europe,Christmas & Seasonal,192.00,354.45,72.00,118.15
+2011,4,2011-04,Southern & Eastern Europe,Christmas & Seasonal,61.20,415.65,-130.80,124.40
+2011,5,2011-05,Southern & Eastern Europe,Christmas & Seasonal,30.60,446.25,-30.60,94.60
+2011,7,2011-07,Southern & Eastern Europe,Christmas & Seasonal,105.00,551.25,74.40,65.60
+2011,8,2011-08,Southern & Eastern Europe,Christmas & Seasonal,127.94,679.19,22.94,87.85
+2011,9,2011-09,Southern & Eastern Europe,Christmas & Seasonal,369.06,1048.25,241.12,200.67
+2011,10,2011-10,Southern & Eastern Europe,Christmas & Seasonal,1954.64,3002.89,1585.58,817.21
+2011,11,2011-11,Southern & Eastern Europe,Christmas & Seasonal,1016.33,4019.22,-938.31,1113.34
+2011,12,2011-12,Southern & Eastern Europe,Christmas & Seasonal,102.23,4121.45,-914.10,1024.40
+2009,12,2009-12,Southern & Eastern Europe,Garden & Outdoor,696.07,696.07,,696.07
+2010,1,2010-01,Southern & Eastern Europe,Garden & Outdoor,92.84,92.84,-603.23,394.46
+2010,2,2010-02,Southern & Eastern Europe,Garden & Outdoor,79.14,171.98,-13.70,289.35
+2010,3,2010-03,Southern & Eastern Europe,Garden & Outdoor,493.73,665.71,414.59,221.90
+2010,4,2010-04,Southern & Eastern Europe,Garden & Outdoor,344.40,1010.11,-149.33,305.76
+2010,5,2010-05,Southern & Eastern Europe,Garden & Outdoor,611.08,1621.19,266.68,483.07
+2010,6,2010-06,Southern & Eastern Europe,Garden & Outdoor,218.09,1839.28,-392.99,391.19
+2010,7,2010-07,Southern & Eastern Europe,Garden & Outdoor,27.30,1866.58,-190.79,285.49
+2010,8,2010-08,Southern & Eastern Europe,Garden & Outdoor,246.20,2112.78,218.90,163.86
+2010,9,2010-09,Southern & Eastern Europe,Garden & Outdoor,597.70,2710.48,351.50,290.40
+2010,10,2010-10,Southern & Eastern Europe,Garden & Outdoor,318.86,3029.34,-278.84,387.59
+2010,11,2010-11,Southern & Eastern Europe,Garden & Outdoor,265.27,3294.61,-53.59,393.94
+2010,12,2010-12,Southern & Eastern Europe,Garden & Outdoor,248.06,3542.67,-17.21,277.40
+2011,1,2011-01,Southern & Eastern Europe,Garden & Outdoor,396.66,396.66,148.60,303.33
+2011,2,2011-02,Southern & Eastern Europe,Garden & Outdoor,289.05,685.71,-107.61,311.26
+2011,3,2011-03,Southern & Eastern Europe,Garden & Outdoor,384.61,1070.32,95.56,356.77
+2011,4,2011-04,Southern & Eastern Europe,Garden & Outdoor,75.20,1145.52,-309.41,249.62
+2011,5,2011-05,Southern & Eastern Europe,Garden & Outdoor,376.50,1522.02,301.30,278.77
+2011,6,2011-06,Southern & Eastern Europe,Garden & Outdoor,224.00,1746.02,-152.50,225.23
+2011,7,2011-07,Southern & Eastern Europe,Garden & Outdoor,300.85,2046.87,76.85,300.45
+2011,8,2011-08,Southern & Eastern Europe,Garden & Outdoor,159.95,2206.82,-140.90,228.27
+2011,9,2011-09,Southern & Eastern Europe,Garden & Outdoor,446.70,2653.52,286.75,302.50
+2011,10,2011-10,Southern & Eastern Europe,Garden & Outdoor,533.17,3186.69,86.47,379.94
+2011,11,2011-11,Southern & Eastern Europe,Garden & Outdoor,305.56,3492.25,-227.61,428.48
+2011,12,2011-12,Southern & Eastern Europe,Garden & Outdoor,33.00,3525.25,-272.56,290.58
+2009,12,2009-12,Southern & Eastern Europe,Gifts & Other,2050.38,2050.38,,2050.38
+2010,1,2010-01,Southern & Eastern Europe,Gifts & Other,1078.69,1078.69,-971.69,1564.54
+2010,2,2010-02,Southern & Eastern Europe,Gifts & Other,414.90,1493.59,-663.79,1181.32
+2010,3,2010-03,Southern & Eastern Europe,Gifts & Other,1182.64,2676.23,767.74,892.08
+2010,4,2010-04,Southern & Eastern Europe,Gifts & Other,671.92,3348.15,-510.72,756.49
+2010,5,2010-05,Southern & Eastern Europe,Gifts & Other,607.78,3955.93,-64.14,820.78
+2010,6,2010-06,Southern & Eastern Europe,Gifts & Other,617.28,4573.21,9.50,632.33
+2010,7,2010-07,Southern & Eastern Europe,Gifts & Other,280.45,4853.66,-336.83,501.84
+2010,8,2010-08,Southern & Eastern Europe,Gifts & Other,355.98,5209.64,75.53,417.90
+2010,9,2010-09,Southern & Eastern Europe,Gifts & Other,999.79,6209.43,643.81,545.41
+2010,10,2010-10,Southern & Eastern Europe,Gifts & Other,6024.62,12234.05,5024.83,2460.13
+2010,11,2010-11,Southern & Eastern Europe,Gifts & Other,3208.63,15442.68,-2815.99,3411.01
+2010,12,2010-12,Southern & Eastern Europe,Gifts & Other,1011.68,16454.36,-2196.95,3414.98
+2011,1,2011-01,Southern & Eastern Europe,Gifts & Other,1171.11,1171.11,159.43,1797.14
+2011,2,2011-02,Southern & Eastern Europe,Gifts & Other,745.20,1916.31,-425.91,976.00
+2011,3,2011-03,Southern & Eastern Europe,Gifts & Other,1291.85,3208.16,546.65,1069.39
+2011,4,2011-04,Southern & Eastern Europe,Gifts & Other,745.63,3953.79,-546.22,927.56
+2011,5,2011-05,Southern & Eastern Europe,Gifts & Other,487.37,4441.16,-258.26,841.62
+2011,6,2011-06,Southern & Eastern Europe,Gifts & Other,794.96,5236.12,307.59,675.99
+2011,7,2011-07,Southern & Eastern Europe,Gifts & Other,823.17,6059.29,28.21,701.83
+2011,8,2011-08,Southern & Eastern Europe,Gifts & Other,795.70,6854.99,-27.47,804.61
+2011,9,2011-09,Southern & Eastern Europe,Gifts & Other,944.29,7799.28,148.59,854.39
+2011,10,2011-10,Southern & Eastern Europe,Gifts & Other,2516.01,10315.29,1571.72,1418.67
+2011,11,2011-11,Southern & Eastern Europe,Gifts & Other,1757.86,12073.15,-758.15,1739.39
+2011,12,2011-12,Southern & Eastern Europe,Gifts & Other,492.39,12565.54,-1265.47,1588.75
+2009,12,2009-12,Southern & Eastern Europe,Home Decor,1717.59,1717.59,,1717.59
+2010,1,2010-01,Southern & Eastern Europe,Home Decor,995.85,995.85,-721.74,1356.72
+2010,2,2010-02,Southern & Eastern Europe,Home Decor,367.65,1363.50,-628.20,1027.03
+2010,3,2010-03,Southern & Eastern Europe,Home Decor,799.13,2162.63,431.48,720.88
+2010,4,2010-04,Southern & Eastern Europe,Home Decor,715.23,2877.86,-83.90,627.34
+2010,5,2010-05,Southern & Eastern Europe,Home Decor,1643.94,4521.80,928.71,1052.77
+2010,6,2010-06,Southern & Eastern Europe,Home Decor,348.57,4870.37,-1295.37,902.58
+2010,7,2010-07,Southern & Eastern Europe,Home Decor,67.70,4938.07,-280.87,686.74
+2010,8,2010-08,Southern & Eastern Europe,Home Decor,562.05,5500.12,494.35,326.11
+2010,9,2010-09,Southern & Eastern Europe,Home Decor,1338.61,6838.73,776.56,656.12
+2010,10,2010-10,Southern & Eastern Europe,Home Decor,2803.88,9642.61,1465.27,1568.18
+2010,11,2010-11,Southern & Eastern Europe,Home Decor,1651.20,11293.81,-1152.68,1931.23
+2010,12,2010-12,Southern & Eastern Europe,Home Decor,714.39,12008.20,-936.81,1723.16
+2011,1,2011-01,Southern & Eastern Europe,Home Decor,2045.82,2045.82,1331.43,1470.47
+2011,2,2011-02,Southern & Eastern Europe,Home Decor,1211.68,3257.50,-834.14,1323.96
+2011,3,2011-03,Southern & Eastern Europe,Home Decor,845.06,4102.56,-366.62,1367.52
+2011,4,2011-04,Southern & Eastern Europe,Home Decor,419.78,4522.34,-425.28,825.51
+2011,5,2011-05,Southern & Eastern Europe,Home Decor,652.55,5174.89,232.77,639.13
+2011,6,2011-06,Southern & Eastern Europe,Home Decor,718.39,5893.28,65.84,596.91
+2011,7,2011-07,Southern & Eastern Europe,Home Decor,572.51,6465.79,-145.88,647.82
+2011,8,2011-08,Southern & Eastern Europe,Home Decor,369.58,6835.37,-202.93,553.49
+2011,9,2011-09,Southern & Eastern Europe,Home Decor,748.07,7583.44,378.49,563.39
+2011,10,2011-10,Southern & Eastern Europe,Home Decor,2761.56,10345.00,2013.49,1293.07
+2011,11,2011-11,Southern & Eastern Europe,Home Decor,1564.08,11909.08,-1197.48,1691.24
+2011,12,2011-12,Southern & Eastern Europe,Home Decor,708.13,12617.21,-855.95,1677.92
+2009,12,2009-12,Southern & Eastern Europe,Jewellery & Fashion,761.78,761.78,,761.78
+2010,1,2010-01,Southern & Eastern Europe,Jewellery & Fashion,19.80,19.80,-741.98,390.79
+2010,2,2010-02,Southern & Eastern Europe,Jewellery & Fashion,17.85,37.65,-1.95,266.48
+2010,3,2010-03,Southern & Eastern Europe,Jewellery & Fashion,37.80,75.45,19.95,25.15
+2010,4,2010-04,Southern & Eastern Europe,Jewellery & Fashion,40.20,115.65,2.40,31.95
+2010,5,2010-05,Southern & Eastern Europe,Jewellery & Fashion,110.13,225.78,69.93,62.71
+2010,6,2010-06,Southern & Eastern Europe,Jewellery & Fashion,66.00,291.78,-44.13,72.11
+2010,7,2010-07,Southern & Eastern Europe,Jewellery & Fashion,12.60,304.38,-53.40,62.91
+2010,8,2010-08,Southern & Eastern Europe,Jewellery & Fashion,206.10,510.48,193.50,94.90
+2010,9,2010-09,Southern & Eastern Europe,Jewellery & Fashion,45.15,555.63,-160.95,87.95
+2010,10,2010-10,Southern & Eastern Europe,Jewellery & Fashion,211.50,767.13,166.35,154.25
+2010,11,2010-11,Southern & Eastern Europe,Jewellery & Fashion,208.30,975.43,-3.20,154.98
+2010,12,2010-12,Southern & Eastern Europe,Jewellery & Fashion,102.30,1077.73,-106.00,174.03
+2011,1,2011-01,Southern & Eastern Europe,Jewellery & Fashion,82.50,82.50,-19.80,131.03
+2011,2,2011-02,Southern & Eastern Europe,Jewellery & Fashion,51.30,133.80,-31.20,78.70
+2011,3,2011-03,Southern & Eastern Europe,Jewellery & Fashion,20.10,153.90,-31.20,51.30
+2011,5,2011-05,Southern & Eastern Europe,Jewellery & Fashion,167.31,321.21,147.21,79.57
+2011,6,2011-06,Southern & Eastern Europe,Jewellery & Fashion,110.10,431.31,-57.21,99.17
+2011,7,2011-07,Southern & Eastern Europe,Jewellery & Fashion,35.10,466.41,-75.00,104.17
+2011,8,2011-08,Southern & Eastern Europe,Jewellery & Fashion,36.00,502.41,0.90,60.40
+2011,9,2011-09,Southern & Eastern Europe,Jewellery & Fashion,128.10,630.51,92.10,66.40
+2011,10,2011-10,Southern & Eastern Europe,Jewellery & Fashion,156.27,786.78,28.17,106.79
+2011,11,2011-11,Southern & Eastern Europe,Jewellery & Fashion,151.13,937.91,-5.14,145.17
+2009,12,2009-12,Southern & Eastern Europe,Kitchen & Dining,5830.09,5830.09,,5830.09
+2010,1,2010-01,Southern & Eastern Europe,Kitchen & Dining,2252.57,2252.57,-3577.52,4041.33
+2010,2,2010-02,Southern & Eastern Europe,Kitchen & Dining,680.03,2932.60,-1572.54,2920.90
+2010,3,2010-03,Southern & Eastern Europe,Kitchen & Dining,2876.12,5808.72,2196.09,1936.24
+2010,4,2010-04,Southern & Eastern Europe,Kitchen & Dining,554.57,6363.29,-2321.55,1370.24
+2010,5,2010-05,Southern & Eastern Europe,Kitchen & Dining,1768.03,8131.32,1213.46,1732.91
+2010,6,2010-06,Southern & Eastern Europe,Kitchen & Dining,3543.86,11675.18,1775.83,1955.49
+2010,7,2010-07,Southern & Eastern Europe,Kitchen & Dining,421.10,12096.28,-3122.76,1911.00
+2010,8,2010-08,Southern & Eastern Europe,Kitchen & Dining,1571.16,13667.44,1150.06,1845.37
+2010,9,2010-09,Southern & Eastern Europe,Kitchen & Dining,2041.82,15709.26,470.66,1344.69
+2010,10,2010-10,Southern & Eastern Europe,Kitchen & Dining,6291.33,22000.59,4249.51,3301.44
+2010,11,2010-11,Southern & Eastern Europe,Kitchen & Dining,4640.86,26641.45,-1650.47,4324.67
+2010,12,2010-12,Southern & Eastern Europe,Kitchen & Dining,1988.91,28630.36,-2651.95,4307.03
+2011,1,2011-01,Southern & Eastern Europe,Kitchen & Dining,11124.74,11124.74,9135.83,5918.17
+2011,2,2011-02,Southern & Eastern Europe,Kitchen & Dining,2771.43,13896.17,-8353.31,5295.03
+2011,3,2011-03,Southern & Eastern Europe,Kitchen & Dining,3622.44,17518.61,851.01,5839.54
+2011,4,2011-04,Southern & Eastern Europe,Kitchen & Dining,2499.01,20017.62,-1123.43,2964.29
+2011,5,2011-05,Southern & Eastern Europe,Kitchen & Dining,1500.79,21518.41,-998.22,2540.75
+2011,6,2011-06,Southern & Eastern Europe,Kitchen & Dining,2070.54,23588.95,569.75,2023.45
+2011,7,2011-07,Southern & Eastern Europe,Kitchen & Dining,6773.63,30362.58,4703.09,3448.32
+2011,8,2011-08,Southern & Eastern Europe,Kitchen & Dining,2881.07,33243.65,-3892.56,3908.41
+2011,9,2011-09,Southern & Eastern Europe,Kitchen & Dining,1814.61,35058.26,-1066.46,3823.10
+2011,10,2011-10,Southern & Eastern Europe,Kitchen & Dining,4882.45,39940.71,3067.84,3192.71
+2011,11,2011-11,Southern & Eastern Europe,Kitchen & Dining,7625.47,47566.18,2743.02,4774.18
+2011,12,2011-12,Southern & Eastern Europe,Kitchen & Dining,1025.67,48591.85,-6599.80,4511.20
+2009,12,2009-12,Southern & Eastern Europe,Lighting & Candles,923.51,923.51,,923.51
+2010,1,2010-01,Southern & Eastern Europe,Lighting & Candles,1266.33,1266.33,342.82,1094.92
+2010,2,2010-02,Southern & Eastern Europe,Lighting & Candles,70.80,1337.13,-1195.53,753.55
+2010,3,2010-03,Southern & Eastern Europe,Lighting & Candles,598.25,1935.38,527.45,645.13
+2010,4,2010-04,Southern & Eastern Europe,Lighting & Candles,197.25,2132.63,-401.00,288.77
+2010,5,2010-05,Southern & Eastern Europe,Lighting & Candles,1391.54,3524.17,1194.29,729.01
+2010,6,2010-06,Southern & Eastern Europe,Lighting & Candles,316.20,3840.37,-1075.34,635.00
+2010,7,2010-07,Southern & Eastern Europe,Lighting & Candles,62.15,3902.52,-254.05,589.96
+2010,8,2010-08,Southern & Eastern Europe,Lighting & Candles,449.63,4352.15,387.48,275.99
+2010,9,2010-09,Southern & Eastern Europe,Lighting & Candles,706.41,5058.56,256.78,406.06
+2010,10,2010-10,Southern & Eastern Europe,Lighting & Candles,760.95,5819.51,54.54,639.00
+2010,11,2010-11,Southern & Eastern Europe,Lighting & Candles,434.92,6254.43,-326.03,634.09
+2010,12,2010-12,Southern & Eastern Europe,Lighting & Candles,897.70,7152.13,462.78,697.86
+2011,1,2011-01,Southern & Eastern Europe,Lighting & Candles,594.28,594.28,-303.42,642.30
+2011,2,2011-02,Southern & Eastern Europe,Lighting & Candles,889.24,1483.52,294.96,793.74
+2011,3,2011-03,Southern & Eastern Europe,Lighting & Candles,508.60,1992.12,-380.64,664.04
+2011,4,2011-04,Southern & Eastern Europe,Lighting & Candles,240.40,2232.52,-268.20,546.08
+2011,5,2011-05,Southern & Eastern Europe,Lighting & Candles,71.80,2304.32,-168.60,273.60
+2011,6,2011-06,Southern & Eastern Europe,Lighting & Candles,439.51,2743.83,367.71,250.57
+2011,7,2011-07,Southern & Eastern Europe,Lighting & Candles,350.75,3094.58,-88.76,287.35
+2011,8,2011-08,Southern & Eastern Europe,Lighting & Candles,589.88,3684.46,239.13,460.05
+2011,9,2011-09,Southern & Eastern Europe,Lighting & Candles,309.48,3993.94,-280.40,416.70
+2011,10,2011-10,Southern & Eastern Europe,Lighting & Candles,2185.09,6179.03,1875.61,1028.15
+2011,11,2011-11,Southern & Eastern Europe,Lighting & Candles,663.22,6842.25,-1521.87,1052.60
+2011,12,2011-12,Southern & Eastern Europe,Lighting & Candles,403.96,7246.21,-259.26,1084.09
+2009,12,2009-12,Southern & Eastern Europe,Stationery & Wrap,799.20,799.20,,799.20
+2010,1,2010-01,Southern & Eastern Europe,Stationery & Wrap,281.55,281.55,-517.65,540.38
+2010,2,2010-02,Southern & Eastern Europe,Stationery & Wrap,212.68,494.23,-68.87,431.14
+2010,3,2010-03,Southern & Eastern Europe,Stationery & Wrap,600.12,1094.35,387.44,364.78
+2010,4,2010-04,Southern & Eastern Europe,Stationery & Wrap,373.98,1468.33,-226.14,395.59
+2010,5,2010-05,Southern & Eastern Europe,Stationery & Wrap,507.40,1975.73,133.42,493.83
+2010,6,2010-06,Southern & Eastern Europe,Stationery & Wrap,307.02,2282.75,-200.38,396.13
+2010,7,2010-07,Southern & Eastern Europe,Stationery & Wrap,129.73,2412.48,-177.29,314.72
+2010,8,2010-08,Southern & Eastern Europe,Stationery & Wrap,260.46,2672.94,130.73,232.40
+2010,9,2010-09,Southern & Eastern Europe,Stationery & Wrap,860.66,3533.60,600.20,416.95
+2010,10,2010-10,Southern & Eastern Europe,Stationery & Wrap,2606.52,6140.12,1745.86,1242.55
+2010,11,2010-11,Southern & Eastern Europe,Stationery & Wrap,1515.91,7656.03,-1090.61,1661.03
+2010,12,2010-12,Southern & Eastern Europe,Stationery & Wrap,123.24,7779.27,-1392.67,1415.22
+2011,1,2011-01,Southern & Eastern Europe,Stationery & Wrap,1040.49,1040.49,917.25,893.21
+2011,2,2011-02,Southern & Eastern Europe,Stationery & Wrap,438.58,1479.07,-601.91,534.10
+2011,3,2011-03,Southern & Eastern Europe,Stationery & Wrap,812.58,2291.65,374.00,763.88
+2011,4,2011-04,Southern & Eastern Europe,Stationery & Wrap,366.04,2657.69,-446.54,539.07
+2011,5,2011-05,Southern & Eastern Europe,Stationery & Wrap,285.36,2943.05,-80.68,487.99
+2011,6,2011-06,Southern & Eastern Europe,Stationery & Wrap,331.54,3274.59,46.18,327.65
+2011,7,2011-07,Southern & Eastern Europe,Stationery & Wrap,473.54,3748.13,142.00,363.48
+2011,8,2011-08,Southern & Eastern Europe,Stationery & Wrap,829.22,4577.35,355.68,544.77
+2011,9,2011-09,Southern & Eastern Europe,Stationery & Wrap,644.34,5221.69,-184.88,649.03
+2011,10,2011-10,Southern & Eastern Europe,Stationery & Wrap,1141.01,6362.70,496.67,871.52
+2011,11,2011-11,Southern & Eastern Europe,Stationery & Wrap,929.95,7292.65,-211.06,905.10
+2011,12,2011-12,Southern & Eastern Europe,Stationery & Wrap,129.01,7421.66,-800.94,733.32
+2009,12,2009-12,Southern & Eastern Europe,Toys & Games,169.50,169.50,,169.50
+2010,1,2010-01,Southern & Eastern Europe,Toys & Games,427.00,427.00,257.50,298.25
+2010,2,2010-02,Southern & Eastern Europe,Toys & Games,210.40,637.40,-216.60,268.97
+2010,3,2010-03,Southern & Eastern Europe,Toys & Games,96.90,734.30,-113.50,244.77
+2010,4,2010-04,Southern & Eastern Europe,Toys & Games,195.60,929.90,98.70,167.63
+2010,5,2010-05,Southern & Eastern Europe,Toys & Games,243.45,1173.35,47.85,178.65
+2010,6,2010-06,Southern & Eastern Europe,Toys & Games,206.10,1379.45,-37.35,215.05
+2010,7,2010-07,Southern & Eastern Europe,Toys & Games,330.48,1709.93,124.38,260.01
+2010,8,2010-08,Southern & Eastern Europe,Toys & Games,141.15,1851.08,-189.33,225.91
+2010,9,2010-09,Southern & Eastern Europe,Toys & Games,454.90,2305.98,313.75,308.84
+2010,10,2010-10,Southern & Eastern Europe,Toys & Games,1695.71,4001.69,1240.81,763.92
+2010,11,2010-11,Southern & Eastern Europe,Toys & Games,905.30,4906.99,-790.41,1018.64
+2010,12,2010-12,Southern & Eastern Europe,Toys & Games,184.78,5091.77,-720.52,928.60
+2011,1,2011-01,Southern & Eastern Europe,Toys & Games,655.95,655.95,471.17,582.01
+2011,2,2011-02,Southern & Eastern Europe,Toys & Games,274.80,930.75,-381.15,371.84
+2011,3,2011-03,Southern & Eastern Europe,Toys & Games,813.60,1744.35,538.80,581.45
+2011,4,2011-04,Southern & Eastern Europe,Toys & Games,144.35,1888.70,-669.25,410.92
+2011,5,2011-05,Southern & Eastern Europe,Toys & Games,200.16,2088.86,55.81,386.04
+2011,6,2011-06,Southern & Eastern Europe,Toys & Games,208.15,2297.01,7.99,184.22
+2011,7,2011-07,Southern & Eastern Europe,Toys & Games,159.85,2456.86,-48.30,189.39
+2011,8,2011-08,Southern & Eastern Europe,Toys & Games,375.80,2832.66,215.95,247.93
+2011,9,2011-09,Southern & Eastern Europe,Toys & Games,452.00,3284.66,76.20,329.22
+2011,10,2011-10,Southern & Eastern Europe,Toys & Games,618.98,3903.64,166.98,482.26
+2011,11,2011-11,Southern & Eastern Europe,Toys & Games,601.10,4504.74,-17.88,557.36
+2011,12,2011-12,Southern & Eastern Europe,Toys & Games,188.60,4693.34,-412.50,469.56
+2009,12,2009-12,UK & Ireland,Bags & Storage,82687.19,82687.19,,82687.19
+2010,1,2010-01,UK & Ireland,Bags & Storage,67757.93,67757.93,-14929.26,75222.56
+2010,2,2010-02,UK & Ireland,Bags & Storage,65886.51,133644.44,-1871.42,72110.54
+2010,3,2010-03,UK & Ireland,Bags & Storage,100575.24,234219.68,34688.73,78073.23
+2010,4,2010-04,UK & Ireland,Bags & Storage,83194.12,317413.80,-17381.12,83218.62
+2010,5,2010-05,UK & Ireland,Bags & Storage,94420.16,411833.96,11226.04,92729.84
+2010,6,2010-06,UK & Ireland,Bags & Storage,97860.77,509694.73,3440.61,91825.02
+2010,7,2010-07,UK & Ireland,Bags & Storage,94536.03,604230.76,-3324.74,95605.65
+2010,8,2010-08,UK & Ireland,Bags & Storage,96012.59,700243.35,1476.56,96136.46
+2010,9,2010-09,UK & Ireland,Bags & Storage,135011.69,835255.04,38999.10,108520.10
+2010,10,2010-10,UK & Ireland,Bags & Storage,129763.43,965018.47,-5248.26,120262.57
+2010,11,2010-11,UK & Ireland,Bags & Storage,170229.30,1135247.77,40465.87,145001.47
+2010,12,2010-12,UK & Ireland,Bags & Storage,91811.75,1227059.52,-78417.55,130601.49
+2011,1,2011-01,UK & Ireland,Bags & Storage,151005.77,151005.77,59194.02,137682.27
+2011,2,2011-02,UK & Ireland,Bags & Storage,71247.97,222253.74,-79757.80,104688.50
+2011,3,2011-03,UK & Ireland,Bags & Storage,106113.01,328366.75,34865.04,109455.58
+2011,4,2011-04,UK & Ireland,Bags & Storage,70864.88,399231.63,-35248.13,82741.95
+2011,5,2011-05,UK & Ireland,Bags & Storage,113611.99,512843.62,42747.11,96863.29
+2011,6,2011-06,UK & Ireland,Bags & Storage,146100.85,658944.47,32488.86,110192.57
+2011,7,2011-07,UK & Ireland,Bags & Storage,107873.02,766817.49,-38227.83,122528.62
+2011,8,2011-08,UK & Ireland,Bags & Storage,121513.34,888330.83,13640.32,125162.40
+2011,9,2011-09,UK & Ireland,Bags & Storage,142060.16,1030390.99,20546.82,123815.51
+2011,10,2011-10,UK & Ireland,Bags & Storage,137200.73,1167591.72,-4859.43,133591.41
+2011,11,2011-11,UK & Ireland,Bags & Storage,190034.59,1357626.31,52833.86,156431.83
+2011,12,2011-12,UK & Ireland,Bags & Storage,59315.48,1416941.79,-130719.11,128850.27
+2009,12,2009-12,UK & Ireland,Christmas & Seasonal,29310.10,29310.10,,29310.10
+2010,1,2010-01,UK & Ireland,Christmas & Seasonal,8857.49,8857.49,-20452.61,19083.80
+2010,2,2010-02,UK & Ireland,Christmas & Seasonal,8640.79,17498.28,-216.70,15602.79
+2010,3,2010-03,UK & Ireland,Christmas & Seasonal,13043.50,30541.78,4402.71,10180.59
+2010,4,2010-04,UK & Ireland,Christmas & Seasonal,905.04,31446.82,-12138.46,7529.78
+2010,5,2010-05,UK & Ireland,Christmas & Seasonal,1326.75,32773.57,421.71,5091.76
+2010,6,2010-06,UK & Ireland,Christmas & Seasonal,1956.86,34730.43,630.11,1396.22
+2010,7,2010-07,UK & Ireland,Christmas & Seasonal,4863.51,39593.94,2906.65,2715.71
+2010,8,2010-08,UK & Ireland,Christmas & Seasonal,13331.67,52925.61,8468.16,6717.35
+2010,9,2010-09,UK & Ireland,Christmas & Seasonal,57739.19,110664.80,44407.52,25311.46
+2010,10,2010-10,UK & Ireland,Christmas & Seasonal,98159.06,208823.86,40419.87,56409.97
+2010,11,2010-11,UK & Ireland,Christmas & Seasonal,143194.44,352018.30,45035.38,99697.56
+2010,12,2010-12,UK & Ireland,Christmas & Seasonal,41852.75,393871.05,-101341.69,94402.08
+2011,1,2011-01,UK & Ireland,Christmas & Seasonal,6040.15,6040.15,-35812.60,63695.78
+2011,2,2011-02,UK & Ireland,Christmas & Seasonal,6893.21,12933.36,853.06,18262.04
+2011,3,2011-03,UK & Ireland,Christmas & Seasonal,9363.83,22297.19,2470.62,7432.40
+2011,4,2011-04,UK & Ireland,Christmas & Seasonal,4156.58,26453.77,-5207.25,6804.54
+2011,5,2011-05,UK & Ireland,Christmas & Seasonal,1439.07,27892.84,-2717.51,4986.49
+2011,6,2011-06,UK & Ireland,Christmas & Seasonal,3720.81,31613.65,2281.74,3105.49
+2011,7,2011-07,UK & Ireland,Christmas & Seasonal,12015.31,43628.96,8294.50,5725.06
+2011,8,2011-08,UK & Ireland,Christmas & Seasonal,17734.06,61363.02,5718.75,11156.73
+2011,9,2011-09,UK & Ireland,Christmas & Seasonal,83980.67,145343.69,66246.61,37910.01
+2011,10,2011-10,UK & Ireland,Christmas & Seasonal,104036.47,249380.16,20055.80,68583.73
+2011,11,2011-11,UK & Ireland,Christmas & Seasonal,168336.69,417716.85,64300.22,118784.61
+2011,12,2011-12,UK & Ireland,Christmas & Seasonal,37660.86,455377.71,-130675.83,103344.67
+2009,12,2009-12,UK & Ireland,Garden & Outdoor,42297.27,42297.27,,42297.27
+2010,1,2010-01,UK & Ireland,Garden & Outdoor,30044.32,30044.32,-12252.95,36170.80
+2010,2,2010-02,UK & Ireland,Garden & Outdoor,17891.69,47936.01,-12152.63,30077.76
+2010,3,2010-03,UK & Ireland,Garden & Outdoor,32430.02,80366.03,14538.33,26788.68
+2010,4,2010-04,UK & Ireland,Garden & Outdoor,36482.33,116848.36,4052.31,28934.68
+2010,5,2010-05,UK & Ireland,Garden & Outdoor,40974.13,157822.49,4491.80,36628.83
+2010,6,2010-06,UK & Ireland,Garden & Outdoor,37153.17,194975.66,-3820.96,38203.21
+2010,7,2010-07,UK & Ireland,Garden & Outdoor,29737.95,224713.61,-7415.22,35955.08
+2010,8,2010-08,UK & Ireland,Garden & Outdoor,21755.87,246469.48,-7982.08,29549.00
+2010,9,2010-09,UK & Ireland,Garden & Outdoor,22925.33,269394.81,1169.46,24806.38
+2010,10,2010-10,UK & Ireland,Garden & Outdoor,32210.01,301604.82,9284.68,25630.40
+2010,11,2010-11,UK & Ireland,Garden & Outdoor,47594.09,349198.91,15384.08,34243.14
+2010,12,2010-12,UK & Ireland,Garden & Outdoor,19428.54,368627.45,-28165.55,33077.55
+2011,1,2011-01,UK & Ireland,Garden & Outdoor,16025.29,16025.29,-3403.25,27682.64
+2011,2,2011-02,UK & Ireland,Garden & Outdoor,16986.04,33011.33,960.75,17479.96
+2011,3,2011-03,UK & Ireland,Garden & Outdoor,27577.39,60588.72,10591.35,20196.24
+2011,4,2011-04,UK & Ireland,Garden & Outdoor,26504.46,87093.18,-1072.93,23689.30
+2011,5,2011-05,UK & Ireland,Garden & Outdoor,28579.29,115672.47,2074.83,27553.71
+2011,6,2011-06,UK & Ireland,Garden & Outdoor,23951.78,139624.25,-4627.51,26345.18
+2011,7,2011-07,UK & Ireland,Garden & Outdoor,25343.49,164967.74,1391.71,25958.19
+2011,8,2011-08,UK & Ireland,Garden & Outdoor,26387.50,191355.24,1044.01,25227.59
+2011,9,2011-09,UK & Ireland,Garden & Outdoor,21135.66,212490.90,-5251.84,24288.88
+2011,10,2011-10,UK & Ireland,Garden & Outdoor,29060.51,241551.41,7924.85,25527.89
+2011,11,2011-11,UK & Ireland,Garden & Outdoor,26716.14,268267.55,-2344.37,25637.44
+2011,12,2011-12,UK & Ireland,Garden & Outdoor,10315.26,278582.81,-16400.88,22030.64
+2009,12,2009-12,UK & Ireland,Gifts & Other,100282.99,100282.99,,100282.99
+2010,1,2010-01,UK & Ireland,Gifts & Other,72886.68,72886.68,-27396.31,86584.84
+2010,2,2010-02,UK & Ireland,Gifts & Other,57015.98,129902.66,-15870.70,76728.55
+2010,3,2010-03,UK & Ireland,Gifts & Other,87135.05,217037.71,30119.07,72345.90
+2010,4,2010-04,UK & Ireland,Gifts & Other,77641.72,294679.43,-9493.33,73930.92
+2010,5,2010-05,UK & Ireland,Gifts & Other,88805.93,383485.36,11164.21,84527.57
+2010,6,2010-06,UK & Ireland,Gifts & Other,85055.89,468541.25,-3750.04,83834.51
+2010,7,2010-07,UK & Ireland,Gifts & Other,76744.67,545285.92,-8311.22,83535.50
+2010,8,2010-08,UK & Ireland,Gifts & Other,75044.83,620330.75,-1699.84,78948.46
+2010,9,2010-09,UK & Ireland,Gifts & Other,96732.27,717063.02,21687.44,82840.59
+2010,10,2010-10,UK & Ireland,Gifts & Other,134811.77,851874.79,38079.50,102196.29
+2010,11,2010-11,UK & Ireland,Gifts & Other,173636.57,1025511.36,38824.80,135060.20
+2010,12,2010-12,UK & Ireland,Gifts & Other,94951.87,1120463.23,-78684.70,134466.74
+2011,1,2011-01,UK & Ireland,Gifts & Other,47845.87,47845.87,-47106.00,105478.10
+2011,2,2011-02,UK & Ireland,Gifts & Other,54938.13,102784.00,7092.26,65911.96
+2011,3,2011-03,UK & Ireland,Gifts & Other,70432.64,173216.64,15494.51,57738.88
+2011,4,2011-04,UK & Ireland,Gifts & Other,51572.14,224788.78,-18860.50,58980.97
+2011,5,2011-05,UK & Ireland,Gifts & Other,70161.20,294949.98,18589.06,64055.33
+2011,6,2011-06,UK & Ireland,Gifts & Other,65602.94,360552.92,-4558.26,62445.43
+2011,7,2011-07,UK & Ireland,Gifts & Other,62216.16,422769.08,-3386.78,65993.43
+2011,8,2011-08,UK & Ireland,Gifts & Other,63515.86,486284.94,1299.70,63778.32
+2011,9,2011-09,UK & Ireland,Gifts & Other,99303.28,585588.22,35787.42,75011.77
+2011,10,2011-10,UK & Ireland,Gifts & Other,100167.03,685755.25,863.75,87662.06
+2011,11,2011-11,UK & Ireland,Gifts & Other,157063.00,842818.25,56895.97,118844.44
+2011,12,2011-12,UK & Ireland,Gifts & Other,52055.43,894873.68,-105007.57,103095.15
+2009,12,2009-12,UK & Ireland,Home Decor,99598.71,99598.71,,99598.71
+2010,1,2010-01,UK & Ireland,Home Decor,95038.25,95038.25,-4560.46,97318.48
+2010,2,2010-02,UK & Ireland,Home Decor,97730.03,192768.28,2691.78,97455.66
+2010,3,2010-03,UK & Ireland,Home Decor,131878.69,324646.97,34148.66,108215.66
+2010,4,2010-04,UK & Ireland,Home Decor,96924.12,421571.09,-34954.57,108844.28
+2010,5,2010-05,UK & Ireland,Home Decor,74600.57,496171.66,-22323.55,101134.46
+2010,6,2010-06,UK & Ireland,Home Decor,83643.84,579815.50,9043.27,85056.18
+2010,7,2010-07,UK & Ireland,Home Decor,101053.10,680868.60,17409.26,86432.50
+2010,8,2010-08,UK & Ireland,Home Decor,119669.91,800538.51,18616.81,101455.62
+2010,9,2010-09,UK & Ireland,Home Decor,109059.20,909597.71,-10610.71,109927.40
+2010,10,2010-10,UK & Ireland,Home Decor,151412.32,1061010.03,42353.12,126713.81
+2010,11,2010-11,UK & Ireland,Home Decor,186823.78,1247833.81,35411.46,149098.43
+2010,12,2010-12,UK & Ireland,Home Decor,111196.88,1359030.69,-75626.90,149810.99
+2011,1,2011-01,UK & Ireland,Home Decor,82171.69,82171.69,-29025.19,126730.78
+2011,2,2011-02,UK & Ireland,Home Decor,71218.55,153390.24,-10953.14,88195.71
+2011,3,2011-03,UK & Ireland,Home Decor,87879.65,241269.89,16661.10,80423.30
+2011,4,2011-04,UK & Ireland,Home Decor,73122.87,314392.76,-14756.78,77407.02
+2011,5,2011-05,UK & Ireland,Home Decor,103066.34,417459.10,29943.47,88022.95
+2011,6,2011-06,UK & Ireland,Home Decor,111842.67,529301.77,8776.33,96010.63
+2011,7,2011-07,UK & Ireland,Home Decor,109191.68,638493.45,-2650.99,108033.56
+2011,8,2011-08,UK & Ireland,Home Decor,97542.85,736036.30,-11648.83,106192.40
+2011,9,2011-09,UK & Ireland,Home Decor,187076.41,923112.71,89533.56,131270.31
+2011,10,2011-10,UK & Ireland,Home Decor,200462.52,1123575.23,13386.11,161693.93
+2011,11,2011-11,UK & Ireland,Home Decor,213075.31,1336650.54,12612.79,200204.75
+2011,12,2011-12,UK & Ireland,Home Decor,79791.20,1416441.74,-133284.11,164443.01
+2009,12,2009-12,UK & Ireland,Jewellery & Fashion,38568.00,38568.00,,38568.00
+2010,1,2010-01,UK & Ireland,Jewellery & Fashion,20291.75,20291.75,-18276.25,29429.88
+2010,2,2010-02,UK & Ireland,Jewellery & Fashion,10648.65,30940.40,-9643.10,23169.47
+2010,3,2010-03,UK & Ireland,Jewellery & Fashion,15291.37,46231.77,4642.72,15410.59
+2010,4,2010-04,UK & Ireland,Jewellery & Fashion,12656.01,58887.78,-2635.36,12865.34
+2010,5,2010-05,UK & Ireland,Jewellery & Fashion,7868.24,66756.02,-4787.77,11938.54
+2010,6,2010-06,UK & Ireland,Jewellery & Fashion,11120.35,77876.37,3252.11,10548.20
+2010,7,2010-07,UK & Ireland,Jewellery & Fashion,9782.18,87658.55,-1338.17,9590.26
+2010,8,2010-08,UK & Ireland,Jewellery & Fashion,11360.31,99018.86,1578.13,10754.28
+2010,9,2010-09,UK & Ireland,Jewellery & Fashion,14489.37,113508.23,3129.06,11877.29
+2010,10,2010-10,UK & Ireland,Jewellery & Fashion,21622.12,135130.35,7132.75,15823.93
+2010,11,2010-11,UK & Ireland,Jewellery & Fashion,17715.98,152846.33,-3906.14,17942.49
+2010,12,2010-12,UK & Ireland,Jewellery & Fashion,10177.82,163024.15,-7538.16,16505.31
+2011,1,2011-01,UK & Ireland,Jewellery & Fashion,7394.22,7394.22,-2783.60,11762.67
+2011,2,2011-02,UK & Ireland,Jewellery & Fashion,4516.33,11910.55,-2877.89,7362.79
+2011,3,2011-03,UK & Ireland,Jewellery & Fashion,7440.36,19350.91,2924.03,6450.30
+2011,4,2011-04,UK & Ireland,Jewellery & Fashion,4596.22,23947.13,-2844.14,5517.64
+2011,5,2011-05,UK & Ireland,Jewellery & Fashion,7297.04,31244.17,2700.82,6444.54
+2011,6,2011-06,UK & Ireland,Jewellery & Fashion,7239.74,38483.91,-57.30,6377.67
+2011,7,2011-07,UK & Ireland,Jewellery & Fashion,9575.83,48059.74,2336.09,8037.54
+2011,8,2011-08,UK & Ireland,Jewellery & Fashion,6917.98,54977.72,-2657.85,7911.18
+2011,9,2011-09,UK & Ireland,Jewellery & Fashion,10626.19,65603.91,3708.21,9040.00
+2011,10,2011-10,UK & Ireland,Jewellery & Fashion,13184.77,78788.68,2558.58,10242.98
+2011,11,2011-11,UK & Ireland,Jewellery & Fashion,13227.64,92016.32,42.87,12346.20
+2011,12,2011-12,UK & Ireland,Jewellery & Fashion,6107.22,98123.54,-7120.42,10839.88
+2009,12,2009-12,UK & Ireland,Kitchen & Dining,191748.78,191748.78,,191748.78
+2010,1,2010-01,UK & Ireland,Kitchen & Dining,132524.69,132524.69,-59224.09,162136.74
+2010,2,2010-02,UK & Ireland,Kitchen & Dining,117239.66,249764.35,-15285.03,147171.04
+2010,3,2010-03,UK & Ireland,Kitchen & Dining,157152.55,406916.90,39912.89,135638.97
+2010,4,2010-04,UK & Ireland,Kitchen & Dining,137941.72,544858.62,-19210.83,137444.64
+2010,5,2010-05,UK & Ireland,Kitchen & Dining,130668.14,675526.76,-7273.58,141920.80
+2010,6,2010-06,UK & Ireland,Kitchen & Dining,161475.44,837002.20,30807.30,143361.77
+2010,7,2010-07,UK & Ireland,Kitchen & Dining,157800.51,994802.71,-3674.93,149981.36
+2010,8,2010-08,UK & Ireland,Kitchen & Dining,148672.78,1143475.49,-9127.73,155982.91
+2010,9,2010-09,UK & Ireland,Kitchen & Dining,180829.26,1324304.75,32156.48,162434.18
+2010,10,2010-10,UK & Ireland,Kitchen & Dining,228252.11,1552556.86,47422.85,185918.05
+2010,11,2010-11,UK & Ireland,Kitchen & Dining,282497.02,1835053.88,54244.91,230526.13
+2010,12,2010-12,UK & Ireland,Kitchen & Dining,213555.46,2048609.34,-68941.56,241434.86
+2011,1,2011-01,UK & Ireland,Kitchen & Dining,159936.78,159936.78,-53618.68,218663.09
+2011,2,2011-02,UK & Ireland,Kitchen & Dining,122725.85,282662.63,-37210.93,165406.03
+2011,3,2011-03,UK & Ireland,Kitchen & Dining,163404.73,446067.36,40678.88,148689.12
+2011,4,2011-04,UK & Ireland,Kitchen & Dining,131188.52,577255.88,-32216.21,139106.37
+2011,5,2011-05,UK & Ireland,Kitchen & Dining,171373.26,748629.14,40184.74,155322.17
+2011,6,2011-06,UK & Ireland,Kitchen & Dining,160644.38,909273.52,-10728.88,154402.05
+2011,7,2011-07,UK & Ireland,Kitchen & Dining,175817.35,1085090.87,15172.97,169278.33
+2011,8,2011-08,UK & Ireland,Kitchen & Dining,157627.83,1242718.70,-18189.52,164696.52
+2011,9,2011-09,UK & Ireland,Kitchen & Dining,237933.52,1480652.22,80305.69,190459.57
+2011,10,2011-10,UK & Ireland,Kitchen & Dining,185429.02,1666081.24,-52504.50,193663.46
+2011,11,2011-11,UK & Ireland,Kitchen & Dining,285120.92,1951202.16,99691.90,236161.15
+2011,12,2011-12,UK & Ireland,Kitchen & Dining,95512.97,2046715.13,-189607.95,188687.64
+2009,12,2009-12,UK & Ireland,Lighting & Candles,109256.96,109256.96,,109256.96
+2010,1,2010-01,UK & Ireland,Lighting & Candles,70205.98,70205.98,-39050.98,89731.47
+2010,2,2010-02,UK & Ireland,Lighting & Candles,43184.73,113390.71,-27021.25,74215.89
+2010,3,2010-03,UK & Ireland,Lighting & Candles,75161.27,188551.98,31976.54,62850.66
+2010,4,2010-04,UK & Ireland,Lighting & Candles,57309.29,245861.27,-17851.98,58551.76
+2010,5,2010-05,UK & Ireland,Lighting & Candles,52690.97,298552.24,-4618.32,61720.51
+2010,6,2010-06,UK & Ireland,Lighting & Candles,52700.67,351252.91,9.70,54233.64
+2010,7,2010-07,UK & Ireland,Lighting & Candles,46993.70,398246.61,-5706.97,50795.11
+2010,8,2010-08,UK & Ireland,Lighting & Candles,48412.66,446659.27,1418.96,49369.01
+2010,9,2010-09,UK & Ireland,Lighting & Candles,61400.57,508059.84,12987.91,52268.98
+2010,10,2010-10,UK & Ireland,Lighting & Candles,83908.12,591967.96,22507.55,64573.78
+2010,11,2010-11,UK & Ireland,Lighting & Candles,122246.54,714214.50,38338.42,89185.08
+2010,12,2010-12,UK & Ireland,Lighting & Candles,72525.49,786739.99,-49721.05,92893.38
+2011,1,2011-01,UK & Ireland,Lighting & Candles,49693.25,49693.25,-22832.24,81488.43
+2011,2,2011-02,UK & Ireland,Lighting & Candles,31670.77,81364.02,-18022.48,51296.50
+2011,3,2011-03,UK & Ireland,Lighting & Candles,38962.36,120326.38,7291.59,40108.79
+2011,4,2011-04,UK & Ireland,Lighting & Candles,36776.08,157102.46,-2186.28,35803.07
+2011,5,2011-05,UK & Ireland,Lighting & Candles,55887.37,212989.83,19111.29,43875.27
+2011,6,2011-06,UK & Ireland,Lighting & Candles,41610.13,254599.96,-14277.24,44757.86
+2011,7,2011-07,UK & Ireland,Lighting & Candles,43118.56,297718.52,1508.43,46872.02
+2011,8,2011-08,UK & Ireland,Lighting & Candles,40124.61,337843.13,-2993.95,41617.77
+2011,9,2011-09,UK & Ireland,Lighting & Candles,58326.89,396170.02,18202.28,47190.02
+2011,10,2011-10,UK & Ireland,Lighting & Candles,70675.94,466845.96,12349.05,56375.81
+2011,11,2011-11,UK & Ireland,Lighting & Candles,131154.80,598000.76,60478.86,86719.21
+2011,12,2011-12,UK & Ireland,Lighting & Candles,36805.51,634806.27,-94349.29,79545.42
+2009,12,2009-12,UK & Ireland,Stationery & Wrap,40519.90,40519.90,,40519.90
+2010,1,2010-01,UK & Ireland,Stationery & Wrap,29341.37,29341.37,-11178.53,34930.64
+2010,2,2010-02,UK & Ireland,Stationery & Wrap,30555.39,59896.76,1214.02,33472.22
+2010,3,2010-03,UK & Ireland,Stationery & Wrap,43132.37,103029.13,12576.98,34343.04
+2010,4,2010-04,UK & Ireland,Stationery & Wrap,36207.21,139236.34,-6925.16,36631.66
+2010,5,2010-05,UK & Ireland,Stationery & Wrap,36956.74,176193.08,749.53,38765.44
+2010,6,2010-06,UK & Ireland,Stationery & Wrap,56251.72,232444.80,19294.98,43138.56
+2010,7,2010-07,UK & Ireland,Stationery & Wrap,38563.44,271008.24,-17688.28,43923.97
+2010,8,2010-08,UK & Ireland,Stationery & Wrap,45408.18,316416.42,6844.74,46741.11
+2010,9,2010-09,UK & Ireland,Stationery & Wrap,49977.97,366394.39,4569.79,44649.86
+2010,10,2010-10,UK & Ireland,Stationery & Wrap,70983.94,437378.33,21005.97,55456.70
+2010,11,2010-11,UK & Ireland,Stationery & Wrap,86699.38,524077.71,15715.44,69220.43
+2010,12,2010-12,UK & Ireland,Stationery & Wrap,42358.99,566436.70,-44340.39,66680.77
+2011,1,2011-01,UK & Ireland,Stationery & Wrap,28736.52,28736.52,-13622.47,52598.30
+2011,2,2011-02,UK & Ireland,Stationery & Wrap,28634.59,57371.11,-101.93,33243.37
+2011,3,2011-03,UK & Ireland,Stationery & Wrap,41499.60,98870.71,12865.01,32956.90
+2011,4,2011-04,UK & Ireland,Stationery & Wrap,40318.96,139189.67,-1180.64,36817.72
+2011,5,2011-05,UK & Ireland,Stationery & Wrap,36859.25,176048.92,-3459.71,39559.27
+2011,6,2011-06,UK & Ireland,Stationery & Wrap,33284.86,209333.78,-3574.39,36821.02
+2011,7,2011-07,UK & Ireland,Stationery & Wrap,35083.91,244417.69,1799.05,35076.01
+2011,8,2011-08,UK & Ireland,Stationery & Wrap,34347.36,278765.05,-736.55,34238.71
+2011,9,2011-09,UK & Ireland,Stationery & Wrap,47588.04,326353.09,13240.68,39006.44
+2011,10,2011-10,UK & Ireland,Stationery & Wrap,56461.33,382814.42,8873.29,46132.24
+2011,11,2011-11,UK & Ireland,Stationery & Wrap,83986.35,466800.77,27525.02,62678.57
+2011,12,2011-12,UK & Ireland,Stationery & Wrap,189315.81,656116.58,105329.46,109921.16
+2009,12,2009-12,UK & Ireland,Toys & Games,12744.89,12744.89,,12744.89
+2010,1,2010-01,UK & Ireland,Toys & Games,15723.64,15723.64,2978.75,14234.27
+2010,2,2010-02,UK & Ireland,Toys & Games,17645.78,33369.42,1922.14,15371.44
+2010,3,2010-03,UK & Ireland,Toys & Games,35486.20,68855.62,17840.42,22951.87
+2010,4,2010-04,UK & Ireland,Toys & Games,40594.72,109450.34,5108.52,31242.23
+2010,5,2010-05,UK & Ireland,Toys & Games,46806.32,156256.66,6211.60,40962.41
+2010,6,2010-06,UK & Ireland,Toys & Games,36821.65,193078.31,-9984.67,41407.56
+2010,7,2010-07,UK & Ireland,Toys & Games,24909.27,217987.58,-11912.38,36179.08
+2010,8,2010-08,UK & Ireland,Toys & Games,27379.59,245367.17,2470.32,29703.50
+2010,9,2010-09,UK & Ireland,Toys & Games,38752.21,284119.38,11372.62,30347.02
+2010,10,2010-10,UK & Ireland,Toys & Games,39536.38,323655.76,784.17,35222.73
+2010,11,2010-11,UK & Ireland,Toys & Games,47569.03,371224.79,8032.65,41952.54
+2010,12,2010-12,UK & Ireland,Toys & Games,17446.68,388671.47,-30122.35,34850.70
+2011,1,2011-01,UK & Ireland,Toys & Games,19442.91,19442.91,1996.23,28152.87
+2011,2,2011-02,UK & Ireland,Toys & Games,22951.30,42394.21,3508.39,19946.96
+2011,3,2011-03,UK & Ireland,Toys & Games,40620.89,83015.10,17669.59,27671.70
+2011,4,2011-04,UK & Ireland,Toys & Games,33796.48,116811.58,-6824.41,32456.22
+2011,5,2011-05,UK & Ireland,Toys & Games,48658.16,165469.74,14861.68,41025.18
+2011,6,2011-06,UK & Ireland,Toys & Games,33930.99,199400.73,-14727.17,38795.21
+2011,7,2011-07,UK & Ireland,Toys & Games,39185.78,238586.51,5254.79,40591.64
+2011,8,2011-08,UK & Ireland,Toys & Games,36007.40,274593.91,-3178.38,36374.72
+2011,9,2011-09,UK & Ireland,Toys & Games,31692.91,306286.82,-4314.49,35628.70
+2011,10,2011-10,UK & Ireland,Toys & Games,41231.97,347518.79,9539.06,36310.76
+2011,11,2011-11,UK & Ireland,Toys & Games,43425.40,390944.19,2193.43,38783.43
+2011,12,2011-12,UK & Ireland,Toys & Games,11748.21,402692.40,-31677.19,32135.19
+2009,12,2009-12,Western Europe,Bags & Storage,3972.74,3972.74,,3972.74
+2010,1,2010-01,Western Europe,Bags & Storage,13311.87,13311.87,9339.13,8642.31
+2010,2,2010-02,Western Europe,Bags & Storage,9383.74,22695.61,-3928.13,8889.45
+2010,3,2010-03,Western Europe,Bags & Storage,11732.04,34427.65,2348.30,11475.88
+2010,4,2010-04,Western Europe,Bags & Storage,12154.16,46581.81,422.12,11089.98
+2010,5,2010-05,Western Europe,Bags & Storage,10251.04,56832.85,-1903.12,11379.08
+2010,6,2010-06,Western Europe,Bags & Storage,16675.54,73508.39,6424.50,13026.91
+2010,7,2010-07,Western Europe,Bags & Storage,7692.31,81200.70,-8983.23,11539.63
+2010,8,2010-08,Western Europe,Bags & Storage,13293.32,94494.02,5601.01,12553.72
+2010,9,2010-09,Western Europe,Bags & Storage,14930.96,109424.98,1637.64,11972.20
+2010,10,2010-10,Western Europe,Bags & Storage,10652.71,120077.69,-4278.25,12959.00
+2010,11,2010-11,Western Europe,Bags & Storage,18496.55,138574.24,7843.84,14693.41
+2010,12,2010-12,Western Europe,Bags & Storage,5864.74,144438.98,-12631.81,11671.33
+2011,1,2011-01,Western Europe,Bags & Storage,17008.60,17008.60,11143.86,13789.96
+2011,2,2011-02,Western Europe,Bags & Storage,8345.54,25354.14,-8663.06,10406.29
+2011,3,2011-03,Western Europe,Bags & Storage,12246.11,37600.25,3900.57,12533.42
+2011,4,2011-04,Western Europe,Bags & Storage,6086.11,43686.36,-6160.00,8892.59
+2011,5,2011-05,Western Europe,Bags & Storage,15888.65,59575.01,9802.54,11406.96
+2011,6,2011-06,Western Europe,Bags & Storage,19312.77,78887.78,3424.12,13762.51
+2011,7,2011-07,Western Europe,Bags & Storage,6484.29,85372.07,-12828.48,13895.24
+2011,8,2011-08,Western Europe,Bags & Storage,18540.94,103913.01,12056.65,14779.33
+2011,9,2011-09,Western Europe,Bags & Storage,15066.51,118979.52,-3474.43,13363.91
+2011,10,2011-10,Western Europe,Bags & Storage,18649.58,137629.10,3583.07,17419.01
+2011,11,2011-11,Western Europe,Bags & Storage,15859.67,153488.77,-2789.91,16525.25
+2011,12,2011-12,Western Europe,Bags & Storage,4293.02,157781.79,-11566.65,12934.09
+2009,12,2009-12,Western Europe,Christmas & Seasonal,920.40,920.40,,920.40
+2010,1,2010-01,Western Europe,Christmas & Seasonal,715.31,715.31,-205.09,817.86
+2010,2,2010-02,Western Europe,Christmas & Seasonal,470.76,1186.07,-244.55,702.16
+2010,3,2010-03,Western Europe,Christmas & Seasonal,995.04,2181.11,524.28,727.04
+2010,4,2010-04,Western Europe,Christmas & Seasonal,184.99,2366.10,-810.05,550.26
+2010,5,2010-05,Western Europe,Christmas & Seasonal,309.36,2675.46,124.37,496.46
+2010,6,2010-06,Western Europe,Christmas & Seasonal,304.40,2979.86,-4.96,266.25
+2010,7,2010-07,Western Europe,Christmas & Seasonal,1603.90,4583.76,1299.50,739.22
+2010,8,2010-08,Western Europe,Christmas & Seasonal,1360.37,5944.13,-243.53,1089.56
+2010,9,2010-09,Western Europe,Christmas & Seasonal,3853.69,9797.82,2493.32,2272.65
+2010,10,2010-10,Western Europe,Christmas & Seasonal,5745.75,15543.57,1892.06,3653.27
+2010,11,2010-11,Western Europe,Christmas & Seasonal,5260.02,20803.59,-485.73,4953.15
+2010,12,2010-12,Western Europe,Christmas & Seasonal,1283.03,22086.62,-3976.99,4096.27
+2011,1,2011-01,Western Europe,Christmas & Seasonal,686.70,686.70,-596.33,2409.92
+2011,2,2011-02,Western Europe,Christmas & Seasonal,785.46,1472.16,98.76,918.40
+2011,3,2011-03,Western Europe,Christmas & Seasonal,662.96,2135.12,-122.50,711.71
+2011,4,2011-04,Western Europe,Christmas & Seasonal,59.00,2194.12,-603.96,502.47
+2011,5,2011-05,Western Europe,Christmas & Seasonal,360.36,2554.48,301.36,360.77
+2011,6,2011-06,Western Europe,Christmas & Seasonal,300.61,2855.09,-59.75,239.99
+2011,7,2011-07,Western Europe,Christmas & Seasonal,314.73,3169.82,14.12,325.23
+2011,8,2011-08,Western Europe,Christmas & Seasonal,2877.31,6047.13,2562.58,1164.22
+2011,9,2011-09,Western Europe,Christmas & Seasonal,3157.39,9204.52,280.08,2116.48
+2011,10,2011-10,Western Europe,Christmas & Seasonal,5352.54,14557.06,2195.15,3795.75
+2011,11,2011-11,Western Europe,Christmas & Seasonal,5935.83,20492.89,583.29,4815.25
+2011,12,2011-12,Western Europe,Christmas & Seasonal,1098.80,21591.69,-4837.03,4129.06
+2009,12,2009-12,Western Europe,Garden & Outdoor,2389.21,2389.21,,2389.21
+2010,1,2010-01,Western Europe,Garden & Outdoor,961.74,961.74,-1427.47,1675.48
+2010,2,2010-02,Western Europe,Garden & Outdoor,915.51,1877.25,-46.23,1422.15
+2010,3,2010-03,Western Europe,Garden & Outdoor,2411.16,4288.41,1495.65,1429.47
+2010,4,2010-04,Western Europe,Garden & Outdoor,1418.27,5706.68,-992.89,1581.65
+2010,5,2010-05,Western Europe,Garden & Outdoor,1798.66,7505.34,380.39,1876.03
+2010,6,2010-06,Western Europe,Garden & Outdoor,1005.40,8510.74,-793.26,1407.44
+2010,7,2010-07,Western Europe,Garden & Outdoor,631.76,9142.50,-373.64,1145.27
+2010,8,2010-08,Western Europe,Garden & Outdoor,285.87,9428.37,-345.89,641.01
+2010,9,2010-09,Western Europe,Garden & Outdoor,1217.72,10646.09,931.85,711.78
+2010,10,2010-10,Western Europe,Garden & Outdoor,795.72,11441.81,-422.00,766.44
+2010,11,2010-11,Western Europe,Garden & Outdoor,3838.06,15279.87,3042.34,1950.50
+2010,12,2010-12,Western Europe,Garden & Outdoor,1085.06,16364.93,-2753.00,1906.28
+2011,1,2011-01,Western Europe,Garden & Outdoor,973.94,973.94,-111.12,1965.69
+2011,2,2011-02,Western Europe,Garden & Outdoor,1006.32,1980.26,32.38,1021.77
+2011,3,2011-03,Western Europe,Garden & Outdoor,987.28,2967.54,-19.04,989.18
+2011,4,2011-04,Western Europe,Garden & Outdoor,837.09,3804.63,-150.19,943.56
+2011,5,2011-05,Western Europe,Garden & Outdoor,3770.19,7574.82,2933.10,1864.85
+2011,6,2011-06,Western Europe,Garden & Outdoor,1409.38,8984.20,-2360.81,2005.55
+2011,7,2011-07,Western Europe,Garden & Outdoor,1138.31,10122.51,-271.07,2105.96
+2011,8,2011-08,Western Europe,Garden & Outdoor,1169.07,11291.58,30.76,1238.92
+2011,9,2011-09,Western Europe,Garden & Outdoor,1276.47,12568.05,107.40,1194.62
+2011,10,2011-10,Western Europe,Garden & Outdoor,1263.81,13831.86,-12.66,1236.45
+2011,11,2011-11,Western Europe,Garden & Outdoor,1583.27,15415.13,319.46,1374.52
+2011,12,2011-12,Western Europe,Garden & Outdoor,1004.35,16419.48,-578.92,1283.81
+2009,12,2009-12,Western Europe,Gifts & Other,3561.42,3561.42,,3561.42
+2010,1,2010-01,Western Europe,Gifts & Other,5551.15,5551.15,1989.73,4556.29
+2010,2,2010-02,Western Europe,Gifts & Other,3770.58,9321.73,-1780.57,4294.38
+2010,3,2010-03,Western Europe,Gifts & Other,5058.25,14379.98,1287.67,4793.33
+2010,4,2010-04,Western Europe,Gifts & Other,5308.92,19688.90,250.67,4712.58
+2010,5,2010-05,Western Europe,Gifts & Other,6380.42,26069.32,1071.50,5582.53
+2010,6,2010-06,Western Europe,Gifts & Other,5484.55,31553.87,-895.87,5724.63
+2010,7,2010-07,Western Europe,Gifts & Other,4525.04,36078.91,-959.51,5463.34
+2010,8,2010-08,Western Europe,Gifts & Other,5090.58,41169.49,565.54,5033.39
+2010,9,2010-09,Western Europe,Gifts & Other,6355.11,47524.60,1264.53,5323.58
+2010,10,2010-10,Western Europe,Gifts & Other,6119.66,53644.26,-235.45,5855.12
+2010,11,2010-11,Western Europe,Gifts & Other,11322.73,64966.99,5203.07,7932.50
+2010,12,2010-12,Western Europe,Gifts & Other,3090.55,68057.54,-8232.18,6844.31
+2011,1,2011-01,Western Europe,Gifts & Other,5574.28,5574.28,2483.73,6662.52
+2011,2,2011-02,Western Europe,Gifts & Other,1959.82,7534.10,-3614.46,3541.55
+2011,3,2011-03,Western Europe,Gifts & Other,6044.59,13578.69,4084.77,4526.23
+2011,4,2011-04,Western Europe,Gifts & Other,3432.31,17011.00,-2612.28,3812.24
+2011,5,2011-05,Western Europe,Gifts & Other,6363.06,23374.06,2930.75,5279.99
+2011,6,2011-06,Western Europe,Gifts & Other,5649.19,29023.25,-713.87,5148.19
+2011,7,2011-07,Western Europe,Gifts & Other,3674.75,32698.00,-1974.44,5229.00
+2011,8,2011-08,Western Europe,Gifts & Other,6159.06,38857.06,2484.31,5161.00
+2011,9,2011-09,Western Europe,Gifts & Other,8206.74,47063.80,2047.68,6013.52
+2011,10,2011-10,Western Europe,Gifts & Other,11348.42,58412.22,3141.68,8571.41
+2011,11,2011-11,Western Europe,Gifts & Other,10014.91,68427.13,-1333.51,9856.69
+2011,12,2011-12,Western Europe,Gifts & Other,2376.26,70803.39,-7638.65,7913.20
+2009,12,2009-12,Western Europe,Home Decor,4475.32,4475.32,,4475.32
+2010,1,2010-01,Western Europe,Home Decor,3774.20,3774.20,-701.12,4124.76
+2010,2,2010-02,Western Europe,Home Decor,2809.55,6583.75,-964.65,3686.36
+2010,3,2010-03,Western Europe,Home Decor,5406.68,11990.43,2597.13,3996.81
+2010,4,2010-04,Western Europe,Home Decor,2063.70,14054.13,-3342.98,3426.64
+2010,5,2010-05,Western Europe,Home Decor,5878.56,19932.69,3814.86,4449.65
+2010,6,2010-06,Western Europe,Home Decor,3086.65,23019.34,-2791.91,3676.30
+2010,7,2010-07,Western Europe,Home Decor,2485.99,25505.33,-600.66,3817.07
+2010,8,2010-08,Western Europe,Home Decor,2992.30,28497.63,506.31,2854.98
+2010,9,2010-09,Western Europe,Home Decor,9600.51,38098.14,6608.21,5026.27
+2010,10,2010-10,Western Europe,Home Decor,6428.42,44526.56,-3172.09,6340.41
+2010,11,2010-11,Western Europe,Home Decor,13953.29,58479.85,7524.87,9994.07
+2010,12,2010-12,Western Europe,Home Decor,3466.88,61946.73,-10486.41,7949.53
+2011,1,2011-01,Western Europe,Home Decor,2693.76,2693.76,-773.12,6704.64
+2011,2,2011-02,Western Europe,Home Decor,4830.36,7524.12,2136.60,3663.67
+2011,3,2011-03,Western Europe,Home Decor,2888.01,10412.13,-1942.35,3470.71
+2011,4,2011-04,Western Europe,Home Decor,1535.34,11947.47,-1352.67,3084.57
+2011,5,2011-05,Western Europe,Home Decor,6992.46,18939.93,5457.12,3805.27
+2011,6,2011-06,Western Europe,Home Decor,3833.10,22773.03,-3159.36,4120.30
+2011,7,2011-07,Western Europe,Home Decor,2674.77,25447.80,-1158.33,4500.11
+2011,8,2011-08,Western Europe,Home Decor,6329.03,31776.83,3654.26,4278.97
+2011,9,2011-09,Western Europe,Home Decor,6481.90,38258.73,152.87,5161.90
+2011,10,2011-10,Western Europe,Home Decor,10453.09,48711.82,3971.19,7754.67
+2011,11,2011-11,Western Europe,Home Decor,8617.09,57328.91,-1836.00,8517.36
+2011,12,2011-12,Western Europe,Home Decor,1473.37,58802.28,-7143.72,6847.85
+2009,12,2009-12,Western Europe,Jewellery & Fashion,632.55,632.55,,632.55
+2010,1,2010-01,Western Europe,Jewellery & Fashion,1006.50,1006.50,373.95,819.53
+2010,2,2010-02,Western Europe,Jewellery & Fashion,537.00,1543.50,-469.50,725.35
+2010,3,2010-03,Western Europe,Jewellery & Fashion,1167.15,2710.65,630.15,903.55
+2010,4,2010-04,Western Europe,Jewellery & Fashion,450.35,3161.00,-716.80,718.17
+2010,5,2010-05,Western Europe,Jewellery & Fashion,1164.95,4325.95,714.60,927.48
+2010,6,2010-06,Western Europe,Jewellery & Fashion,746.90,5072.85,-418.05,787.40
+2010,7,2010-07,Western Europe,Jewellery & Fashion,962.15,6035.00,215.25,958.00
+2010,8,2010-08,Western Europe,Jewellery & Fashion,1090.35,7125.35,128.20,933.13
+2010,9,2010-09,Western Europe,Jewellery & Fashion,1637.84,8763.19,547.49,1230.11
+2010,10,2010-10,Western Europe,Jewellery & Fashion,610.83,9374.02,-1027.01,1113.01
+2010,11,2010-11,Western Europe,Jewellery & Fashion,1135.21,10509.23,524.38,1127.96
+2010,12,2010-12,Western Europe,Jewellery & Fashion,287.66,10796.89,-847.55,677.90
+2011,1,2011-01,Western Europe,Jewellery & Fashion,1988.88,1988.88,1701.22,1137.25
+2011,2,2011-02,Western Europe,Jewellery & Fashion,600.15,2589.03,-1388.73,958.90
+2011,3,2011-03,Western Europe,Jewellery & Fashion,362.90,2951.93,-237.25,983.98
+2011,4,2011-04,Western Europe,Jewellery & Fashion,184.20,3136.13,-178.70,382.42
+2011,5,2011-05,Western Europe,Jewellery & Fashion,1349.58,4485.71,1165.38,632.23
+2011,6,2011-06,Western Europe,Jewellery & Fashion,607.72,5093.43,-741.86,713.83
+2011,7,2011-07,Western Europe,Jewellery & Fashion,731.16,5824.59,123.44,896.15
+2011,8,2011-08,Western Europe,Jewellery & Fashion,1360.69,7185.28,629.53,899.86
+2011,9,2011-09,Western Europe,Jewellery & Fashion,1678.51,8863.79,317.82,1256.79
+2011,10,2011-10,Western Europe,Jewellery & Fashion,1385.81,10249.60,-292.70,1475.00
+2011,11,2011-11,Western Europe,Jewellery & Fashion,878.11,11127.71,-507.70,1314.14
+2011,12,2011-12,Western Europe,Jewellery & Fashion,282.27,11409.98,-595.84,848.73
+2009,12,2009-12,Western Europe,Kitchen & Dining,9479.69,9479.69,,9479.69
+2010,1,2010-01,Western Europe,Kitchen & Dining,14451.32,14451.32,4971.63,11965.51
+2010,2,2010-02,Western Europe,Kitchen & Dining,10104.59,24555.91,-4346.73,11345.20
+2010,3,2010-03,Western Europe,Kitchen & Dining,11429.44,35985.35,1324.85,11995.12
+2010,4,2010-04,Western Europe,Kitchen & Dining,9022.08,45007.43,-2407.36,10185.37
+2010,5,2010-05,Western Europe,Kitchen & Dining,16700.76,61708.19,7678.68,12384.09
+2010,6,2010-06,Western Europe,Kitchen & Dining,13355.13,75063.32,-3345.63,13025.99
+2010,7,2010-07,Western Europe,Kitchen & Dining,9095.47,84158.79,-4259.66,13050.45
+2010,8,2010-08,Western Europe,Kitchen & Dining,20612.88,104771.67,11517.41,14354.49
+2010,9,2010-09,Western Europe,Kitchen & Dining,22831.20,127602.87,2218.32,17513.18
+2010,10,2010-10,Western Europe,Kitchen & Dining,16037.49,143640.36,-6793.71,19827.19
+2010,11,2010-11,Western Europe,Kitchen & Dining,27096.59,170736.95,11059.10,21988.43
+2010,12,2010-12,Western Europe,Kitchen & Dining,12612.65,183349.60,-14483.94,18582.24
+2011,1,2011-01,Western Europe,Kitchen & Dining,22596.83,22596.83,9984.18,20768.69
+2011,2,2011-02,Western Europe,Kitchen & Dining,16812.81,39409.64,-5784.02,17340.76
+2011,3,2011-03,Western Europe,Kitchen & Dining,22494.79,61904.43,5681.98,20634.81
+2011,4,2011-04,Western Europe,Kitchen & Dining,6465.10,68369.53,-16029.69,15257.57
+2011,5,2011-05,Western Europe,Kitchen & Dining,26687.14,95056.67,20222.04,18549.01
+2011,6,2011-06,Western Europe,Kitchen & Dining,22730.76,117787.43,-3956.38,18627.67
+2011,7,2011-07,Western Europe,Kitchen & Dining,11410.27,129197.70,-11320.49,20276.06
+2011,8,2011-08,Western Europe,Kitchen & Dining,28942.21,158139.91,17531.94,21027.75
+2011,9,2011-09,Western Europe,Kitchen & Dining,25589.88,183729.79,-3352.33,21980.79
+2011,10,2011-10,Western Europe,Kitchen & Dining,30088.64,213818.43,4498.76,28206.91
+2011,11,2011-11,Western Europe,Kitchen & Dining,30120.02,243938.45,31.38,28599.51
+2011,12,2011-12,Western Europe,Kitchen & Dining,7354.29,251292.74,-22765.73,22520.98
+2009,12,2009-12,Western Europe,Lighting & Candles,3046.82,3046.82,,3046.82
+2010,1,2010-01,Western Europe,Lighting & Candles,3988.24,3988.24,941.42,3517.53
+2010,2,2010-02,Western Europe,Lighting & Candles,3355.43,7343.67,-632.81,3463.50
+2010,3,2010-03,Western Europe,Lighting & Candles,4882.90,12226.57,1527.47,4075.52
+2010,4,2010-04,Western Europe,Lighting & Candles,1935.66,14162.23,-2947.24,3391.33
+2010,5,2010-05,Western Europe,Lighting & Candles,4536.81,18699.04,2601.15,3785.12
+2010,6,2010-06,Western Europe,Lighting & Candles,3301.24,22000.28,-1235.57,3257.90
+2010,7,2010-07,Western Europe,Lighting & Candles,1128.42,23128.70,-2172.82,2988.82
+2010,8,2010-08,Western Europe,Lighting & Candles,3874.52,27003.22,2746.10,2768.06
+2010,9,2010-09,Western Europe,Lighting & Candles,3962.69,30965.91,88.17,2988.54
+2010,10,2010-10,Western Europe,Lighting & Candles,3730.91,34696.82,-231.78,3856.04
+2010,11,2010-11,Western Europe,Lighting & Candles,6093.90,40790.72,2362.99,4595.83
+2010,12,2010-12,Western Europe,Lighting & Candles,1619.76,42410.48,-4474.14,3814.86
+2011,1,2011-01,Western Europe,Lighting & Candles,3138.51,3138.51,1518.75,3617.39
+2011,2,2011-02,Western Europe,Lighting & Candles,2137.62,5276.13,-1000.89,2298.63
+2011,3,2011-03,Western Europe,Lighting & Candles,1376.00,6652.13,-761.62,2217.38
+2011,4,2011-04,Western Europe,Lighting & Candles,595.09,7247.22,-780.91,1369.57
+2011,5,2011-05,Western Europe,Lighting & Candles,5182.14,12429.36,4587.05,2384.41
+2011,6,2011-06,Western Europe,Lighting & Candles,4308.38,16737.74,-873.76,3361.87
+2011,7,2011-07,Western Europe,Lighting & Candles,1012.49,17750.23,-3295.89,3501.00
+2011,8,2011-08,Western Europe,Lighting & Candles,5102.41,22852.64,4089.92,3474.43
+2011,9,2011-09,Western Europe,Lighting & Candles,4276.24,27128.88,-826.17,3463.71
+2011,10,2011-10,Western Europe,Lighting & Candles,11651.94,38780.82,7375.70,7010.20
+2011,11,2011-11,Western Europe,Lighting & Candles,8896.47,47677.29,-2755.47,8274.88
+2011,12,2011-12,Western Europe,Lighting & Candles,4102.69,51779.98,-4793.78,8217.03
+2009,12,2009-12,Western Europe,Stationery & Wrap,1795.70,1795.70,,1795.70
+2010,1,2010-01,Western Europe,Stationery & Wrap,3080.38,3080.38,1284.68,2438.04
+2010,2,2010-02,Western Europe,Stationery & Wrap,1475.43,4555.81,-1604.95,2117.17
+2010,3,2010-03,Western Europe,Stationery & Wrap,3599.47,8155.28,2124.04,2718.43
+2010,4,2010-04,Western Europe,Stationery & Wrap,4180.04,12335.32,580.57,3084.98
+2010,5,2010-05,Western Europe,Stationery & Wrap,3504.02,15839.34,-676.02,3761.18
+2010,6,2010-06,Western Europe,Stationery & Wrap,4590.60,20429.94,1086.58,4091.55
+2010,7,2010-07,Western Europe,Stationery & Wrap,2669.43,23099.37,-1921.17,3588.02
+2010,8,2010-08,Western Europe,Stationery & Wrap,4310.64,27410.01,1641.21,3856.89
+2010,9,2010-09,Western Europe,Stationery & Wrap,5373.17,32783.18,1062.53,4117.75
+2010,10,2010-10,Western Europe,Stationery & Wrap,6358.98,39142.16,985.81,5347.60
+2010,11,2010-11,Western Europe,Stationery & Wrap,8412.07,47554.23,2053.09,6714.74
+2010,12,2010-12,Western Europe,Stationery & Wrap,1844.07,49398.30,-6568.00,5538.37
+2011,1,2011-01,Western Europe,Stationery & Wrap,4738.36,4738.36,2894.29,4998.17
+2011,2,2011-02,Western Europe,Stationery & Wrap,4983.60,9721.96,245.24,3855.34
+2011,3,2011-03,Western Europe,Stationery & Wrap,3764.25,13486.21,-1219.35,4495.40
+2011,4,2011-04,Western Europe,Stationery & Wrap,1207.86,14694.07,-2556.39,3318.57
+2011,5,2011-05,Western Europe,Stationery & Wrap,3655.20,18349.27,2447.34,2875.77
+2011,6,2011-06,Western Europe,Stationery & Wrap,3878.75,22228.02,223.55,2913.94
+2011,7,2011-07,Western Europe,Stationery & Wrap,1900.79,24128.81,-1977.96,3144.91
+2011,8,2011-08,Western Europe,Stationery & Wrap,4917.66,29046.47,3016.87,3565.73
+2011,9,2011-09,Western Europe,Stationery & Wrap,4688.69,33735.16,-228.97,3835.71
+2011,10,2011-10,Western Europe,Stationery & Wrap,9953.14,43688.30,5264.45,6519.83
+2011,11,2011-11,Western Europe,Stationery & Wrap,6889.20,50577.50,-3063.94,7177.01
+2011,12,2011-12,Western Europe,Stationery & Wrap,3447.72,54025.22,-3441.48,6763.35
+2009,12,2009-12,Western Europe,Toys & Games,2089.18,2089.18,,2089.18
+2010,1,2010-01,Western Europe,Toys & Games,2343.40,2343.40,254.22,2216.29
+2010,2,2010-02,Western Europe,Toys & Games,3394.10,5737.50,1050.70,2608.89
+2010,3,2010-03,Western Europe,Toys & Games,3040.31,8777.81,-353.79,2925.94
+2010,4,2010-04,Western Europe,Toys & Games,3999.51,12777.32,959.20,3477.97
+2010,5,2010-05,Western Europe,Toys & Games,3426.21,16203.53,-573.30,3488.68
+2010,6,2010-06,Western Europe,Toys & Games,4307.78,20511.31,881.57,3911.17
+2010,7,2010-07,Western Europe,Toys & Games,2369.80,22881.11,-1937.98,3367.93
+2010,8,2010-08,Western Europe,Toys & Games,1755.12,24636.23,-614.68,2810.90
+2010,9,2010-09,Western Europe,Toys & Games,8231.03,32867.26,6475.91,4118.65
+2010,10,2010-10,Western Europe,Toys & Games,4564.04,37431.30,-3666.99,4850.06
+2010,11,2010-11,Western Europe,Toys & Games,5478.36,42909.66,914.32,6091.14
+2010,12,2010-12,Western Europe,Toys & Games,2356.16,45265.82,-3122.20,4132.85
+2011,1,2011-01,Western Europe,Toys & Games,3778.69,3778.69,1422.53,3871.07
+2011,2,2011-02,Western Europe,Toys & Games,2622.59,6401.28,-1156.10,2919.15
+2011,3,2011-03,Western Europe,Toys & Games,3820.57,10221.85,1197.98,3407.28
+2011,4,2011-04,Western Europe,Toys & Games,1508.76,11730.61,-2311.81,2650.64
+2011,5,2011-05,Western Europe,Toys & Games,5348.12,17078.73,3839.36,3559.15
+2011,6,2011-06,Western Europe,Toys & Games,3172.16,20250.89,-2175.96,3343.01
+2011,7,2011-07,Western Europe,Toys & Games,1412.23,21663.12,-1759.93,3310.84
+2011,8,2011-08,Western Europe,Toys & Games,4663.15,26326.27,3250.92,3082.51
+2011,9,2011-09,Western Europe,Toys & Games,6161.32,32487.59,1498.17,4078.90
+2011,10,2011-10,Western Europe,Toys & Games,5982.42,38470.01,-178.90,5602.30
+2011,11,2011-11,Western Europe,Toys & Games,4941.72,43411.73,-1040.70,5695.15
+2011,12,2011-12,Western Europe,Toys & Games,1670.27,45082.00,-3271.45,4198.14

@@ -1,0 +1,854 @@
+year,region,store_name,country,category,revenue,units,order_lines,invoices,avg_discount_pct,share_of_region
+2009,Northern Europe,Denmark Online,Denmark,Lighting & Candles,1309.80,540,4,2,0.1217,0.8402
+2009,Northern Europe,Finland Online,Finland,Kitchen & Dining,469.08,132,3,1,0.0320,0.7903
+2009,Northern Europe,Sweden Online,Sweden,Lighting & Candles,208.80,144,1,1,0.1212,0.1339
+2009,Northern Europe,Norway Online,Norway,Bags & Storage,147.15,59,7,1,0.0000,1.0000
+2009,Northern Europe,Norway Online,Norway,Kitchen & Dining,109.15,49,6,1,0.0000,0.1839
+2009,Northern Europe,Sweden Online,Sweden,Stationery & Wrap,76.50,30,1,1,0.1356,0.9075
+2009,Northern Europe,Denmark Online,Denmark,Gifts & Other,40.56,24,2,1,0.0000,0.5833
+2009,Northern Europe,Norway Online,Norway,Lighting & Candles,40.23,27,1,1,0.0000,0.0258
+2009,Northern Europe,Norway Online,Norway,Gifts & Other,28.98,26,3,1,0.0000,0.4167
+2009,Northern Europe,Norway Online,Norway,Home Decor,17.00,2,1,1,0.0000,1.0000
+2009,Northern Europe,Denmark Online,Denmark,Kitchen & Dining,15.30,6,1,1,0.0000,0.0258
+2009,Northern Europe,Norway Online,Norway,Christmas & Seasonal,15.00,4,1,1,0.0000,1.0000
+2009,Northern Europe,Norway Online,Norway,Stationery & Wrap,7.80,12,1,1,0.0000,0.0925
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Stationery & Wrap,197.37,289,12,1,0.0000,0.6502
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Gifts & Other,106.96,114,15,1,0.0000,0.7832
+2009,Rest of World,Australia Online,Australia,Stationery & Wrap,106.20,36,3,1,0.0000,0.3498
+2009,Rest of World,Australia Online,Australia,Kitchen & Dining,63.00,44,4,2,0.0000,0.5058
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Kitchen & Dining,61.55,15,11,1,0.0000,0.4942
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Bags & Storage,55.96,54,3,1,0.0000,0.5713
+2009,Rest of World,Australia Online,Australia,Bags & Storage,42.00,40,3,1,0.0000,0.4287
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Home Decor,33.95,13,2,1,0.0000,1.0000
+2009,Rest of World,Australia Online,Australia,Gifts & Other,29.60,10,2,1,0.0000,0.2168
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Lighting & Candles,24.41,13,5,1,0.1023,0.5447
+2009,Rest of World,Australia Online,Australia,Lighting & Candles,20.40,24,1,1,0.0000,0.4553
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Jewellery & Fashion,17.70,6,3,1,0.0000,1.0000
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Garden & Outdoor,15.85,13,2,1,0.0000,1.0000
+2009,Rest of World,Australia Online,Australia,Christmas & Seasonal,9.90,6,1,1,0.0000,1.0000
+2009,Rest of World,United Arab Emirates Online,United Arab Emirates,Toys & Games,3.95,3,3,1,0.0000,1.0000
+2009,Southern & Eastern Europe,Spain Online,Spain,Kitchen & Dining,3654.16,1126,56,4,0.0149,0.6268
+2009,Southern & Eastern Europe,Spain Online,Spain,Gifts & Other,1293.36,820,53,3,0.0052,0.6308
+2009,Southern & Eastern Europe,Spain Online,Spain,Bags & Storage,1095.20,544,56,2,0.0000,0.4639
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Home Decor,960.18,318,55,3,0.0271,0.5590
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Kitchen & Dining,940.78,414,33,2,0.0122,0.1614
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Bags & Storage,797.61,457,24,2,0.0153,0.3378
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Kitchen & Dining,753.75,229,38,4,0.0000,0.1293
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Gifts & Other,546.52,192,28,3,0.0000,0.2665
+2009,Southern & Eastern Europe,Spain Online,Spain,Lighting & Candles,501.30,190,12,4,0.0887,0.5428
+2009,Southern & Eastern Europe,Spain Online,Spain,Jewellery & Fashion,452.70,138,14,3,0.0000,0.5943
+2009,Southern & Eastern Europe,Spain Online,Spain,Home Decor,349.84,192,18,3,0.0168,0.2037
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Bags & Storage,337.90,122,23,3,0.0000,0.1431
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Garden & Outdoor,284.87,65,12,2,0.1021,0.4093
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Lighting & Candles,272.11,147,18,2,0.0000,0.2946
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Stationery & Wrap,267.00,287,14,2,0.0000,0.3341
+2009,Southern & Eastern Europe,Italy Online,Italy,Kitchen & Dining,236.85,51,9,1,0.0112,0.0406
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Home Decor,220.74,98,7,2,0.0141,0.1285
+2009,Southern & Eastern Europe,Spain Online,Spain,Garden & Outdoor,213.48,76,7,3,0.0314,0.3067
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Stationery & Wrap,202.70,440,7,4,0.0544,0.2536
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Garden & Outdoor,174.00,144,5,1,0.0000,0.2500
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Jewellery & Fashion,163.95,33,5,1,0.0000,0.2152
+2009,Southern & Eastern Europe,Greece Online,Greece,Home Decor,154.88,104,8,1,0.0000,0.0902
+2009,Southern & Eastern Europe,Poland Online,Poland,Kitchen & Dining,143.62,78,7,1,0.0000,0.0246
+2009,Southern & Eastern Europe,Spain Online,Spain,Stationery & Wrap,135.64,164,13,3,0.0000,0.1697
+2009,Southern & Eastern Europe,Poland Online,Poland,Stationery & Wrap,120.60,108,9,1,0.0000,0.1509
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Toys & Games,114.30,78,5,1,0.0000,0.6743
+2009,Southern & Eastern Europe,Greece Online,Greece,Gifts & Other,113.10,74,7,1,0.0190,0.0552
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Jewellery & Fashion,102.05,19,4,2,0.0325,0.1340
+2009,Southern & Eastern Europe,Greece Online,Greece,Kitchen & Dining,100.93,55,7,1,0.0000,0.0173
+2009,Southern & Eastern Europe,Greece Online,Greece,Stationery & Wrap,73.26,66,7,1,0.0000,0.0917
+2009,Southern & Eastern Europe,Italy Online,Italy,Bags & Storage,68.35,37,5,1,0.0000,0.0289
+2009,Southern & Eastern Europe,Poland Online,Poland,Bags & Storage,62.00,32,3,1,0.0000,0.0263
+2009,Southern & Eastern Europe,Greece Online,Greece,Lighting & Candles,60.10,38,4,1,0.0000,0.0651
+2009,Southern & Eastern Europe,Italy Online,Italy,Lighting & Candles,60.00,48,2,1,0.0000,0.0650
+2009,Southern & Eastern Europe,Spain Online,Spain,Christmas & Seasonal,58.50,22,3,3,0.0000,0.3717
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Gifts & Other,57.20,38,3,1,0.0000,0.0279
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Toys & Games,55.20,24,4,3,0.0000,0.3257
+2009,Southern & Eastern Europe,Greece Online,Greece,Jewellery & Fashion,43.08,24,2,1,0.0000,0.0566
+2009,Southern & Eastern Europe,Greece Online,Greece,Christmas & Seasonal,41.88,60,4,1,0.0000,0.2661
+2009,Southern & Eastern Europe,Portugal Online,Portugal,Lighting & Candles,30.00,24,1,1,0.0000,0.0325
+2009,Southern & Eastern Europe,Cyprus Online,Cyprus,Christmas & Seasonal,26.40,16,1,1,0.0000,0.1677
+2009,Southern & Eastern Europe,Greece Online,Greece,Garden & Outdoor,23.72,20,2,1,0.0000,0.0341
+2009,Southern & Eastern Europe,Italy Online,Italy,Christmas & Seasonal,20.40,8,1,1,0.0000,0.1296
+2009,Southern & Eastern Europe,Poland Online,Poland,Gifts & Other,20.40,24,1,1,0.0000,0.0099
+2009,Southern & Eastern Europe,Italy Online,Italy,Gifts & Other,19.80,12,1,1,0.0000,0.0097
+2009,Southern & Eastern Europe,Italy Online,Italy,Home Decor,16.95,1,1,1,0.0000,0.0099
+2009,Southern & Eastern Europe,Poland Online,Poland,Home Decor,15.00,12,1,1,0.0000,0.0087
+2009,Southern & Eastern Europe,Poland Online,Poland,Christmas & Seasonal,10.20,12,1,1,0.0000,0.0648
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Kitchen & Dining,184605.12,74050,10372,1221,0.0147,0.9627
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Lighting & Candles,107312.71,52929,4556,1026,0.0300,0.9822
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Gifts & Other,98754.30,57520,6575,1091,0.0178,0.9848
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Home Decor,95118.71,40058,5129,983,0.0405,0.9550
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Bags & Storage,80895.14,66963,4440,969,0.0215,0.9783
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Garden & Outdoor,41963.77,16460,1155,490,0.0277,0.9921
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Stationery & Wrap,39765.14,39082,4030,765,0.0117,0.9814
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Jewellery & Fashion,37635.27,17043,1957,507,0.0307,0.9758
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Christmas & Seasonal,28968.22,17013,1830,568,0.0261,0.9883
+2009,UK & Ireland,United Kingdom Online,United Kingdom,Toys & Games,12060.74,5128,1108,427,0.0089,0.9463
+2009,UK & Ireland,EIRE Online,EIRE,Kitchen & Dining,6917.01,3803,228,18,0.0185,0.0361
+2009,UK & Ireland,EIRE Online,EIRE,Home Decor,4367.20,2004,66,16,0.0767,0.0438
+2009,UK & Ireland,EIRE Online,EIRE,Lighting & Candles,1848.61,617,35,14,0.0429,0.0169
+2009,UK & Ireland,EIRE Online,EIRE,Bags & Storage,1732.35,633,70,18,0.0239,0.0210
+2009,UK & Ireland,EIRE Online,EIRE,Gifts & Other,1427.29,741,64,17,0.0190,0.0142
+2009,UK & Ireland,EIRE Online,EIRE,Jewellery & Fashion,828.78,378,26,11,0.0600,0.0215
+2009,UK & Ireland,EIRE Online,EIRE,Stationery & Wrap,734.96,649,41,15,0.0037,0.0181
+2009,UK & Ireland,EIRE Online,EIRE,Toys & Games,553.65,401,14,10,0.0219,0.0434
+2009,UK & Ireland,EIRE Online,EIRE,Garden & Outdoor,306.46,86,17,9,0.0058,0.0072
+2009,UK & Ireland,EIRE Online,EIRE,Christmas & Seasonal,230.18,94,9,6,0.0000,0.0079
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Kitchen & Dining,226.65,71,9,1,0.0000,0.0012
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Toys & Games,130.50,60,4,1,0.0000,0.0102
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Home Decor,112.80,16,4,1,0.0755,0.0011
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Christmas & Seasonal,111.70,81,5,1,0.1093,0.0038
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Jewellery & Fashion,103.95,33,3,1,0.0000,0.0027
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Gifts & Other,101.40,60,4,1,0.0000,0.0010
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Lighting & Candles,95.64,60,5,1,0.0000,0.0009
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Bags & Storage,59.70,30,3,1,0.0000,0.0007
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Garden & Outdoor,27.04,16,1,1,0.0000,0.0006
+2009,UK & Ireland,Channel Islands Online,Channel Islands,Stationery & Wrap,19.80,12,1,1,0.0000,0.0005
+2009,Western Europe,Netherlands Online,Netherlands,Home Decor,3697.61,3447,22,4,0.1113,0.8262
+2009,Western Europe,Germany Online,Germany,Kitchen & Dining,3330.60,1128,115,14,0.0050,0.3513
+2009,Western Europe,Netherlands Online,Netherlands,Kitchen & Dining,3140.94,1407,34,4,0.0797,0.3313
+2009,Western Europe,France Online,France,Kitchen & Dining,1985.66,1022,90,12,0.0032,0.2095
+2009,Western Europe,Netherlands Online,Netherlands,Lighting & Candles,1764.27,807,9,5,0.1095,0.5791
+2009,Western Europe,Netherlands Online,Netherlands,Gifts & Other,1629.07,1473,16,4,0.1286,0.4574
+2009,Western Europe,Netherlands Online,Netherlands,Bags & Storage,1591.14,1432,39,4,0.0934,0.4005
+2009,Western Europe,Germany Online,Germany,Bags & Storage,1564.97,866,72,12,0.0020,0.3939
+2009,Western Europe,Netherlands Online,Netherlands,Toys & Games,1297.68,936,8,3,0.1546,0.6211
+2009,Western Europe,Austria Online,Austria,Garden & Outdoor,1069.50,210,4,1,0.1261,0.4476
+2009,Western Europe,Germany Online,Germany,Gifts & Other,1056.77,915,50,13,0.0102,0.2967
+2009,Western Europe,France Online,France,Gifts & Other,816.63,438,38,11,0.0000,0.2293
+2009,Western Europe,France Online,France,Stationery & Wrap,723.80,845,49,9,0.0000,0.4031
+2009,Western Europe,France Online,France,Bags & Storage,680.18,398,35,10,0.0000,0.1712
+2009,Western Europe,Germany Online,Germany,Lighting & Candles,676.33,381,27,8,0.0000,0.2220
+2009,Western Europe,Netherlands Online,Netherlands,Christmas & Seasonal,670.56,560,4,2,0.1593,0.7286
+2009,Western Europe,Netherlands Online,Netherlands,Garden & Outdoor,623.70,286,4,3,0.0000,0.2610
+2009,Western Europe,Austria Online,Austria,Kitchen & Dining,603.09,283,26,2,0.0000,0.0636
+2009,Western Europe,France Online,France,Lighting & Candles,546.82,374,16,9,0.0000,0.1795
+2009,Western Europe,Germany Online,Germany,Stationery & Wrap,535.04,647,42,10,0.0000,0.2980
+2009,Western Europe,Netherlands Online,Netherlands,Stationery & Wrap,526.36,392,15,4,0.0283,0.2931
+2009,Western Europe,Germany Online,Germany,Toys & Games,499.30,314,23,10,0.0000,0.2390
+2009,Western Europe,Germany Online,Germany,Home Decor,409.86,170,15,10,0.0064,0.0916
+2009,Western Europe,France Online,France,Garden & Outdoor,389.98,266,8,6,0.0191,0.1632
+2009,Western Europe,Germany Online,Germany,Garden & Outdoor,306.03,105,8,4,0.0000,0.1281
+2009,Western Europe,Switzerland Online,Switzerland,Kitchen & Dining,298.10,94,7,1,0.0000,0.0314
+2009,Western Europe,France Online,France,Home Decor,255.60,58,13,5,0.0656,0.0571
+2009,Western Europe,Germany Online,Germany,Jewellery & Fashion,232.95,63,8,4,0.0000,0.3683
+2009,Western Europe,France Online,France,Toys & Games,229.20,78,10,7,0.0061,0.1097
+2009,Western Europe,Germany Online,Germany,Christmas & Seasonal,156.42,137,10,4,0.0000,0.1699
+2009,Western Europe,France Online,France,Jewellery & Fashion,152.40,60,7,5,0.0000,0.2409
+2009,Western Europe,Austria Online,Austria,Jewellery & Fashion,142.80,24,2,1,0.0000,0.2258
+2009,Western Europe,Belgium Online,Belgium,Kitchen & Dining,121.30,70,7,1,0.0000,0.0128
+2009,Western Europe,Netherlands Online,Netherlands,Jewellery & Fashion,104.40,72,1,1,0.1420,0.1650
+2009,Western Europe,France Online,France,Christmas & Seasonal,93.42,113,6,4,0.0000,0.1015
+2009,Western Europe,Belgium Online,Belgium,Bags & Storage,84.85,51,6,2,0.0000,0.0214
+2009,Western Europe,Belgium Online,Belgium,Home Decor,68.25,21,4,1,0.0377,0.0153
+2009,Western Europe,Switzerland Online,Switzerland,Lighting & Candles,59.40,36,1,1,0.0000,0.0195
+2009,Western Europe,Austria Online,Austria,Gifts & Other,58.95,39,2,1,0.0000,0.0166
+2009,Western Europe,Switzerland Online,Switzerland,Bags & Storage,51.60,26,2,1,0.0000,0.0130
+2009,Western Europe,Switzerland Online,Switzerland,Toys & Games,49.80,36,3,1,0.0000,0.0238
+2009,Western Europe,Austria Online,Austria,Home Decor,44.00,6,3,1,0.0832,0.0098
+2009,Western Europe,Belgium Online,Belgium,Toys & Games,13.20,8,1,1,0.0000,0.0063
+2009,Western Europe,Switzerland Online,Switzerland,Stationery & Wrap,10.50,25,1,1,0.0000,0.0058
+2010,Northern Europe,Denmark Online,Denmark,Kitchen & Dining,20320.16,104190,108,22,0.1462,0.5078
+2010,Northern Europe,Sweden Online,Sweden,Bags & Storage,13825.11,7249,177,47,0.0322,0.6256
+2010,Northern Europe,Sweden Online,Sweden,Kitchen & Dining,12762.14,16599,213,52,0.0613,0.3189
+2010,Northern Europe,Denmark Online,Denmark,Gifts & Other,9269.71,46841,50,14,0.3080,0.4820
+2010,Northern Europe,Denmark Online,Denmark,Stationery & Wrap,7379.36,57142,66,14,0.2240,0.4632
+2010,Northern Europe,Sweden Online,Sweden,Stationery & Wrap,7278.34,12116,99,39,0.0339,0.4569
+2010,Northern Europe,Sweden Online,Sweden,Gifts & Other,7277.08,8941,127,34,0.0454,0.3784
+2010,Northern Europe,Sweden Online,Sweden,Toys & Games,6498.76,8639,118,32,0.0427,0.7259
+2010,Northern Europe,Denmark Online,Denmark,Bags & Storage,4072.48,9935,59,17,0.0616,0.1843
+2010,Northern Europe,Norway Online,Norway,Kitchen & Dining,3276.89,2291,107,6,0.0180,0.0819
+2010,Northern Europe,Sweden Online,Sweden,Christmas & Seasonal,2884.07,1459,58,17,0.0406,0.5129
+2010,Northern Europe,Finland Online,Finland,Kitchen & Dining,2834.65,1916,130,13,0.0062,0.0708
+2010,Northern Europe,Denmark Online,Denmark,Home Decor,2730.12,1031,54,12,0.0389,0.4965
+2010,Northern Europe,Denmark Online,Denmark,Lighting & Candles,2489.40,7232,21,11,0.1892,0.5350
+2010,Northern Europe,Norway Online,Norway,Bags & Storage,1819.35,1793,72,6,0.0000,0.0823
+2010,Northern Europe,Sweden Online,Sweden,Lighting & Candles,1324.30,690,36,15,0.0151,0.2846
+2010,Northern Europe,Denmark Online,Denmark,Christmas & Seasonal,1273.80,1332,8,5,0.2089,0.2265
+2010,Northern Europe,Norway Online,Norway,Gifts & Other,1231.36,884,38,6,0.0156,0.0640
+2010,Northern Europe,Finland Online,Finland,Bags & Storage,1058.34,1111,69,12,0.0000,0.0479
+2010,Northern Europe,Norway Online,Norway,Home Decor,1055.98,434,41,7,0.0093,0.1920
+2010,Northern Europe,Lithuania Online,Lithuania,Bags & Storage,1004.80,544,38,5,0.0000,0.0455
+2010,Northern Europe,Denmark Online,Denmark,Toys & Games,826.90,640,25,12,0.0141,0.0924
+2010,Northern Europe,Lithuania Online,Lithuania,Toys & Games,777.80,284,20,4,0.0068,0.0869
+2010,Northern Europe,Sweden Online,Sweden,Home Decor,776.36,332,30,13,0.0420,0.1412
+2010,Northern Europe,Norway Online,Norway,Christmas & Seasonal,725.44,460,7,1,0.0958,0.1290
+2010,Northern Europe,Lithuania Online,Lithuania,Gifts & Other,677.41,381,25,3,0.0000,0.0352
+2010,Northern Europe,Finland Online,Finland,Gifts & Other,590.28,202,29,8,0.0084,0.0307
+2010,Northern Europe,Lithuania Online,Lithuania,Kitchen & Dining,583.50,258,15,3,0.0000,0.0146
+2010,Northern Europe,Lithuania Online,Lithuania,Garden & Outdoor,561.65,107,13,3,0.0000,0.2957
+2010,Northern Europe,Denmark Online,Denmark,Garden & Outdoor,560.96,728,7,7,0.1455,0.2953
+2010,Northern Europe,Finland Online,Finland,Stationery & Wrap,550.50,474,28,10,0.0000,0.0346
+2010,Northern Europe,Norway Online,Norway,Toys & Games,445.91,569,27,6,0.0000,0.0498
+2010,Northern Europe,Finland Online,Finland,Christmas & Seasonal,427.32,372,15,3,0.0401,0.0760
+2010,Northern Europe,Finland Online,Finland,Home Decor,399.50,193,24,8,0.0057,0.0727
+2010,Northern Europe,Lithuania Online,Lithuania,Home Decor,370.32,106,8,4,0.0240,0.0673
+2010,Northern Europe,Finland Online,Finland,Jewellery & Fashion,365.40,96,16,7,0.0000,0.4096
+2010,Northern Europe,Finland Online,Finland,Toys & Games,349.30,194,21,8,0.0000,0.0390
+2010,Northern Europe,Norway Online,Norway,Garden & Outdoor,345.06,174,6,4,0.0253,0.1816
+2010,Northern Europe,Norway Online,Norway,Stationery & Wrap,341.34,450,28,5,0.0000,0.0214
+2010,Northern Europe,Iceland Online,Iceland,Bags & Storage,319.15,165,18,2,0.0000,0.0144
+2010,Northern Europe,Lithuania Online,Lithuania,Jewellery & Fashion,312.60,84,9,3,0.0000,0.3504
+2010,Northern Europe,Lithuania Online,Lithuania,Christmas & Seasonal,312.20,166,7,4,0.0000,0.0555
+2010,Northern Europe,Norway Online,Norway,Lighting & Candles,301.20,628,16,6,0.4312,0.0647
+2010,Northern Europe,Finland Online,Finland,Lighting & Candles,271.00,132,9,5,0.0000,0.0582
+2010,Northern Europe,Sweden Online,Sweden,Garden & Outdoor,259.35,175,17,9,0.0000,0.1365
+2010,Northern Europe,Iceland Online,Iceland,Kitchen & Dining,240.95,145,13,2,0.0000,0.0060
+2010,Northern Europe,Lithuania Online,Lithuania,Stationery & Wrap,222.80,328,17,1,0.0000,0.0140
+2010,Northern Europe,Iceland Online,Iceland,Lighting & Candles,198.00,108,10,2,0.0000,0.0425
+2010,Northern Europe,Iceland Online,Iceland,Gifts & Other,186.74,94,8,2,0.0191,0.0097
+2010,Northern Europe,Finland Online,Finland,Garden & Outdoor,172.65,83,10,3,0.0000,0.0909
+2010,Northern Europe,Iceland Online,Iceland,Home Decor,166.62,104,10,2,0.0706,0.0303
+2010,Northern Europe,Iceland Online,Iceland,Stationery & Wrap,158.10,140,8,2,0.0000,0.0099
+2010,Northern Europe,Sweden Online,Sweden,Jewellery & Fashion,153.80,80,7,3,0.0000,0.1724
+2010,Northern Europe,Lithuania Online,Lithuania,Lighting & Candles,69.60,48,2,1,0.0000,0.0150
+2010,Northern Europe,Denmark Online,Denmark,Jewellery & Fashion,60.30,18,3,1,0.0000,0.0676
+2010,Northern Europe,Iceland Online,Iceland,Toys & Games,53.76,72,4,1,0.0000,0.0060
+2010,Rest of World,Australia Online,Australia,Kitchen & Dining,12473.35,6809,153,27,0.0462,0.4328
+2010,Rest of World,Japan Online,Japan,Bags & Storage,5900.52,2424,45,15,0.0456,0.3634
+2010,Rest of World,Australia Online,Australia,Bags & Storage,4096.86,2201,103,21,0.0238,0.2523
+2010,Rest of World,Australia Online,Australia,Toys & Games,3465.99,1995,71,16,0.0343,0.5305
+2010,Rest of World,Unspecified Online,Unspecified,Kitchen & Dining,3131.97,1373,122,10,0.0024,0.1087
+2010,Rest of World,Australia Online,Australia,Lighting & Candles,2600.94,1970,30,10,0.0233,0.4537
+2010,Rest of World,Australia Online,Australia,Stationery & Wrap,2586.22,4838,95,19,0.0406,0.3215
+2010,Rest of World,Japan Online,Japan,Stationery & Wrap,2264.33,2583,60,10,0.0262,0.2815
+2010,Rest of World,Hong Kong Online,Hong Kong,Kitchen & Dining,2198.76,1328,37,2,0.0495,0.0763
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Kitchen & Dining,2159.62,978,91,7,0.0024,0.0749
+2010,Rest of World,Australia Online,Australia,Gifts & Other,2024.69,1283,62,18,0.0280,0.2012
+2010,Rest of World,USA Online,USA,Kitchen & Dining,1845.63,1070,102,10,0.0000,0.0640
+2010,Rest of World,Japan Online,Japan,Gifts & Other,1606.50,1728,32,10,0.0841,0.1597
+2010,Rest of World,Australia Online,Australia,Home Decor,1595.96,431,53,19,0.0553,0.2877
+2010,Rest of World,RSA Online,RSA,Kitchen & Dining,1573.92,1144,49,2,0.0122,0.0546
+2010,Rest of World,Japan Online,Japan,Toys & Games,1548.78,1528,27,9,0.0492,0.2371
+2010,Rest of World,Thailand Online,Thailand,Bags & Storage,1508.01,765,19,2,0.0341,0.0929
+2010,Rest of World,Hong Kong Online,Hong Kong,Bags & Storage,1451.60,848,23,2,0.0487,0.0894
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Home Decor,1411.55,729,54,7,0.0083,0.2544
+2010,Rest of World,Japan Online,Japan,Kitchen & Dining,1309.52,892,23,7,0.0497,0.0454
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Gifts & Other,1300.80,1448,48,8,0.0271,0.1293
+2010,Rest of World,Singapore Online,Singapore,Kitchen & Dining,1159.55,193,16,4,0.0520,0.0402
+2010,Rest of World,Israel Online,Israel,Home Decor,1084.28,396,30,2,0.0167,0.1954
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Christmas & Seasonal,1080.32,963,41,6,0.0299,0.3817
+2010,Rest of World,Unspecified Online,Unspecified,Gifts & Other,1014.07,423,54,9,0.0000,0.1008
+2010,Rest of World,Israel Online,Israel,Kitchen & Dining,990.88,308,17,2,0.0637,0.0344
+2010,Rest of World,Australia Online,Australia,Christmas & Seasonal,809.09,366,26,12,0.0000,0.2859
+2010,Rest of World,Bahrain Online,Bahrain,Lighting & Candles,767.14,284,19,7,0.0391,0.1338
+2010,Rest of World,USA Online,USA,Gifts & Other,701.94,595,19,9,0.0339,0.0698
+2010,Rest of World,Singapore Online,Singapore,Gifts & Other,700.89,393,27,4,0.0402,0.0697
+2010,Rest of World,USA Online,USA,Stationery & Wrap,669.35,455,36,9,0.0000,0.0832
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Bags & Storage,651.80,648,39,7,0.0000,0.0401
+2010,Rest of World,Bahrain Online,Bahrain,Kitchen & Dining,623.00,222,31,6,0.0209,0.0216
+2010,Rest of World,Australia Online,Australia,Garden & Outdoor,600.40,234,20,10,0.0068,0.4279
+2010,Rest of World,Bermuda Online,Bermuda,Gifts & Other,590.74,2366,7,1,0.1462,0.0587
+2010,Rest of World,Singapore Online,Singapore,Bags & Storage,558.95,364,19,2,0.0000,0.0344
+2010,Rest of World,Thailand Online,Thailand,Gifts & Other,548.85,599,19,2,0.0178,0.0545
+2010,Rest of World,Unspecified Online,Unspecified,Lighting & Candles,544.47,269,24,9,0.0000,0.0950
+2010,Rest of World,Unspecified Online,Unspecified,Bags & Storage,514.68,394,33,9,0.0000,0.0317
+2010,Rest of World,Thailand Online,Thailand,Stationery & Wrap,478.78,946,10,2,0.1518,0.0595
+2010,Rest of World,Unspecified Online,Unspecified,Stationery & Wrap,454.13,647,33,8,0.0000,0.0565
+2010,Rest of World,Bahrain Online,Bahrain,Gifts & Other,432.20,122,17,5,0.0000,0.0430
+2010,Rest of World,Bermuda Online,Bermuda,Kitchen & Dining,417.90,150,15,1,0.0000,0.0145
+2010,Rest of World,Singapore Online,Singapore,Home Decor,414.78,222,20,3,0.0116,0.0748
+2010,Rest of World,Korea Online,Korea,Lighting & Candles,404.75,271,21,2,0.0331,0.0706
+2010,Rest of World,Israel Online,Israel,Gifts & Other,404.30,106,6,1,0.0471,0.0402
+2010,Rest of World,Canada Online,Canada,Kitchen & Dining,402.72,314,25,2,0.0000,0.0140
+2010,Rest of World,Israel Online,Israel,Bags & Storage,359.80,116,10,2,0.0283,0.0222
+2010,Rest of World,Japan Online,Japan,Christmas & Seasonal,359.80,220,6,2,0.0294,0.1271
+2010,Rest of World,Singapore Online,Singapore,Lighting & Candles,357.40,148,6,3,0.0452,0.0623
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Stationery & Wrap,341.84,477,26,7,0.0000,0.0425
+2010,Rest of World,USA Online,USA,Lighting & Candles,337.30,266,13,4,0.0000,0.0588
+2010,Rest of World,USA Online,USA,Bags & Storage,333.40,166,28,6,0.0000,0.0205
+2010,Rest of World,Singapore Online,Singapore,Toys & Games,315.10,101,10,3,0.0000,0.0482
+2010,Rest of World,Thailand Online,Thailand,Kitchen & Dining,313.60,104,17,1,0.0000,0.0109
+2010,Rest of World,Bahrain Online,Bahrain,Bags & Storage,303.15,89,13,6,0.1618,0.0187
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Lighting & Candles,299.70,166,11,5,0.0000,0.0523
+2010,Rest of World,RSA Online,RSA,Stationery & Wrap,299.40,204,19,1,0.0000,0.0372
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Toys & Games,286.98,122,10,7,0.0061,0.0439
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Garden & Outdoor,285.90,198,14,6,0.0000,0.2037
+2010,Rest of World,Unspecified Online,Unspecified,Home Decor,246.20,136,17,8,0.0089,0.0444
+2010,Rest of World,USA Online,USA,Toys & Games,222.05,105,9,4,0.0000,0.0340
+2010,Rest of World,Canada Online,Canada,Bags & Storage,202.74,206,13,2,0.0541,0.0125
+2010,Rest of World,Canada Online,Canada,Gifts & Other,199.15,87,11,2,0.0000,0.0198
+2010,Rest of World,Bahrain Online,Bahrain,Stationery & Wrap,191.46,198,14,5,0.0000,0.0238
+2010,Rest of World,Singapore Online,Singapore,Christmas & Seasonal,179.70,114,5,2,0.0640,0.0635
+2010,Rest of World,Japan Online,Japan,Jewellery & Fashion,175.91,138,14,2,0.0000,0.2243
+2010,Rest of World,RSA Online,RSA,Gifts & Other,174.75,87,12,2,0.0000,0.0174
+2010,Rest of World,Korea Online,Korea,Christmas & Seasonal,172.38,118,9,1,0.0556,0.0609
+2010,Rest of World,Singapore Online,Singapore,Garden & Outdoor,166.60,38,4,2,0.1097,0.1187
+2010,Rest of World,West Indies Online,West Indies,Lighting & Candles,166.55,139,10,1,0.0512,0.0291
+2010,Rest of World,Korea Online,Korea,Stationery & Wrap,150.30,78,4,1,0.0441,0.0187
+2010,Rest of World,Singapore Online,Singapore,Stationery & Wrap,145.80,168,9,2,0.0698,0.0181
+2010,Rest of World,Japan Online,Japan,Home Decor,144.05,205,3,3,0.0510,0.0260
+2010,Rest of World,Canada Online,Canada,Home Decor,139.80,68,8,2,0.0000,0.0252
+2010,Rest of World,Australia Online,Australia,Jewellery & Fashion,136.95,33,7,5,0.0000,0.1746
+2010,Rest of World,Korea Online,Korea,Home Decor,121.50,113,6,2,0.0000,0.0219
+2010,Rest of World,RSA Online,RSA,Bags & Storage,119.55,69,11,2,0.0000,0.0074
+2010,Rest of World,Korea Online,Korea,Gifts & Other,119.43,75,6,1,0.0000,0.0119
+2010,Rest of World,West Indies Online,West Indies,Gifts & Other,116.35,69,13,1,0.0000,0.0116
+2010,Rest of World,Unspecified Online,Unspecified,Toys & Games,115.20,106,9,4,0.0000,0.0176
+2010,Rest of World,Bahrain Online,Bahrain,Home Decor,114.74,50,7,4,0.0216,0.0207
+2010,Rest of World,RSA Online,RSA,Toys & Games,111.90,50,9,2,0.0000,0.0171
+2010,Rest of World,Canada Online,Canada,Stationery & Wrap,111.00,120,9,2,0.0000,0.0138
+2010,Rest of World,USA Online,USA,Christmas & Seasonal,109.70,97,9,4,0.0131,0.0388
+2010,Rest of World,Thailand Online,Thailand,Lighting & Candles,105.00,84,4,1,0.0000,0.0183
+2010,Rest of World,Bahrain Online,Bahrain,Toys & Games,100.80,96,4,1,0.3334,0.0154
+2010,Rest of World,Brazil Online,Brazil,Home Decor,99.35,60,21,1,0.0049,0.0179
+2010,Rest of World,Israel Online,Israel,Jewellery & Fashion,98.90,62,4,1,0.0000,0.1261
+2010,Rest of World,Lebanon Online,Lebanon,Bags & Storage,97.25,31,4,1,0.0000,0.0060
+2010,Rest of World,Hong Kong Online,Hong Kong,Stationery & Wrap,96.00,48,3,2,0.0000,0.0119
+2010,Rest of World,Bermuda Online,Bermuda,Stationery & Wrap,94.20,212,5,1,0.0000,0.0117
+2010,Rest of World,Lebanon Online,Lebanon,Kitchen & Dining,93.45,31,6,1,0.0000,0.0032
+2010,Rest of World,Israel Online,Israel,Garden & Outdoor,91.44,24,1,1,0.1806,0.0652
+2010,Rest of World,Unspecified Online,Unspecified,Garden & Outdoor,88.10,58,5,3,0.0000,0.0628
+2010,Rest of World,Thailand Online,Thailand,Jewellery & Fashion,86.10,38,5,1,0.0000,0.1098
+2010,Rest of World,Hong Kong Online,Hong Kong,Gifts & Other,82.30,42,4,2,0.0000,0.0082
+2010,Rest of World,Israel Online,Israel,Stationery & Wrap,78.00,60,4,1,0.0000,0.0097
+2010,Rest of World,Hong Kong Online,Hong Kong,Toys & Games,74.10,34,4,1,0.0000,0.0113
+2010,Rest of World,United Arab Emirates Online,United Arab Emirates,Jewellery & Fashion,72.24,86,5,3,0.0000,0.0921
+2010,Rest of World,Bermuda Online,Bermuda,Toys & Games,72.00,28,3,1,0.0000,0.0110
+2010,Rest of World,West Indies Online,West Indies,Home Decor,69.78,18,6,1,0.0153,0.0126
+2010,Rest of World,Korea Online,Korea,Toys & Games,65.40,12,2,1,0.0000,0.0100
+2010,Rest of World,Israel Online,Israel,Toys & Games,61.20,24,1,1,0.1356,0.0094
+2010,Rest of World,Bermuda Online,Bermuda,Bags & Storage,58.50,30,3,1,0.0000,0.0036
+2010,Rest of World,Brazil Online,Brazil,Lighting & Candles,58.10,62,11,1,0.0000,0.0101
+2010,Rest of World,USA Online,USA,Home Decor,56.25,7,3,2,0.0000,0.0101
+2010,Rest of World,Korea Online,Korea,Kitchen & Dining,52.05,15,3,1,0.0000,0.0018
+2010,Rest of World,West Indies Online,West Indies,Bags & Storage,51.45,27,5,1,0.0000,0.0032
+2010,Rest of World,Canada Online,Canada,Toys & Games,50.40,48,4,2,0.0000,0.0077
+2010,Rest of World,Unspecified Online,Unspecified,Jewellery & Fashion,47.25,11,5,2,0.0000,0.0603
+2010,Rest of World,Nigeria Online,Nigeria,Kitchen & Dining,44.00,32,9,1,0.0000,0.0015
+2010,Rest of World,West Indies Online,West Indies,Jewellery & Fashion,40.26,42,3,1,0.0000,0.0513
+2010,Rest of World,Canada Online,Canada,Jewellery & Fashion,39.60,12,2,1,0.0000,0.0505
+2010,Rest of World,Singapore Online,Singapore,Jewellery & Fashion,39.00,12,1,1,0.0000,0.0497
+2010,Rest of World,USA Online,USA,Garden & Outdoor,38.80,28,4,3,0.0000,0.0277
+2010,Rest of World,Canada Online,Canada,Christmas & Seasonal,35.55,9,2,2,0.0000,0.0126
+2010,Rest of World,RSA Online,RSA,Christmas & Seasonal,34.80,24,2,1,0.0000,0.0123
+2010,Rest of World,RSA Online,RSA,Lighting & Candles,32.90,26,4,2,0.0000,0.0057
+2010,Rest of World,Korea Online,Korea,Garden & Outdoor,32.70,18,2,1,0.0000,0.0233
+2010,Rest of World,Israel Online,Israel,Lighting & Candles,30.60,36,1,1,0.0000,0.0053
+2010,Rest of World,Thailand Online,Thailand,Home Decor,30.20,16,2,1,0.0000,0.0054
+2010,Rest of World,Unspecified Online,Unspecified,Christmas & Seasonal,30.15,17,4,1,0.0000,0.0107
+2010,Rest of World,Brazil Online,Brazil,Stationery & Wrap,30.09,27,10,1,0.0000,0.0037
+2010,Rest of World,West Indies Online,West Indies,Garden & Outdoor,30.00,24,1,1,0.0000,0.0214
+2010,Rest of World,Bahrain Online,Bahrain,Garden & Outdoor,28.90,18,2,1,0.0000,0.0206
+2010,Rest of World,West Indies Online,West Indies,Stationery & Wrap,28.66,52,10,1,0.0000,0.0036
+2010,Rest of World,Brazil Online,Brazil,Gifts & Other,25.94,11,8,1,0.0000,0.0026
+2010,Rest of World,Canada Online,Canada,Lighting & Candles,25.50,18,2,1,0.0000,0.0044
+2010,Rest of World,USA Online,USA,Jewellery & Fashion,25.20,12,2,1,0.0000,0.0321
+2010,Rest of World,Nigeria Online,Nigeria,Stationery & Wrap,24.37,54,6,1,0.0000,0.0030
+2010,Rest of World,Brazil Online,Brazil,Kitchen & Dining,21.85,13,8,1,0.0628,0.0008
+2010,Rest of World,Lebanon Online,Lebanon,Toys & Games,21.00,10,2,1,0.0000,0.0032
+2010,Rest of World,Bermuda Online,Bermuda,Home Decor,19.80,12,1,1,0.0000,0.0036
+2010,Rest of World,Hong Kong Online,Hong Kong,Jewellery & Fashion,19.50,6,1,1,0.0000,0.0249
+2010,Rest of World,Nigeria Online,Nigeria,Gifts & Other,19.30,6,6,1,0.0202,0.0019
+2010,Rest of World,Brazil Online,Brazil,Bags & Storage,17.00,4,1,1,0.0000,0.0010
+2010,Rest of World,RSA Online,RSA,Garden & Outdoor,16.25,13,2,2,0.0000,0.0116
+2010,Rest of World,West Indies Online,West Indies,Christmas & Seasonal,15.60,8,1,1,0.0000,0.0055
+2010,Rest of World,Brazil Online,Brazil,Garden & Outdoor,12.69,7,2,1,0.0000,0.0090
+2010,Rest of World,Nigeria Online,Nigeria,Toys & Games,12.50,4,4,1,0.0000,0.0019
+2010,Rest of World,Nigeria Online,Nigeria,Bags & Storage,12.40,6,4,1,0.0000,0.0008
+2010,Rest of World,Canada Online,Canada,Garden & Outdoor,10.20,12,1,1,0.0000,0.0073
+2010,Rest of World,West Indies Online,West Indies,Toys & Games,9.50,6,3,1,0.0000,0.0015
+2010,Rest of World,West Indies Online,West Indies,Kitchen & Dining,8.26,10,2,1,0.0000,0.0003
+2010,Rest of World,RSA Online,RSA,Jewellery & Fashion,3.25,1,1,1,0.0000,0.0041
+2010,Rest of World,Brazil Online,Brazil,Christmas & Seasonal,3.25,5,1,1,0.0000,0.0011
+2010,Rest of World,Japan Online,Japan,Lighting & Candles,1.95,1,1,1,0.0000,0.0003
+2010,Rest of World,Japan Online,Japan,Garden & Outdoor,1.25,1,1,1,0.0000,0.0009
+2010,Southern & Eastern Europe,Spain Online,Spain,Kitchen & Dining,9293.98,3973,253,46,0.0066,0.3246
+2010,Southern & Eastern Europe,Spain Online,Spain,Gifts & Other,8321.19,4967,129,40,0.0131,0.5057
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Kitchen & Dining,7005.92,3044,281,34,0.0093,0.2447
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Bags & Storage,5562.34,2634,250,36,0.0018,0.4150
+2010,Southern & Eastern Europe,Italy Online,Italy,Kitchen & Dining,4382.48,1850,218,22,0.0069,0.1531
+2010,Southern & Eastern Europe,Spain Online,Spain,Stationery & Wrap,4297.71,3110,151,35,0.0036,0.5525
+2010,Southern & Eastern Europe,Spain Online,Spain,Bags & Storage,4097.48,1782,160,42,0.0024,0.3057
+2010,Southern & Eastern Europe,Greece Online,Greece,Home Decor,4091.75,1290,109,12,0.0558,0.3407
+2010,Southern & Eastern Europe,Greece Online,Greece,Kitchen & Dining,2983.40,844,86,10,0.0376,0.1042
+2010,Southern & Eastern Europe,Spain Online,Spain,Home Decor,2974.53,2164,71,26,0.0043,0.2477
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Kitchen & Dining,2908.92,890,119,14,0.0073,0.1016
+2010,Southern & Eastern Europe,Spain Online,Spain,Toys & Games,2464.23,1217,65,28,0.0163,0.4840
+2010,Southern & Eastern Europe,Spain Online,Spain,Lighting & Candles,2298.70,1160,56,22,0.0069,0.3214
+2010,Southern & Eastern Europe,Italy Online,Italy,Bags & Storage,2046.90,1157,92,18,0.0063,0.1527
+2010,Southern & Eastern Europe,Greece Online,Greece,Lighting & Candles,1948.81,1131,53,11,0.0560,0.2725
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Home Decor,1936.44,965,69,15,0.0160,0.1613
+2010,Southern & Eastern Europe,Italy Online,Italy,Gifts & Other,1902.03,1454,91,22,0.0070,0.1156
+2010,Southern & Eastern Europe,Greece Online,Greece,Gifts & Other,1779.22,688,75,11,0.0049,0.1081
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Gifts & Other,1774.81,811,96,29,0.0025,0.1079
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Gifts & Other,1596.22,630,71,14,0.0055,0.0970
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Stationery & Wrap,1533.73,2226,118,25,0.0043,0.1972
+2010,Southern & Eastern Europe,Spain Online,Spain,Garden & Outdoor,1310.22,736,32,21,0.0157,0.3698
+2010,Southern & Eastern Europe,Italy Online,Italy,Home Decor,1308.18,394,74,14,0.0113,0.1089
+2010,Southern & Eastern Europe,Malta Online,Malta,Kitchen & Dining,1121.22,435,63,2,0.0024,0.0392
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Toys & Games,1045.19,519,61,20,0.0048,0.2053
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Lighting & Candles,1030.86,500,36,9,0.0151,0.1441
+2010,Southern & Eastern Europe,Italy Online,Italy,Stationery & Wrap,954.90,1074,48,15,0.0000,0.1227
+2010,Southern & Eastern Europe,Poland Online,Poland,Kitchen & Dining,934.44,526,47,9,0.0467,0.0326
+2010,Southern & Eastern Europe,Italy Online,Italy,Toys & Games,925.45,428,57,13,0.0000,0.1818
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Home Decor,924.72,500,57,24,0.0119,0.0770
+2010,Southern & Eastern Europe,Italy Online,Italy,Lighting & Candles,860.69,445,45,13,0.0000,0.1203
+2010,Southern & Eastern Europe,Spain Online,Spain,Christmas & Seasonal,799.90,717,64,11,0.0305,0.2934
+2010,Southern & Eastern Europe,Greece Online,Greece,Garden & Outdoor,737.57,337,28,9,0.0365,0.2082
+2010,Southern & Eastern Europe,Poland Online,Poland,Gifts & Other,716.94,414,31,9,0.1161,0.0436
+2010,Southern & Eastern Europe,Greece Online,Greece,Bags & Storage,666.38,270,33,7,0.0190,0.0497
+2010,Southern & Eastern Europe,Greece Online,Greece,Christmas & Seasonal,634.22,572,38,5,0.0248,0.2326
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Lighting & Candles,630.22,412,30,12,0.0095,0.0881
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Bags & Storage,616.80,248,46,11,0.0026,0.0460
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Garden & Outdoor,503.46,240,29,16,0.0053,0.1421
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Garden & Outdoor,491.84,173,11,7,0.0332,0.1388
+2010,Southern & Eastern Europe,Poland Online,Poland,Home Decor,467.86,248,30,6,0.0039,0.0390
+2010,Southern & Eastern Europe,Italy Online,Italy,Christmas & Seasonal,430.12,258,25,7,0.0200,0.1578
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Christmas & Seasonal,400.56,315,27,7,0.0000,0.1469
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Stationery & Wrap,373.31,320,34,9,0.0000,0.0480
+2010,Southern & Eastern Europe,Malta Online,Malta,Gifts & Other,363.95,255,11,2,0.0416,0.0221
+2010,Southern & Eastern Europe,Greece Online,Greece,Stationery & Wrap,352.84,306,21,7,0.0331,0.0454
+2010,Southern & Eastern Europe,Poland Online,Poland,Bags & Storage,342.65,235,17,8,0.0689,0.0256
+2010,Southern & Eastern Europe,Greece Online,Greece,Toys & Games,328.30,206,20,4,0.0000,0.0645
+2010,Southern & Eastern Europe,Italy Online,Italy,Garden & Outdoor,312.66,166,25,11,0.0000,0.0883
+2010,Southern & Eastern Europe,Malta Online,Malta,Home Decor,304.72,98,21,2,0.0591,0.0254
+2010,Southern & Eastern Europe,Portugal Online,Portugal,Jewellery & Fashion,288.60,105,18,10,0.0000,0.2678
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Toys & Games,263.80,176,30,7,0.0020,0.0518
+2010,Southern & Eastern Europe,Poland Online,Poland,Lighting & Candles,256.25,147,9,5,0.0151,0.0358
+2010,Southern & Eastern Europe,Malta Online,Malta,Christmas & Seasonal,254.73,239,20,1,0.0000,0.0934
+2010,Southern & Eastern Europe,Italy Online,Italy,Jewellery & Fashion,222.00,75,14,6,0.0429,0.2060
+2010,Southern & Eastern Europe,Malta Online,Malta,Stationery & Wrap,185.58,397,27,2,0.0057,0.0239
+2010,Southern & Eastern Europe,Malta Online,Malta,Jewellery & Fashion,152.55,29,8,2,0.0000,0.1415
+2010,Southern & Eastern Europe,Greece Online,Greece,Jewellery & Fashion,152.23,81,7,4,0.0000,0.1413
+2010,Southern & Eastern Europe,Spain Online,Spain,Jewellery & Fashion,151.80,36,4,3,0.0000,0.1409
+2010,Southern & Eastern Europe,Poland Online,Poland,Christmas & Seasonal,147.72,192,10,2,0.0000,0.0542
+2010,Southern & Eastern Europe,Malta Online,Malta,Lighting & Candles,126.60,52,8,1,0.0000,0.0177
+2010,Southern & Eastern Europe,Poland Online,Poland,Garden & Outdoor,115.82,50,6,5,0.0000,0.0327
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Jewellery & Fashion,85.35,25,5,4,0.0000,0.0792
+2010,Southern & Eastern Europe,Poland Online,Poland,Stationery & Wrap,81.20,34,5,4,0.0000,0.0104
+2010,Southern & Eastern Europe,Malta Online,Malta,Garden & Outdoor,71.10,18,4,2,0.0000,0.0201
+2010,Southern & Eastern Europe,Malta Online,Malta,Bags & Storage,69.40,20,4,2,0.0000,0.0052
+2010,Southern & Eastern Europe,Cyprus Online,Cyprus,Christmas & Seasonal,58.95,25,2,1,0.0000,0.0216
+2010,Southern & Eastern Europe,Malta Online,Malta,Toys & Games,36.90,4,2,1,0.0000,0.0072
+2010,Southern & Eastern Europe,Poland Online,Poland,Toys & Games,27.90,18,2,2,0.0000,0.0055
+2010,Southern & Eastern Europe,Poland Online,Poland,Jewellery & Fashion,25.20,12,2,2,0.0000,0.0234
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Kitchen & Dining,1946793.60,939434,104068,13874,0.0124,0.9503
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Home Decor,1300393.03,494987,64618,11831,0.0210,0.9569
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Bags & Storage,1179466.57,705636,62248,11998,0.0116,0.9612
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Gifts & Other,1066630.30,621167,62599,12754,0.0159,0.9520
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Lighting & Candles,759067.43,457710,33536,9794,0.0234,0.9648
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Stationery & Wrap,543097.62,546463,43274,9330,0.0100,0.9588
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Christmas & Seasonal,377767.26,236213,20929,4931,0.0134,0.9591
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Toys & Games,371501.11,171698,22949,7365,0.0089,0.9558
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Garden & Outdoor,354088.30,161549,16778,6984,0.0186,0.9606
+2010,UK & Ireland,United Kingdom Online,United Kingdom,Jewellery & Fashion,157071.16,128710,11240,4015,0.0239,0.9635
+2010,UK & Ireland,EIRE Online,EIRE,Kitchen & Dining,97877.73,50197,2428,259,0.0198,0.0478
+2010,UK & Ireland,EIRE Online,EIRE,Home Decor,55439.71,21502,1083,218,0.0362,0.0408
+2010,UK & Ireland,EIRE Online,EIRE,Gifts & Other,49210.30,26127,1310,248,0.0214,0.0439
+2010,UK & Ireland,EIRE Online,EIRE,Bags & Storage,42936.24,21945,1019,225,0.0140,0.0350
+2010,UK & Ireland,EIRE Online,EIRE,Lighting & Candles,26403.50,17916,575,186,0.0418,0.0336
+2010,UK & Ireland,EIRE Online,EIRE,Stationery & Wrap,21881.48,20748,909,211,0.0121,0.0386
+2010,UK & Ireland,EIRE Online,EIRE,Toys & Games,15220.02,8143,499,173,0.0119,0.0392
+2010,UK & Ireland,EIRE Online,EIRE,Christmas & Seasonal,14794.79,10200,503,91,0.0150,0.0376
+2010,UK & Ireland,EIRE Online,EIRE,Garden & Outdoor,14121.30,6317,431,149,0.0165,0.0383
+2010,UK & Ireland,EIRE Online,EIRE,Jewellery & Fashion,5415.00,2454,184,95,0.0130,0.0332
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Bags & Storage,4656.71,2584,110,21,0.0153,0.0038
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Gifts & Other,4622.63,1843,106,25,0.0238,0.0041
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Kitchen & Dining,3938.01,2244,183,20,0.0082,0.0019
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Home Decor,3197.95,765,138,20,0.0123,0.0024
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Toys & Games,1950.34,964,52,15,0.0235,0.0050
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Stationery & Wrap,1457.60,1317,74,17,0.0000,0.0026
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Christmas & Seasonal,1309.00,777,40,8,0.0156,0.0033
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Lighting & Candles,1269.06,814,45,12,0.0217,0.0016
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Jewellery & Fashion,537.99,131,13,7,0.0093,0.0033
+2010,UK & Ireland,Channel Islands Online,Channel Islands,Garden & Outdoor,417.85,109,17,10,0.0000,0.0011
+2010,Western Europe,Netherlands Online,Netherlands,Kitchen & Dining,65676.28,41910,692,90,0.0890,0.3582
+2010,Western Europe,Netherlands Online,Netherlands,Bags & Storage,63506.04,39537,535,89,0.0785,0.4397
+2010,Western Europe,Germany Online,Germany,Kitchen & Dining,53222.02,24557,2086,275,0.0096,0.2903
+2010,Western Europe,France Online,France,Kitchen & Dining,44030.23,71896,1657,213,0.0136,0.2401
+2010,Western Europe,Germany Online,Germany,Bags & Storage,42634.62,23240,1612,264,0.0072,0.2952
+2010,Western Europe,Netherlands Online,Netherlands,Home Decor,30689.60,21928,214,57,0.0937,0.4954
+2010,Western Europe,Netherlands Online,Netherlands,Lighting & Candles,24373.05,17651,137,59,0.0813,0.5747
+2010,Western Europe,Germany Online,Germany,Gifts & Other,23757.80,16151,939,252,0.0168,0.3491
+2010,Western Europe,France Online,France,Bags & Storage,23002.25,23042,980,183,0.0072,0.1593
+2010,Western Europe,Netherlands Online,Netherlands,Toys & Games,21295.35,13595,220,64,0.0772,0.4705
+2010,Western Europe,Netherlands Online,Netherlands,Gifts & Other,20339.29,12577,279,81,0.0693,0.2989
+2010,Western Europe,Germany Online,Germany,Stationery & Wrap,19076.46,19071,867,210,0.0124,0.3862
+2010,Western Europe,France Online,France,Gifts & Other,15503.73,14699,675,179,0.0198,0.2278
+2010,Western Europe,Netherlands Online,Netherlands,Stationery & Wrap,15219.75,15882,288,58,0.0602,0.3081
+2010,Western Europe,Germany Online,Germany,Home Decor,12854.57,4621,451,153,0.0466,0.2075
+2010,Western Europe,Netherlands Online,Netherlands,Christmas & Seasonal,12038.74,12587,131,37,0.0746,0.5451
+2010,Western Europe,Germany Online,Germany,Toys & Games,11298.42,7819,518,178,0.0089,0.2496
+2010,Western Europe,France Online,France,Stationery & Wrap,10082.20,22595,537,155,0.0204,0.2041
+2010,Western Europe,Switzerland Online,Switzerland,Kitchen & Dining,9656.70,4593,298,31,0.0184,0.0527
+2010,Western Europe,France Online,France,Toys & Games,8835.34,5160,368,140,0.0073,0.1952
+2010,Western Europe,Switzerland Online,Switzerland,Home Decor,8438.93,2066,136,26,0.0434,0.1362
+2010,Western Europe,France Online,France,Home Decor,8185.28,3960,329,101,0.0282,0.1321
+2010,Western Europe,Belgium Online,Belgium,Kitchen & Dining,7590.52,4323,342,45,0.0083,0.0414
+2010,Western Europe,France Online,France,Lighting & Candles,7349.66,11263,234,118,0.0129,0.1733
+2010,Western Europe,Switzerland Online,Switzerland,Bags & Storage,7312.92,4565,205,30,0.0149,0.0506
+2010,Western Europe,Germany Online,Germany,Lighting & Candles,6805.05,3971,259,140,0.0042,0.1605
+2010,Western Europe,Belgium Online,Belgium,Bags & Storage,5885.06,2948,278,42,0.0101,0.0407
+2010,Western Europe,France Online,France,Garden & Outdoor,5815.65,2913,173,79,0.0088,0.3554
+2010,Western Europe,Switzerland Online,Switzerland,Gifts & Other,5757.08,3812,155,29,0.0294,0.0846
+2010,Western Europe,Germany Online,Germany,Christmas & Seasonal,5482.26,4668,220,64,0.0246,0.2482
+2010,Western Europe,Netherlands Online,Netherlands,Garden & Outdoor,4707.34,2670,46,29,0.1129,0.2876
+2010,Western Europe,Germany Online,Germany,Garden & Outdoor,3788.90,1752,164,101,0.0156,0.2315
+2010,Western Europe,France Online,France,Jewellery & Fashion,3549.78,2857,119,59,0.0643,0.3288
+2010,Western Europe,Germany Online,Germany,Jewellery & Fashion,3463.22,1236,143,92,0.0025,0.3208
+2010,Western Europe,Austria Online,Austria,Kitchen & Dining,3173.85,1659,142,16,0.0064,0.0173
+2010,Western Europe,France Online,France,Christmas & Seasonal,2899.79,2255,147,44,0.0089,0.1313
+2010,Western Europe,Switzerland Online,Switzerland,Stationery & Wrap,2698.91,3216,130,24,0.0088,0.0546
+2010,Western Europe,Switzerland Online,Switzerland,Lighting & Candles,2552.58,1354,74,21,0.0120,0.0602
+2010,Western Europe,Switzerland Online,Switzerland,Toys & Games,2166.58,1294,67,21,0.0152,0.0479
+2010,Western Europe,Austria Online,Austria,Bags & Storage,2098.09,1166,96,17,0.0052,0.0145
+2010,Western Europe,Belgium Online,Belgium,Gifts & Other,1826.93,1219,107,34,0.0223,0.0268
+2010,Western Europe,Netherlands Online,Netherlands,Jewellery & Fashion,1747.38,1027,35,22,0.0546,0.1618
+2010,Western Europe,Belgium Online,Belgium,Stationery & Wrap,1449.90,1781,99,31,0.0127,0.0294
+2010,Western Europe,Switzerland Online,Switzerland,Jewellery & Fashion,1232.40,356,37,13,0.0000,0.1141
+2010,Western Europe,Belgium Online,Belgium,Home Decor,1224.29,304,54,23,0.0288,0.0198
+2010,Western Europe,Belgium Online,Belgium,Toys & Games,1111.73,1041,69,27,0.0009,0.0246
+2010,Western Europe,Switzerland Online,Switzerland,Christmas & Seasonal,1054.20,831,48,13,0.0053,0.0477
+2010,Western Europe,Belgium Online,Belgium,Lighting & Candles,994.86,666,39,18,0.0493,0.0235
+2010,Western Europe,Austria Online,Austria,Gifts & Other,872.71,691,52,16,0.0000,0.0128
+2010,Western Europe,Austria Online,Austria,Stationery & Wrap,871.08,1106,69,8,0.0000,0.0176
+2010,Western Europe,Switzerland Online,Switzerland,Garden & Outdoor,844.21,505,25,11,0.0569,0.0516
+2010,Western Europe,Austria Online,Austria,Garden & Outdoor,755.68,264,14,6,0.0000,0.0462
+2010,Western Europe,Belgium Online,Belgium,Jewellery & Fashion,681.20,228,28,17,0.0000,0.0631
+2010,Western Europe,Austria Online,Austria,Toys & Games,558.40,384,30,9,0.0000,0.0123
+2010,Western Europe,Austria Online,Austria,Home Decor,554.06,249,24,10,0.0000,0.0089
+2010,Western Europe,Belgium Online,Belgium,Garden & Outdoor,453.15,297,21,14,0.0057,0.0277
+2010,Western Europe,Austria Online,Austria,Christmas & Seasonal,451.13,271,25,8,0.0000,0.0204
+2010,Western Europe,Austria Online,Austria,Lighting & Candles,335.28,264,13,5,0.0000,0.0079
+2010,Western Europe,Belgium Online,Belgium,Christmas & Seasonal,160.50,170,11,7,0.0000,0.0073
+2010,Western Europe,Austria Online,Austria,Jewellery & Fashion,122.91,87,9,7,0.0000,0.0114
+2011,Northern Europe,Sweden Online,Sweden,Kitchen & Dining,11886.42,9509,112,22,0.0180,0.3165
+2011,Northern Europe,Norway Online,Norway,Kitchen & Dining,9692.13,4464,307,27,0.0201,0.2581
+2011,Northern Europe,Finland Online,Finland,Kitchen & Dining,8040.03,3030,202,30,0.0263,0.2141
+2011,Northern Europe,Denmark Online,Denmark,Kitchen & Dining,6836.15,2696,127,17,0.0167,0.1821
+2011,Northern Europe,Sweden Online,Sweden,Bags & Storage,5455.36,2971,74,21,0.0000,0.3304
+2011,Northern Europe,Sweden Online,Sweden,Stationery & Wrap,5269.58,6715,55,19,0.0098,0.6410
+2011,Northern Europe,Sweden Online,Sweden,Gifts & Other,5247.51,6945,48,23,0.0306,0.4194
+2011,Northern Europe,Norway Online,Norway,Bags & Storage,5217.07,2919,149,21,0.0263,0.3160
+2011,Northern Europe,Norway Online,Norway,Gifts & Other,4094.94,3010,138,22,0.0126,0.3273
+2011,Northern Europe,Denmark Online,Denmark,Home Decor,3682.96,1044,43,11,0.0371,0.3946
+2011,Northern Europe,Norway Online,Norway,Home Decor,3287.56,1580,112,20,0.0606,0.3523
+2011,Northern Europe,Finland Online,Finland,Bags & Storage,2867.60,1916,113,20,0.0026,0.1737
+2011,Northern Europe,Denmark Online,Denmark,Bags & Storage,2387.86,1552,62,13,0.0085,0.1446
+2011,Northern Europe,Norway Online,Norway,Toys & Games,2353.01,907,58,14,0.0313,0.3904
+2011,Northern Europe,Sweden Online,Sweden,Toys & Games,1925.94,2236,38,15,0.0358,0.3195
+2011,Northern Europe,Finland Online,Finland,Gifts & Other,1662.98,1122,64,17,0.0447,0.1329
+2011,Northern Europe,Norway Online,Norway,Lighting & Candles,1540.43,1105,51,21,0.0181,0.3065
+2011,Northern Europe,Finland Online,Finland,Home Decor,1521.33,573,62,18,0.0363,0.1630
+2011,Northern Europe,Sweden Online,Sweden,Christmas & Seasonal,1416.53,1755,21,7,0.1186,0.6463
+2011,Northern Europe,Denmark Online,Denmark,Toys & Games,1229.60,364,16,6,0.0422,0.2040
+2011,Northern Europe,Denmark Online,Denmark,Lighting & Candles,1112.64,360,15,6,0.0852,0.2214
+2011,Northern Europe,Iceland Online,Iceland,Kitchen & Dining,1095.43,697,51,5,0.0000,0.0292
+2011,Northern Europe,Finland Online,Finland,Lighting & Candles,1062.87,629,42,16,0.0263,0.2115
+2011,Northern Europe,Finland Online,Finland,Stationery & Wrap,1035.60,1264,65,16,0.0078,0.1260
+2011,Northern Europe,Denmark Online,Denmark,Gifts & Other,1011.45,663,30,13,0.0538,0.0808
+2011,Northern Europe,Sweden Online,Sweden,Lighting & Candles,912.72,644,35,11,0.1040,0.1816
+2011,Northern Europe,Norway Online,Norway,Stationery & Wrap,905.92,1216,54,12,0.0197,0.1102
+2011,Northern Europe,Norway Online,Norway,Jewellery & Fashion,682.62,166,8,6,0.0420,0.4916
+2011,Northern Europe,Finland Online,Finland,Garden & Outdoor,602.15,304,38,8,0.0406,0.4758
+2011,Northern Europe,Iceland Online,Iceland,Bags & Storage,583.20,216,30,6,0.0287,0.0353
+2011,Northern Europe,Finland Online,Finland,Toys & Games,518.60,204,22,9,0.0292,0.0860
+2011,Northern Europe,Denmark Online,Denmark,Stationery & Wrap,506.28,849,42,11,0.0129,0.0616
+2011,Northern Europe,Iceland Online,Iceland,Stationery & Wrap,503.70,326,19,6,0.0000,0.0613
+2011,Northern Europe,Iceland Online,Iceland,Gifts & Other,495.98,444,14,5,0.0120,0.0396
+2011,Northern Europe,Norway Online,Norway,Garden & Outdoor,493.54,142,11,6,0.0108,0.3900
+2011,Northern Europe,Iceland Online,Iceland,Home Decor,469.58,134,19,4,0.0095,0.0503
+2011,Northern Europe,Sweden Online,Sweden,Jewellery & Fashion,453.60,1080,3,3,0.0000,0.3267
+2011,Northern Europe,Norway Online,Norway,Christmas & Seasonal,400.30,185,13,7,0.0000,0.1827
+2011,Northern Europe,Iceland Online,Iceland,Lighting & Candles,397.44,282,14,5,0.1725,0.0791
+2011,Northern Europe,Sweden Online,Sweden,Home Decor,370.82,213,12,9,0.1547,0.0397
+2011,Northern Europe,Finland Online,Finland,Christmas & Seasonal,249.22,284,17,8,0.1550,0.1137
+2011,Northern Europe,Finland Online,Finland,Jewellery & Fashion,131.70,34,6,3,0.0000,0.0949
+2011,Northern Europe,Denmark Online,Denmark,Jewellery & Fashion,102.84,78,6,3,0.0000,0.0741
+2011,Northern Europe,Denmark Online,Denmark,Christmas & Seasonal,102.06,133,6,5,0.1300,0.0466
+2011,Northern Europe,Denmark Online,Denmark,Garden & Outdoor,102.00,8,1,1,0.0000,0.0806
+2011,Northern Europe,Sweden Online,Sweden,Garden & Outdoor,56.05,15,3,2,0.0000,0.0443
+2011,Northern Europe,Iceland Online,Iceland,Christmas & Seasonal,23.48,28,2,2,0.0000,0.0107
+2011,Northern Europe,Iceland Online,Iceland,Jewellery & Fashion,17.70,6,1,1,0.0000,0.0127
+2011,Northern Europe,Iceland Online,Iceland,Garden & Outdoor,11.70,6,1,1,0.0000,0.0092
+2011,Rest of World,Australia Online,Australia,Kitchen & Dining,47851.47,25224,376,36,0.0880,0.6931
+2011,Rest of World,Australia Online,Australia,Bags & Storage,22209.87,12623,167,26,0.0689,0.6194
+2011,Rest of World,Australia Online,Australia,Toys & Games,14729.18,7373,114,27,0.0691,0.7134
+2011,Rest of World,Australia Online,Australia,Gifts & Other,10975.83,10398,109,26,0.1054,0.5355
+2011,Rest of World,Australia Online,Australia,Stationery & Wrap,10838.80,12747,130,28,0.0968,0.6219
+2011,Rest of World,Australia Online,Australia,Home Decor,10351.74,3582,108,25,0.0708,0.6539
+2011,Rest of World,Australia Online,Australia,Lighting & Candles,9420.10,5728,58,27,0.0568,0.5242
+2011,Rest of World,Australia Online,Australia,Christmas & Seasonal,8551.64,4059,54,15,0.0611,0.7823
+2011,Rest of World,Japan Online,Japan,Lighting & Candles,6966.96,3816,8,5,0.1364,0.3877
+2011,Rest of World,Japan Online,Japan,Bags & Storage,6675.96,3464,70,10,0.0722,0.1862
+2011,Rest of World,Japan Online,Japan,Kitchen & Dining,5353.83,3242,59,9,0.0903,0.0775
+2011,Rest of World,Hong Kong Online,Hong Kong,Kitchen & Dining,4861.19,2321,124,7,0.0185,0.0704
+2011,Rest of World,Japan Online,Japan,Gifts & Other,3475.38,2928,35,9,0.1044,0.1696
+2011,Rest of World,Japan Online,Japan,Stationery & Wrap,3462.50,3997,42,11,0.0691,0.1987
+2011,Rest of World,Israel Online,Israel,Kitchen & Dining,2732.57,1275,81,7,0.0225,0.0396
+2011,Rest of World,Japan Online,Japan,Toys & Games,2720.10,3941,30,6,0.0675,0.1317
+2011,Rest of World,Singapore Online,Singapore,Home Decor,2466.56,894,50,4,0.0659,0.1558
+2011,Rest of World,Israel Online,Israel,Bags & Storage,2044.11,1128,61,7,0.0222,0.0570
+2011,Rest of World,Hong Kong Online,Hong Kong,Bags & Storage,1813.62,692,43,7,0.0228,0.0506
+2011,Rest of World,Singapore Online,Singapore,Kitchen & Dining,1701.08,670,47,4,0.0365,0.0246
+2011,Rest of World,Canada Online,Canada,Kitchen & Dining,1645.61,1157,56,5,0.0189,0.0238
+2011,Rest of World,Australia Online,Australia,Garden & Outdoor,1549.98,1528,18,10,0.1080,0.6512
+2011,Rest of World,USA Online,USA,Kitchen & Dining,1501.22,889,77,5,0.0065,0.0217
+2011,Rest of World,Singapore Online,Singapore,Christmas & Seasonal,1276.44,1118,22,2,0.0567,0.1168
+2011,Rest of World,Singapore Online,Singapore,Gifts & Other,1259.32,815,29,4,0.0594,0.0614
+2011,Rest of World,Hong Kong Online,Hong Kong,Gifts & Other,1156.97,797,41,7,0.0164,0.0564
+2011,Rest of World,Unspecified Online,Unspecified,Kitchen & Dining,1093.16,611,104,12,0.0077,0.0158
+2011,Rest of World,Israel Online,Israel,Gifts & Other,1080.40,525,46,7,0.0107,0.0527
+2011,Rest of World,Israel Online,Israel,Home Decor,832.37,328,28,7,0.0321,0.0526
+2011,Rest of World,Unspecified Online,Unspecified,Gifts & Other,791.91,506,65,11,0.0277,0.0386
+2011,Rest of World,Hong Kong Online,Hong Kong,Toys & Games,790.62,307,23,6,0.0000,0.0383
+2011,Rest of World,Singapore Online,Singapore,Bags & Storage,790.23,505,21,4,0.0065,0.0220
+2011,Rest of World,Unspecified Online,Unspecified,Bags & Storage,751.06,325,61,11,0.0048,0.0209
+2011,Rest of World,Unspecified Online,Unspecified,Stationery & Wrap,684.12,919,72,10,0.0096,0.0393
+2011,Rest of World,Hong Kong Online,Hong Kong,Stationery & Wrap,668.52,424,21,7,0.0000,0.0384
+2011,Rest of World,Singapore Online,Singapore,Toys & Games,667.38,524,18,4,0.2013,0.0323
+2011,Rest of World,Australia Online,Australia,Jewellery & Fashion,659.85,171,15,8,0.0303,0.6002
+2011,Rest of World,Brazil Online,Brazil,Kitchen & Dining,609.48,204,12,1,0.0562,0.0088
+2011,Rest of World,Lebanon Online,Lebanon,Kitchen & Dining,603.20,104,12,1,0.0196,0.0087
+2011,Rest of World,Japan Online,Japan,Home Decor,569.82,194,4,4,0.1202,0.0360
+2011,Rest of World,USA Online,USA,Stationery & Wrap,536.73,588,35,5,0.0000,0.0308
+2011,Rest of World,Japan Online,Japan,Christmas & Seasonal,483.00,340,7,2,0.0598,0.0442
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Kitchen & Dining,479.22,172,17,2,0.0000,0.0069
+2011,Rest of World,Unspecified Online,Unspecified,Toys & Games,436.09,332,54,10,0.0000,0.0211
+2011,Rest of World,Israel Online,Israel,Stationery & Wrap,424.00,571,26,3,0.0798,0.0243
+2011,Rest of World,Canada Online,Canada,Gifts & Other,418.28,628,25,4,0.1620,0.0204
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Home Decor,411.54,194,15,1,0.0000,0.0260
+2011,Rest of World,Unspecified Online,Unspecified,Lighting & Candles,391.49,253,37,10,0.0000,0.0218
+2011,Rest of World,Israel Online,Israel,Toys & Games,377.88,243,19,5,0.0370,0.0183
+2011,Rest of World,USA Online,USA,Bags & Storage,376.48,190,15,4,0.0128,0.0105
+2011,Rest of World,USA Online,USA,Lighting & Candles,375.00,292,9,2,0.0000,0.0209
+2011,Rest of World,Lebanon Online,Lebanon,Gifts & Other,343.65,91,12,1,0.0000,0.0168
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Gifts & Other,336.70,234,9,2,0.0131,0.0164
+2011,Rest of World,Singapore Online,Singapore,Stationery & Wrap,330.18,462,11,3,0.0659,0.0189
+2011,Rest of World,RSA Online,RSA,Kitchen & Dining,326.28,136,20,1,0.0000,0.0047
+2011,Rest of World,Singapore Online,Singapore,Lighting & Candles,325.70,150,7,2,0.0387,0.0181
+2011,Rest of World,Canada Online,Canada,Stationery & Wrap,291.10,446,23,2,0.0220,0.0167
+2011,Rest of World,USA Online,USA,Gifts & Other,289.75,185,13,3,0.0000,0.0141
+2011,Rest of World,Canada Online,Canada,Bags & Storage,280.25,295,18,2,0.1147,0.0078
+2011,Rest of World,Unspecified Online,Unspecified,Home Decor,280.19,102,22,7,0.0000,0.0177
+2011,Rest of World,Lebanon Online,Lebanon,Bags & Storage,262.80,48,5,1,0.0237,0.0073
+2011,Rest of World,USA Online,USA,Toys & Games,257.47,145,13,3,0.0000,0.0125
+2011,Rest of World,Lebanon Online,Lebanon,Home Decor,249.18,90,11,1,0.0000,0.0157
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Toys & Games,244.80,24,3,2,0.0787,0.0119
+2011,Rest of World,Israel Online,Israel,Garden & Outdoor,232.43,139,13,4,0.0992,0.0976
+2011,Rest of World,Singapore Online,Singapore,Garden & Outdoor,232.40,72,7,3,0.0941,0.0976
+2011,Rest of World,Bahrain Online,Bahrain,Kitchen & Dining,227.10,50,10,2,0.0000,0.0033
+2011,Rest of World,Canada Online,Canada,Home Decor,220.72,84,14,3,0.0491,0.0139
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Bags & Storage,215.58,162,11,2,0.0000,0.0060
+2011,Rest of World,Brazil Online,Brazil,Home Decor,207.36,80,6,1,0.0252,0.0131
+2011,Rest of World,Bahrain Online,Bahrain,Gifts & Other,195.00,156,2,1,0.0000,0.0095
+2011,Rest of World,RSA Online,RSA,Bags & Storage,188.85,91,11,1,0.0000,0.0053
+2011,Rest of World,RSA Online,RSA,Toys & Games,178.93,45,10,1,0.0000,0.0087
+2011,Rest of World,Israel Online,Israel,Lighting & Candles,178.45,87,7,3,0.2034,0.0099
+2011,Rest of World,USA Online,USA,Christmas & Seasonal,177.14,143,13,3,0.0000,0.0162
+2011,Rest of World,Lebanon Online,Lebanon,Toys & Games,171.75,23,2,1,0.1306,0.0083
+2011,Rest of World,Brazil Online,Brazil,Bags & Storage,156.36,48,4,1,0.0240,0.0044
+2011,Rest of World,Unspecified Online,Unspecified,Christmas & Seasonal,150.74,85,10,3,0.0000,0.0138
+2011,Rest of World,Israel Online,Israel,Jewellery & Fashion,148.45,89,9,5,0.0000,0.1350
+2011,Rest of World,Hong Kong Online,Hong Kong,Lighting & Candles,129.75,43,7,2,0.0703,0.0072
+2011,Rest of World,Hong Kong Online,Hong Kong,Christmas & Seasonal,123.00,20,4,2,0.0000,0.0113
+2011,Rest of World,RSA Online,RSA,Home Decor,113.20,24,7,1,0.0000,0.0072
+2011,Rest of World,Hong Kong Online,Hong Kong,Home Decor,110.82,74,8,4,0.0129,0.0070
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Stationery & Wrap,105.06,159,9,1,0.0000,0.0060
+2011,Rest of World,Unspecified Online,Unspecified,Garden & Outdoor,100.22,74,11,4,0.1634,0.0421
+2011,Rest of World,Brazil Online,Brazil,Gifts & Other,99.00,12,6,1,0.0000,0.0048
+2011,Rest of World,Bahrain Online,Bahrain,Lighting & Candles,96.30,30,4,1,0.0000,0.0054
+2011,Rest of World,RSA Online,RSA,Garden & Outdoor,80.65,15,3,1,0.0000,0.0339
+2011,Rest of World,Israel Online,Israel,Christmas & Seasonal,78.75,21,2,2,0.0000,0.0072
+2011,Rest of World,Hong Kong Online,Hong Kong,Jewellery & Fashion,78.00,24,3,3,0.0000,0.0709
+2011,Rest of World,Canada Online,Canada,Toys & Games,71.80,10,4,2,0.0000,0.0035
+2011,Rest of World,Brazil Online,Brazil,Garden & Outdoor,71.40,12,4,1,0.0000,0.0300
+2011,Rest of World,Singapore Online,Singapore,Jewellery & Fashion,71.10,24,3,3,0.0000,0.0647
+2011,Rest of World,RSA Online,RSA,Gifts & Other,62.80,16,3,1,0.0000,0.0031
+2011,Rest of World,Unspecified Online,Unspecified,Jewellery & Fashion,61.96,88,6,4,0.1111,0.0564
+2011,Rest of World,Canada Online,Canada,Jewellery & Fashion,60.00,48,2,1,0.3140,0.0546
+2011,Rest of World,Saudi Arabia Online,Saudi Arabia,Bags & Storage,59.40,36,3,1,0.0000,0.0017
+2011,Rest of World,Saudi Arabia Online,Saudi Arabia,Kitchen & Dining,58.14,30,4,1,0.0000,0.0008
+2011,Rest of World,Canada Online,Canada,Lighting & Candles,56.60,46,4,1,0.0000,0.0031
+2011,Rest of World,Lebanon Online,Lebanon,Stationery & Wrap,48.30,18,2,1,0.0000,0.0028
+2011,Rest of World,Canada Online,Canada,Christmas & Seasonal,40.56,36,2,1,0.0000,0.0037
+2011,Rest of World,RSA Online,RSA,Stationery & Wrap,39.90,18,2,1,0.0000,0.0023
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Garden & Outdoor,37.20,24,2,2,0.0000,0.0156
+2011,Rest of World,United Arab Emirates Online,United Arab Emirates,Christmas & Seasonal,34.68,12,1,1,0.0000,0.0032
+2011,Rest of World,Canada Online,Canada,Garden & Outdoor,30.52,12,2,1,0.0000,0.0128
+2011,Rest of World,Bahrain Online,Bahrain,Bags & Storage,30.00,24,1,1,0.0000,0.0008
+2011,Rest of World,USA Online,USA,Garden & Outdoor,30.00,18,2,2,0.0000,0.0126
+2011,Rest of World,USA Online,USA,Jewellery & Fashion,20.10,6,1,1,0.0000,0.0183
+2011,Rest of World,Saudi Arabia Online,Saudi Arabia,Lighting & Candles,17.40,12,1,1,0.0000,0.0010
+2011,Rest of World,USA Online,USA,Home Decor,16.50,2,1,1,0.0000,0.0010
+2011,Rest of World,Lebanon Online,Lebanon,Christmas & Seasonal,15.00,12,1,1,0.0000,0.0014
+2011,Rest of World,Hong Kong Online,Hong Kong,Garden & Outdoor,11.70,6,1,1,0.0000,0.0049
+2011,Rest of World,RSA Online,RSA,Lighting & Candles,11.70,6,1,1,0.0000,0.0007
+2011,Rest of World,Saudi Arabia Online,Saudi Arabia,Gifts & Other,10.98,2,1,1,0.0000,0.0005
+2011,Rest of World,Japan Online,Japan,Garden & Outdoor,3.75,1,1,1,0.0000,0.0016
+2011,Southern & Eastern Europe,Spain Online,Spain,Kitchen & Dining,24949.58,10136,756,82,0.0165,0.5135
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Kitchen & Dining,8910.09,4228,387,41,0.0140,0.1834
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Bags & Storage,6510.94,3584,332,41,0.0044,0.3408
+2011,Southern & Eastern Europe,Spain Online,Spain,Bags & Storage,6152.69,2965,319,61,0.0108,0.3221
+2011,Southern & Eastern Europe,Italy Online,Italy,Kitchen & Dining,5489.07,2083,254,30,0.0087,0.1130
+2011,Southern & Eastern Europe,Spain Online,Spain,Gifts & Other,5187.23,2780,280,61,0.0356,0.4128
+2011,Southern & Eastern Europe,Spain Online,Spain,Home Decor,4273.31,1797,225,52,0.0204,0.3387
+2011,Southern & Eastern Europe,Spain Online,Spain,Stationery & Wrap,3779.01,3799,288,56,0.0183,0.5092
+2011,Southern & Eastern Europe,Spain Online,Spain,Lighting & Candles,3463.73,1902,141,41,0.0337,0.4780
+2011,Southern & Eastern Europe,Poland Online,Poland,Kitchen & Dining,3169.16,1489,131,16,0.0252,0.0652
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Kitchen & Dining,3151.46,683,132,11,0.0144,0.0649
+2011,Southern & Eastern Europe,Italy Online,Italy,Bags & Storage,2785.37,1560,135,22,0.0022,0.1458
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Gifts & Other,2343.01,1800,141,34,0.0661,0.1865
+2011,Southern & Eastern Europe,Spain Online,Spain,Toys & Games,2157.61,862,120,40,0.0030,0.4597
+2011,Southern & Eastern Europe,Italy Online,Italy,Gifts & Other,2001.60,1246,80,23,0.0290,0.1593
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Home Decor,1983.73,877,103,25,0.0156,0.1572
+2011,Southern & Eastern Europe,Spain Online,Spain,Garden & Outdoor,1880.06,972,68,39,0.0472,0.5333
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Stationery & Wrap,1878.80,2554,167,29,0.0089,0.2532
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Home Decor,1831.55,1190,76,11,0.0443,0.1452
+2011,Southern & Eastern Europe,Spain Online,Spain,Christmas & Seasonal,1829.70,1504,125,21,0.0504,0.4439
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Bags & Storage,1807.64,386,64,8,0.0038,0.0946
+2011,Southern & Eastern Europe,Italy Online,Italy,Home Decor,1622.66,628,76,22,0.0000,0.1286
+2011,Southern & Eastern Europe,Greece Online,Greece,Kitchen & Dining,1613.85,441,41,5,0.0373,0.0332
+2011,Southern & Eastern Europe,Greece Online,Greece,Home Decor,1445.11,345,29,5,0.0519,0.1145
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Gifts & Other,1413.53,1044,74,11,0.0415,0.1125
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Christmas & Seasonal,1130.57,981,90,16,0.0723,0.2743
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Lighting & Candles,1119.33,715,34,6,0.0175,0.1545
+2011,Southern & Eastern Europe,Italy Online,Italy,Toys & Games,1028.48,441,56,14,0.0000,0.2191
+2011,Southern & Eastern Europe,Poland Online,Poland,Home Decor,998.81,419,54,13,0.0803,0.0792
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Lighting & Candles,943.17,523,43,18,0.0064,0.1302
+2011,Southern & Eastern Europe,Malta Online,Malta,Kitchen & Dining,873.39,275,42,3,0.0000,0.0180
+2011,Southern & Eastern Europe,Poland Online,Poland,Gifts & Other,851.26,566,49,14,0.0771,0.0677
+2011,Southern & Eastern Europe,Poland Online,Poland,Bags & Storage,810.71,423,34,15,0.0390,0.0424
+2011,Southern & Eastern Europe,Italy Online,Italy,Stationery & Wrap,809.66,935,35,14,0.0445,0.1091
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Garden & Outdoor,762.11,401,27,11,0.0319,0.2162
+2011,Southern & Eastern Europe,Italy Online,Italy,Lighting & Candles,741.91,425,27,16,0.0304,0.1024
+2011,Southern & Eastern Europe,Greece Online,Greece,Bags & Storage,628.80,238,26,5,0.0167,0.0329
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Stationery & Wrap,556.37,427,44,8,0.0123,0.0750
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Toys & Games,555.40,282,45,8,0.0333,0.1183
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Toys & Games,496.50,288,29,16,0.0000,0.1058
+2011,Southern & Eastern Europe,Italy Online,Italy,Christmas & Seasonal,391.04,256,24,6,0.0000,0.0949
+2011,Southern & Eastern Europe,European Community Online,European Community,Kitchen & Dining,389.35,132,21,3,0.0000,0.0080
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Garden & Outdoor,378.91,213,28,15,0.0682,0.1075
+2011,Southern & Eastern Europe,Spain Online,Spain,Jewellery & Fashion,329.91,145,21,14,0.0055,0.3518
+2011,Southern & Eastern Europe,Portugal Online,Portugal,Jewellery & Fashion,327.42,108,25,10,0.0000,0.3491
+2011,Southern & Eastern Europe,Greece Online,Greece,Gifts & Other,307.26,206,21,4,0.0286,0.0245
+2011,Southern & Eastern Europe,Malta Online,Malta,Lighting & Candles,301.61,143,18,4,0.0098,0.0416
+2011,Southern & Eastern Europe,Malta Online,Malta,Home Decor,273.20,84,14,3,0.0952,0.0217
+2011,Southern & Eastern Europe,Poland Online,Poland,Lighting & Candles,265.28,176,13,9,0.0107,0.0366
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Christmas & Seasonal,248.80,184,18,6,0.0000,0.0604
+2011,Southern & Eastern Europe,Malta Online,Malta,Gifts & Other,239.65,149,11,4,0.0594,0.0191
+2011,Southern & Eastern Europe,Poland Online,Poland,Garden & Outdoor,231.30,126,13,8,0.0541,0.0656
+2011,Southern & Eastern Europe,Italy Online,Italy,Garden & Outdoor,218.37,105,12,6,0.0000,0.0619
+2011,Southern & Eastern Europe,European Community Online,European Community,Bags & Storage,181.30,36,7,3,0.0000,0.0095
+2011,Southern & Eastern Europe,Greece Online,Greece,Lighting & Candles,162.38,116,5,3,0.0000,0.0224
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Bags & Storage,151.80,60,3,1,0.0000,0.0079
+2011,Southern & Eastern Europe,European Community Online,European Community,Lighting & Candles,136.00,32,3,1,0.0000,0.0188
+2011,Southern & Eastern Europe,Cyprus Online,Cyprus,Jewellery & Fashion,133.90,110,5,4,0.0000,0.1428
+2011,Southern & Eastern Europe,Poland Online,Poland,Stationery & Wrap,128.18,135,9,6,0.0000,0.0173
+2011,Southern & Eastern Europe,European Community Online,European Community,Home Decor,125.00,50,7,3,0.0000,0.0099
+2011,Southern & Eastern Europe,Poland Online,Poland,Toys & Games,124.85,71,8,5,0.0000,0.0266
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Christmas & Seasonal,121.20,216,4,2,0.1647,0.0294
+2011,Southern & Eastern Europe,European Community Online,European Community,Stationery & Wrap,119.10,66,8,2,0.0000,0.0160
+2011,Southern & Eastern Europe,Malta Online,Malta,Christmas & Seasonal,118.26,125,8,3,0.0914,0.0287
+2011,Southern & Eastern Europe,Malta Online,Malta,Toys & Games,117.10,22,4,2,0.0000,0.0250
+2011,Southern & Eastern Europe,European Community Online,European Community,Gifts & Other,115.20,96,6,2,0.0000,0.0092
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Lighting & Candles,112.80,96,3,2,0.0000,0.0156
+2011,Southern & Eastern Europe,Greece Online,Greece,Toys & Games,110.60,52,6,2,0.0000,0.0236
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Gifts & Other,106.80,56,3,1,0.0000,0.0085
+2011,Southern & Eastern Europe,Greece Online,Greece,Christmas & Seasonal,106.74,66,7,2,0.0000,0.0259
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Toys & Games,102.80,80,3,1,0.0000,0.0219
+2011,Southern & Eastern Europe,Poland Online,Poland,Christmas & Seasonal,101.94,118,5,4,0.1462,0.0247
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Stationery & Wrap,81.60,72,4,2,0.0000,0.0110
+2011,Southern & Eastern Europe,Italy Online,Italy,Jewellery & Fashion,81.58,98,4,3,0.0000,0.0870
+2011,Southern & Eastern Europe,Malta Online,Malta,Bags & Storage,74.72,88,6,2,0.0000,0.0039
+2011,Southern & Eastern Europe,European Community Online,European Community,Christmas & Seasonal,73.20,72,4,1,0.0000,0.0178
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Home Decor,63.84,72,3,2,0.0000,0.0051
+2011,Southern & Eastern Europe,Czech Republic Online,Czech Republic,Kitchen & Dining,45.90,18,1,1,0.0000,0.0009
+2011,Southern & Eastern Europe,Poland Online,Poland,Jewellery & Fashion,45.00,12,1,1,0.0000,0.0480
+2011,Southern & Eastern Europe,Malta Online,Malta,Garden & Outdoor,42.60,30,2,2,0.0000,0.0121
+2011,Southern & Eastern Europe,Greece Online,Greece,Stationery & Wrap,38.88,84,6,2,0.0000,0.0052
+2011,Southern & Eastern Europe,Malta Online,Malta,Stationery & Wrap,30.06,42,4,1,0.1369,0.0041
+2011,Southern & Eastern Europe,European Community Online,European Community,Jewellery & Fashion,20.10,6,1,1,0.0000,0.0214
+2011,Southern & Eastern Europe,Greece Online,Greece,Garden & Outdoor,11.90,2,1,1,0.0000,0.0034
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Kitchen & Dining,1945109.19,870279,109191,12829,0.0234,0.9504
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Bags & Storage,1383128.16,763385,65877,10942,0.0184,0.9761
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Home Decor,1374046.30,526545,68497,10915,0.0275,0.9701
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Gifts & Other,865237.88,544053,54545,11239,0.0367,0.9669
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Stationery & Wrap,641913.41,640972,45302,8836,0.0216,0.9784
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Lighting & Candles,617492.00,345864,28273,8518,0.0398,0.9727
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Christmas & Seasonal,437060.17,288691,25096,5171,0.0533,0.9598
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Toys & Games,389337.19,147482,20694,6855,0.0225,0.9668
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Garden & Outdoor,271670.10,126554,14617,5959,0.0314,0.9752
+2011,UK & Ireland,EIRE Online,EIRE,Kitchen & Dining,96391.68,42444,2290,237,0.0419,0.0471
+2011,UK & Ireland,United Kingdom Online,United Kingdom,Jewellery & Fashion,94825.64,72616,8163,2948,0.0635,0.9664
+2011,UK & Ireland,EIRE Online,EIRE,Home Decor,39093.19,17461,1012,198,0.0391,0.0276
+2011,UK & Ireland,EIRE Online,EIRE,Bags & Storage,30300.82,17105,904,198,0.0183,0.0214
+2011,UK & Ireland,EIRE Online,EIRE,Gifts & Other,27484.33,16442,898,214,0.0416,0.0307
+2011,UK & Ireland,EIRE Online,EIRE,Christmas & Seasonal,17188.97,13926,488,101,0.0962,0.0377
+2011,UK & Ireland,EIRE Online,EIRE,Lighting & Candles,16453.40,8582,471,165,0.0482,0.0259
+2011,UK & Ireland,EIRE Online,EIRE,Stationery & Wrap,12701.23,15439,590,160,0.0367,0.0194
+2011,UK & Ireland,EIRE Online,EIRE,Toys & Games,11596.26,4230,337,125,0.0307,0.0288
+2011,UK & Ireland,EIRE Online,EIRE,Garden & Outdoor,6704.24,3654,272,105,0.0355,0.0241
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Kitchen & Dining,5214.26,2399,204,18,0.0101,0.0025
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Bags & Storage,3512.81,1711,107,17,0.0095,0.0025
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Home Decor,3302.25,991,147,18,0.0007,0.0023
+2011,UK & Ireland,EIRE Online,EIRE,Jewellery & Fashion,3253.48,1850,140,63,0.0563,0.0332
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Gifts & Other,2151.47,1069,71,17,0.0315,0.0024
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Toys & Games,1758.95,565,30,11,0.0447,0.0044
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Stationery & Wrap,1501.94,1420,74,15,0.0016,0.0023
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Christmas & Seasonal,1128.57,621,49,10,0.0101,0.0025
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Lighting & Candles,860.87,529,31,12,0.0000,0.0014
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Garden & Outdoor,208.47,59,11,8,0.0000,0.0007
+2011,UK & Ireland,Channel Islands Online,Channel Islands,Jewellery & Fashion,44.42,38,3,3,0.2945,0.0005
+2011,Western Europe,Netherlands Online,Netherlands,Kitchen & Dining,96249.24,63219,808,70,0.1120,0.3830
+2011,Western Europe,Netherlands Online,Netherlands,Bags & Storage,68188.54,42719,475,65,0.1082,0.4322
+2011,Western Europe,Germany Online,Germany,Kitchen & Dining,66037.43,31684,2609,365,0.0170,0.2628
+2011,Western Europe,France Online,France,Kitchen & Dining,56374.75,31543,2621,326,0.0099,0.2243
+2011,Western Europe,Germany Online,Germany,Bags & Storage,38623.84,22771,1763,312,0.0054,0.2448
+2011,Western Europe,France Online,France,Bags & Storage,30787.59,17765,1338,276,0.0041,0.1951
+2011,Western Europe,Netherlands Online,Netherlands,Lighting & Candles,23361.15,14320,98,44,0.1020,0.4512
+2011,Western Europe,Germany Online,Germany,Gifts & Other,21916.10,14328,950,277,0.0387,0.3095
+2011,Western Europe,France Online,France,Gifts & Other,21435.33,14728,928,256,0.0297,0.3027
+2011,Western Europe,Netherlands Online,Netherlands,Home Decor,20587.58,14051,163,46,0.0926,0.3501
+2011,Western Europe,Netherlands Online,Netherlands,Stationery & Wrap,19354.58,21747,268,49,0.1106,0.3583
+2011,Western Europe,Netherlands Online,Netherlands,Gifts & Other,19223.55,14524,195,50,0.1248,0.2715
+2011,Western Europe,Germany Online,Germany,Home Decor,17270.97,6476,575,193,0.0262,0.2937
+2011,Western Europe,Netherlands Online,Netherlands,Toys & Games,16780.49,12580,130,45,0.1172,0.3722
+2011,Western Europe,Switzerland Online,Switzerland,Kitchen & Dining,16232.12,7656,563,42,0.0144,0.0646
+2011,Western Europe,Germany Online,Germany,Stationery & Wrap,15372.69,18943,962,246,0.0136,0.2845
+2011,Western Europe,France Online,France,Lighting & Candles,15367.45,8760,360,189,0.0357,0.2968
+2011,Western Europe,Belgium Online,Belgium,Kitchen & Dining,13831.26,7932,703,88,0.0070,0.0550
+2011,Western Europe,France Online,France,Toys & Games,12613.06,6822,534,196,0.0095,0.2798
+2011,Western Europe,France Online,France,Stationery & Wrap,12560.02,14320,786,230,0.0123,0.2325
+2011,Western Europe,France Online,France,Home Decor,12501.42,4353,508,163,0.0140,0.2126
+2011,Western Europe,Switzerland Online,Switzerland,Bags & Storage,10064.16,6435,318,39,0.0192,0.0638
+2011,Western Europe,Germany Online,Germany,Toys & Games,8739.36,4452,406,160,0.0173,0.1939
+2011,Western Europe,Belgium Online,Belgium,Bags & Storage,8151.78,4143,403,72,0.0042,0.0517
+2011,Western Europe,Germany Online,Germany,Lighting & Candles,7976.13,4731,285,141,0.0144,0.1540
+2011,Western Europe,Netherlands Online,Netherlands,Christmas & Seasonal,6884.78,5698,58,28,0.1371,0.3189
+2011,Western Europe,Germany Online,Germany,Christmas & Seasonal,6666.58,4652,308,111,0.0326,0.3088
+2011,Western Europe,Germany Online,Germany,Garden & Outdoor,6141.50,2136,194,101,0.0105,0.3740
+2011,Western Europe,France Online,France,Garden & Outdoor,5536.94,2743,209,112,0.0153,0.3372
+2011,Western Europe,Switzerland Online,Switzerland,Home Decor,5386.35,2097,181,32,0.0358,0.0916
+2011,Western Europe,Switzerland Online,Switzerland,Gifts & Other,4656.35,3324,195,33,0.0547,0.0658
+2011,Western Europe,France Online,France,Christmas & Seasonal,4644.10,3905,267,82,0.0474,0.2151
+2011,Western Europe,France Online,France,Jewellery & Fashion,4142.03,1351,118,70,0.0188,0.3630
+2011,Western Europe,Switzerland Online,Switzerland,Toys & Games,4081.14,1794,129,29,0.0126,0.0905
+2011,Western Europe,Switzerland Online,Switzerland,Stationery & Wrap,3923.15,4793,251,33,0.0176,0.0726
+2011,Western Europe,Germany Online,Germany,Jewellery & Fashion,3392.81,1103,106,74,0.0174,0.2974
+2011,Western Europe,Switzerland Online,Switzerland,Lighting & Candles,3296.68,1552,90,24,0.0643,0.0637
+2011,Western Europe,Belgium Online,Belgium,Gifts & Other,2822.15,1772,153,64,0.0311,0.0399
+2011,Western Europe,Belgium Online,Belgium,Home Decor,2706.46,786,120,37,0.0027,0.0460
+2011,Western Europe,Austria Online,Austria,Kitchen & Dining,2567.94,1224,132,14,0.0309,0.0102
+2011,Western Europe,Netherlands Online,Netherlands,Garden & Outdoor,2500.51,2137,32,16,0.1633,0.1523
+2011,Western Europe,Belgium Online,Belgium,Stationery & Wrap,2250.84,3132,164,53,0.0085,0.0417
+2011,Western Europe,Switzerland Online,Switzerland,Christmas & Seasonal,2040.61,1268,68,18,0.0700,0.0945
+2011,Western Europe,Belgium Online,Belgium,Toys & Games,2036.08,1324,120,40,0.0000,0.0452
+2011,Western Europe,Netherlands Online,Netherlands,Jewellery & Fashion,2004.44,2454,25,12,0.0881,0.1757
+2011,Western Europe,Austria Online,Austria,Bags & Storage,1965.88,1022,70,14,0.0067,0.0125
+2011,Western Europe,Belgium Online,Belgium,Lighting & Candles,1689.17,1009,75,36,0.0222,0.0326
+2011,Western Europe,Switzerland Online,Switzerland,Jewellery & Fashion,1265.96,530,43,16,0.0204,0.1110
+2011,Western Europe,Austria Online,Austria,Garden & Outdoor,899.07,213,16,7,0.0000,0.0548
+2011,Western Europe,Switzerland Online,Switzerland,Garden & Outdoor,894.16,354,41,19,0.0041,0.0545
+2011,Western Europe,Belgium Online,Belgium,Christmas & Seasonal,839.19,528,51,18,0.0104,0.0389
+2011,Western Europe,Austria Online,Austria,Toys & Games,831.87,571,28,10,0.0135,0.0185
+2011,Western Europe,Austria Online,Austria,Gifts & Other,749.91,319,36,8,0.0033,0.0106
+2011,Western Europe,Austria Online,Austria,Stationery & Wrap,563.94,812,36,10,0.0040,0.0104
+2011,Western Europe,Belgium Online,Belgium,Jewellery & Fashion,553.20,428,29,21,0.0056,0.0485
+2011,Western Europe,Austria Online,Austria,Christmas & Seasonal,516.43,351,32,4,0.0000,0.0239
+2011,Western Europe,Belgium Online,Belgium,Garden & Outdoor,447.30,166,27,15,0.0054,0.0272
+2011,Western Europe,Austria Online,Austria,Home Decor,349.50,174,18,5,0.0000,0.0059
+2011,Western Europe,Austria Online,Austria,Lighting & Candles,89.40,52,5,3,0.0000,0.0017
+2011,Western Europe,Austria Online,Austria,Jewellery & Fashion,51.54,58,4,3,0.0039,0.0045

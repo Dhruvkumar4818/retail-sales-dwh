@@ -1,0 +1,21 @@
+check_id,check_name,layer,table_name,severity,issue_count,status
+1,null customer_id (guest lines -> customer 0),staging,stg_sales,INFO,243007,INFO
+2,negative quantity (returns / cancellations),staging,stg_sales,INFO,22950,INFO
+3,cancelled invoices (invoice starts with C),staging,stg_sales,INFO,19494,INFO
+4,zero or negative price,staging,stg_sales,INFO,6225,INFO
+5,exact duplicate source lines,staging,stg_sales,INFO,34335,INFO
+6,"non-merchandise lines (postage, fees, adjustments)",staging,stg_sales,INFO,6251,INFO
+7,duplicate row_id,staging,stg_sales,GATE,0,PASS
+10,null keys or measures,warehouse,fact_sales,GATE,0,PASS
+11,negative or zero quantity,warehouse,fact_sales,GATE,0,PASS
+12,zero or negative unit price,warehouse,fact_sales,GATE,0,PASS
+13,duplicate sales_id,warehouse,fact_sales,GATE,0,PASS
+14,duplicate customer_id,warehouse,dim_customer,GATE,0,PASS
+15,duplicate product_id,warehouse,dim_product,GATE,0,PASS
+16,duplicate store_id,warehouse,dim_store,GATE,0,PASS
+17,duplicate date_key,warehouse,dim_date,GATE,0,PASS
+20,orphan customer_id,warehouse,fact_sales,GATE,0,PASS
+21,orphan product_id,warehouse,fact_sales,GATE,0,PASS
+22,orphan store_id,warehouse,fact_sales,GATE,0,PASS
+23,orphan date_key,warehouse,fact_sales,GATE,0,PASS
+30,row count difference fact_sales vs fact_sales_flat,warehouse,fact_sales_flat,GATE,0,PASS

@@ -1,0 +1,8 @@
+table_name,row_count
+fact_sales_flat,1003417
+dim_customer,5943
+fact_sales,1003417
+dim_product,5131
+stg_sales,1067371
+dim_date,761
+dim_store,43

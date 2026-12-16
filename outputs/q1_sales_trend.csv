@@ -1,0 +1,1201 @@
+year,month,year_month,region,category,revenue,discount_amount,units,order_lines,invoices
+2009,12,2009-12,Northern Europe,Bags & Storage,147.15,0.00,59,7,1
+2009,12,2009-12,Northern Europe,Christmas & Seasonal,15.00,0.00,4,1,1
+2009,12,2009-12,Northern Europe,Gifts & Other,69.54,0.00,50,5,2
+2009,12,2009-12,Northern Europe,Home Decor,17.00,0.00,2,1,1
+2009,12,2009-12,Northern Europe,Kitchen & Dining,593.53,25.92,187,10,3
+2009,12,2009-12,Northern Europe,Lighting & Candles,1558.83,288.00,711,6,4
+2009,12,2009-12,Northern Europe,Stationery & Wrap,84.30,12.00,42,2,2
+2009,12,2009-12,Rest of World,Bags & Storage,97.96,0.00,94,6,2
+2009,12,2009-12,Rest of World,Christmas & Seasonal,9.90,0.00,6,1,1
+2009,12,2009-12,Rest of World,Garden & Outdoor,15.85,0.00,13,2,1
+2009,12,2009-12,Rest of World,Gifts & Other,136.56,0.00,124,17,2
+2009,12,2009-12,Rest of World,Home Decor,33.95,0.00,13,2,1
+2009,12,2009-12,Rest of World,Jewellery & Fashion,17.70,0.00,6,3,1
+2009,12,2009-12,Rest of World,Kitchen & Dining,124.55,0.00,59,15,3
+2009,12,2009-12,Rest of World,Lighting & Candles,44.81,3.09,37,6,2
+2009,12,2009-12,Rest of World,Stationery & Wrap,303.57,0.00,325,15,2
+2009,12,2009-12,Rest of World,Toys & Games,3.95,0.00,3,3,1
+2009,12,2009-12,Southern & Eastern Europe,Bags & Storage,2361.06,29.64,1192,111,9
+2009,12,2009-12,Southern & Eastern Europe,Christmas & Seasonal,157.38,0.00,118,10,7
+2009,12,2009-12,Southern & Eastern Europe,Garden & Outdoor,696.07,77.16,305,26,7
+2009,12,2009-12,Southern & Eastern Europe,Gifts & Other,2050.38,8.88,1160,93,10
+2009,12,2009-12,Southern & Eastern Europe,Home Decor,1717.59,34.72,725,90,11
+2009,12,2009-12,Southern & Eastern Europe,Jewellery & Fashion,761.78,8.80,214,25,7
+2009,12,2009-12,Southern & Eastern Europe,Kitchen & Dining,5830.09,300.56,1953,150,13
+2009,12,2009-12,Southern & Eastern Europe,Lighting & Candles,923.51,93.60,447,37,9
+2009,12,2009-12,Southern & Eastern Europe,Stationery & Wrap,799.20,32.00,1065,50,11
+2009,12,2009-12,Southern & Eastern Europe,Toys & Games,169.50,0.00,102,9,4
+2009,12,2009-12,UK & Ireland,Bags & Storage,82687.19,16199.86,67626,4513,988
+2009,12,2009-12,UK & Ireland,Christmas & Seasonal,29310.10,3024.99,17188,1844,575
+2009,12,2009-12,UK & Ireland,Garden & Outdoor,42297.27,22173.87,16562,1173,500
+2009,12,2009-12,UK & Ireland,Gifts & Other,100282.99,18965.74,58321,6643,1109
+2009,12,2009-12,UK & Ireland,Home Decor,99598.71,22434.59,42078,5199,1000
+2009,12,2009-12,UK & Ireland,Jewellery & Fashion,38568.00,19101.28,17454,1986,519
+2009,12,2009-12,UK & Ireland,Kitchen & Dining,191748.78,16803.89,77924,10609,1240
+2009,12,2009-12,UK & Ireland,Lighting & Candles,109256.96,23005.83,53606,4596,1041
+2009,12,2009-12,UK & Ireland,Stationery & Wrap,40519.90,4481.20,39743,4072,781
+2009,12,2009-12,UK & Ireland,Toys & Games,12744.89,1233.40,5589,1126,438
+2009,12,2009-12,Western Europe,Bags & Storage,3972.74,789.44,2773,154,29
+2009,12,2009-12,Western Europe,Christmas & Seasonal,920.40,123.84,810,20,10
+2009,12,2009-12,Western Europe,Garden & Outdoor,2389.21,204.96,867,24,14
+2009,12,2009-12,Western Europe,Gifts & Other,3561.42,327.72,2865,106,29
+2009,12,2009-12,Western Europe,Home Decor,4475.32,675.96,3702,57,21
+2009,12,2009-12,Western Europe,Jewellery & Fashion,632.55,17.28,219,18,11
+2009,12,2009-12,Western Europe,Kitchen & Dining,9479.69,571.76,4004,279,34
+2009,12,2009-12,Western Europe,Lighting & Candles,3046.82,389.28,1598,53,23
+2009,12,2009-12,Western Europe,Stationery & Wrap,1795.70,65.52,1909,107,24
+2009,12,2009-12,Western Europe,Toys & Games,2089.18,200.22,1372,45,22
+2010,1,2010-01,Northern Europe,Bags & Storage,565.57,13.68,245,11,5
+2010,1,2010-01,Northern Europe,Gifts & Other,2536.98,13551.60,18267,10,4
+2010,1,2010-01,Northern Europe,Home Decor,68.10,0.00,30,3,1
+2010,1,2010-01,Northern Europe,Jewellery & Fashion,144.30,0.00,30,4,1
+2010,1,2010-01,Northern Europe,Kitchen & Dining,2282.68,6923.60,7630,39,5
+2010,1,2010-01,Northern Europe,Lighting & Candles,1344.40,10973.52,6884,7,3
+2010,1,2010-01,Northern Europe,Stationery & Wrap,3189.80,21402.00,32434,14,4
+2010,1,2010-01,Northern Europe,Toys & Games,59.10,0.00,30,2,2
+2010,1,2010-01,Rest of World,Bags & Storage,296.55,0.00,117,23,5
+2010,1,2010-01,Rest of World,Christmas & Seasonal,37.20,0.00,16,3,2
+2010,1,2010-01,Rest of World,Garden & Outdoor,72.80,0.00,41,5,3
+2010,1,2010-01,Rest of World,Gifts & Other,826.19,57.60,570,23,6
+2010,1,2010-01,Rest of World,Home Decor,149.80,1.20,40,9,3
+2010,1,2010-01,Rest of World,Jewellery & Fashion,39.75,0.00,5,4,1
+2010,1,2010-01,Rest of World,Kitchen & Dining,1149.95,0.00,477,63,5
+2010,1,2010-01,Rest of World,Lighting & Candles,283.25,0.00,177,16,4
+2010,1,2010-01,Rest of World,Stationery & Wrap,388.15,0.00,243,20,5
+2010,1,2010-01,Rest of World,Toys & Games,79.00,0.00,40,3,1
+2010,1,2010-01,Southern & Eastern Europe,Bags & Storage,281.25,0.00,135,16,4
+2010,1,2010-01,Southern & Eastern Europe,Christmas & Seasonal,299.84,37.76,238,18,3
+2010,1,2010-01,Southern & Eastern Europe,Garden & Outdoor,92.84,0.00,68,4,4
+2010,1,2010-01,Southern & Eastern Europe,Gifts & Other,1078.69,68.88,487,38,6
+2010,1,2010-01,Southern & Eastern Europe,Home Decor,995.85,189.60,233,25,6
+2010,1,2010-01,Southern & Eastern Europe,Jewellery & Fashion,19.80,0.00,4,1,1
+2010,1,2010-01,Southern & Eastern Europe,Kitchen & Dining,2252.57,247.20,561,53,7
+2010,1,2010-01,Southern & Eastern Europe,Lighting & Candles,1266.33,133.44,465,21,7
+2010,1,2010-01,Southern & Eastern Europe,Stationery & Wrap,281.55,19.68,329,22,5
+2010,1,2010-01,Southern & Eastern Europe,Toys & Games,427.00,9.00,258,25,5
+2010,1,2010-01,UK & Ireland,Bags & Storage,67757.93,6860.47,39526,3292,657
+2010,1,2010-01,UK & Ireland,Christmas & Seasonal,8857.49,1878.54,5754,509,194
+2010,1,2010-01,UK & Ireland,Garden & Outdoor,30044.32,10599.59,13264,869,352
+2010,1,2010-01,UK & Ireland,Gifts & Other,72886.68,14485.05,33388,3892,690
+2010,1,2010-01,UK & Ireland,Home Decor,95038.25,22165.88,38784,4793,712
+2010,1,2010-01,UK & Ireland,Jewellery & Fashion,20291.75,8330.23,10873,1174,305
+2010,1,2010-01,UK & Ireland,Kitchen & Dining,132524.69,13090.26,65048,7490,805
+2010,1,2010-01,UK & Ireland,Lighting & Candles,70205.98,16570.34,38425,2806,644
+2010,1,2010-01,UK & Ireland,Stationery & Wrap,29341.37,2639.97,34738,2832,515
+2010,1,2010-01,UK & Ireland,Toys & Games,15723.64,1492.18,7799,951,340
+2010,1,2010-01,Western Europe,Bags & Storage,13311.87,1337.12,8123,221,27
+2010,1,2010-01,Western Europe,Christmas & Seasonal,715.31,85.44,605,17,10
+2010,1,2010-01,Western Europe,Garden & Outdoor,961.74,38.40,492,28,15
+2010,1,2010-01,Western Europe,Gifts & Other,5551.15,297.96,3387,169,28
+2010,1,2010-01,Western Europe,Home Decor,3774.20,675.40,2652,55,21
+2010,1,2010-01,Western Europe,Jewellery & Fashion,1006.50,265.68,542,38,15
+2010,1,2010-01,Western Europe,Kitchen & Dining,14451.32,1317.76,10066,370,30
+2010,1,2010-01,Western Europe,Lighting & Candles,3988.24,590.64,3004,35,19
+2010,1,2010-01,Western Europe,Stationery & Wrap,3080.38,159.36,2615,99,21
+2010,1,2010-01,Western Europe,Toys & Games,2343.40,201.60,1276,57,22
+2010,2,2010-02,Northern Europe,Bags & Storage,3741.24,8849.36,9916,25,7
+2010,2,2010-02,Northern Europe,Christmas & Seasonal,1332.00,1272.00,1680,11,6
+2010,2,2010-02,Northern Europe,Garden & Outdoor,288.00,1872.00,576,1,1
+2010,2,2010-02,Northern Europe,Gifts & Other,6006.58,32580.08,28066,15,2
+2010,2,2010-02,Northern Europe,Home Decor,57.54,2.76,12,2,1
+2010,2,2010-02,Northern Europe,Kitchen & Dining,11131.22,39123.28,36930,34,9
+2010,2,2010-02,Northern Europe,Lighting & Candles,19.80,0.00,12,1,1
+2010,2,2010-02,Northern Europe,Stationery & Wrap,3909.60,32068.80,23952,14,7
+2010,2,2010-02,Northern Europe,Toys & Games,1486.50,230.40,582,11,6
+2010,2,2010-02,Rest of World,Bags & Storage,701.83,12.74,497,42,10
+2010,2,2010-02,Rest of World,Christmas & Seasonal,414.60,9.60,284,21,5
+2010,2,2010-02,Rest of World,Garden & Outdoor,268.35,0.00,187,15,7
+2010,2,2010-02,Rest of World,Gifts & Other,582.70,0.22,420,36,8
+2010,2,2010-02,Rest of World,Home Decor,810.23,4.80,487,34,6
+2010,2,2010-02,Rest of World,Jewellery & Fashion,30.23,0.00,18,7,2
+2010,2,2010-02,Rest of World,Kitchen & Dining,1187.72,76.80,750,49,8
+2010,2,2010-02,Rest of World,Lighting & Candles,249.80,0.00,100,14,5
+2010,2,2010-02,Rest of World,Stationery & Wrap,472.10,0.00,358,33,7
+2010,2,2010-02,Rest of World,Toys & Games,195.20,0.00,112,14,6
+2010,2,2010-02,Southern & Eastern Europe,Bags & Storage,296.80,0.00,150,21,8
+2010,2,2010-02,Southern & Eastern Europe,Christmas & Seasonal,35.30,0.00,14,2,1
+2010,2,2010-02,Southern & Eastern Europe,Garden & Outdoor,79.14,0.00,56,4,3
+2010,2,2010-02,Southern & Eastern Europe,Gifts & Other,414.90,72.00,280,19,4
+2010,2,2010-02,Southern & Eastern Europe,Home Decor,367.65,14.40,109,17,4
+2010,2,2010-02,Southern & Eastern Europe,Jewellery & Fashion,17.85,0.00,3,1,1
+2010,2,2010-02,Southern & Eastern Europe,Kitchen & Dining,680.03,2.40,328,46,5
+2010,2,2010-02,Southern & Eastern Europe,Lighting & Candles,70.80,0.00,24,2,1
+2010,2,2010-02,Southern & Eastern Europe,Stationery & Wrap,212.68,9.36,341,20,5
+2010,2,2010-02,Southern & Eastern Europe,Toys & Games,210.40,0.00,111,13,3
+2010,2,2010-02,UK & Ireland,Bags & Storage,65886.51,5901.40,36760,3492,761
+2010,2,2010-02,UK & Ireland,Christmas & Seasonal,8640.79,391.59,6025,734,247
+2010,2,2010-02,UK & Ireland,Garden & Outdoor,17891.69,2476.38,8263,885,397
+2010,2,2010-02,UK & Ireland,Gifts & Other,57015.98,4555.08,30550,3515,780
+2010,2,2010-02,UK & Ireland,Home Decor,97730.03,20036.33,34386,4219,748
+2010,2,2010-02,UK & Ireland,Jewellery & Fashion,10648.65,1346.16,8439,726,287
+2010,2,2010-02,UK & Ireland,Kitchen & Dining,117239.66,10705.47,64170,6774,859
+2010,2,2010-02,UK & Ireland,Lighting & Candles,43184.73,4055.76,24241,2226,609
+2010,2,2010-02,UK & Ireland,Stationery & Wrap,30555.39,2129.91,33913,2516,577
+2010,2,2010-02,UK & Ireland,Toys & Games,17645.78,676.48,7490,1157,457
+2010,2,2010-02,Western Europe,Bags & Storage,9383.74,864.96,5386,219,44
+2010,2,2010-02,Western Europe,Christmas & Seasonal,470.76,37.44,436,11,7
+2010,2,2010-02,Western Europe,Garden & Outdoor,915.51,40.80,435,30,17
+2010,2,2010-02,Western Europe,Gifts & Other,3770.58,267.92,2466,148,42
+2010,2,2010-02,Western Europe,Home Decor,2809.55,395.06,1090,48,22
+2010,2,2010-02,Western Europe,Jewellery & Fashion,537.00,34.56,226,15,9
+2010,2,2010-02,Western Europe,Kitchen & Dining,10104.59,766.52,5346,341,51
+2010,2,2010-02,Western Europe,Lighting & Candles,3355.43,332.64,2337,58,25
+2010,2,2010-02,Western Europe,Stationery & Wrap,1475.43,16.00,1530,86,27
+2010,2,2010-02,Western Europe,Toys & Games,3394.10,327.40,1777,88,31
+2010,3,2010-03,Northern Europe,Bags & Storage,227.90,0.00,88,10,6
+2010,3,2010-03,Northern Europe,Garden & Outdoor,192.40,0.00,140,12,5
+2010,3,2010-03,Northern Europe,Gifts & Other,111.45,0.00,39,7,4
+2010,3,2010-03,Northern Europe,Home Decor,451.40,113.04,110,10,6
+2010,3,2010-03,Northern Europe,Kitchen & Dining,7249.18,54835.52,64205,30,6
+2010,3,2010-03,Northern Europe,Lighting & Candles,404.10,36.00,126,5,2
+2010,3,2010-03,Northern Europe,Stationery & Wrap,157.98,0.00,210,12,4
+2010,3,2010-03,Northern Europe,Toys & Games,134.95,0.00,60,5,3
+2010,3,2010-03,Rest of World,Bags & Storage,348.70,12.74,144,18,5
+2010,3,2010-03,Rest of World,Christmas & Seasonal,19.80,0.00,12,1,1
+2010,3,2010-03,Rest of World,Gifts & Other,970.80,633.60,3068,18,4
+2010,3,2010-03,Rest of World,Home Decor,154.34,25.50,44,5,4
+2010,3,2010-03,Rest of World,Kitchen & Dining,1563.43,0.00,773,73,5
+2010,3,2010-03,Rest of World,Lighting & Candles,220.50,0.00,72,7,3
+2010,3,2010-03,Rest of World,Stationery & Wrap,183.48,0.00,341,13,4
+2010,3,2010-03,Rest of World,Toys & Games,82.20,0.00,40,4,2
+2010,3,2010-03,Southern & Eastern Europe,Bags & Storage,1582.53,15.96,883,62,12
+2010,3,2010-03,Southern & Eastern Europe,Garden & Outdoor,493.73,15.48,255,15,8
+2010,3,2010-03,Southern & Eastern Europe,Gifts & Other,1182.64,10.00,590,46,14
+2010,3,2010-03,Southern & Eastern Europe,Home Decor,799.13,47.00,273,32,11
+2010,3,2010-03,Southern & Eastern Europe,Jewellery & Fashion,37.80,0.00,12,2,2
+2010,3,2010-03,Southern & Eastern Europe,Kitchen & Dining,2876.12,145.24,1217,110,15
+2010,3,2010-03,Southern & Eastern Europe,Lighting & Candles,598.25,51.20,311,15,7
+2010,3,2010-03,Southern & Eastern Europe,Stationery & Wrap,600.12,10.08,819,44,10
+2010,3,2010-03,Southern & Eastern Europe,Toys & Games,96.90,3.00,26,4,4
+2010,3,2010-03,UK & Ireland,Bags & Storage,100575.24,7860.37,97386,5020,1036
+2010,3,2010-03,UK & Ireland,Christmas & Seasonal,13043.50,401.06,7375,1170,370
+2010,3,2010-03,UK & Ireland,Garden & Outdoor,32430.02,6112.96,15180,1950,687
+2010,3,2010-03,UK & Ireland,Gifts & Other,87135.05,12897.91,54674,5246,1115
+2010,3,2010-03,UK & Ireland,Home Decor,131878.69,26426.65,48004,5568,1059
+2010,3,2010-03,UK & Ireland,Jewellery & Fashion,15291.37,5612.15,9782,1119,404
+2010,3,2010-03,UK & Ireland,Kitchen & Dining,157152.55,17828.12,81461,8925,1191
+2010,3,2010-03,UK & Ireland,Lighting & Candles,75161.27,9749.57,48683,3379,889
+2010,3,2010-03,UK & Ireland,Stationery & Wrap,43132.37,3988.61,41973,3442,754
+2010,3,2010-03,UK & Ireland,Toys & Games,35486.20,2140.20,15371,1992,670
+2010,3,2010-03,Western Europe,Bags & Storage,11732.04,1098.54,7095,247,49
+2010,3,2010-03,Western Europe,Christmas & Seasonal,995.04,149.76,1256,10,8
+2010,3,2010-03,Western Europe,Garden & Outdoor,2411.16,240.36,1510,53,25
+2010,3,2010-03,Western Europe,Gifts & Other,5058.25,1050.76,2551,140,47
+2010,3,2010-03,Western Europe,Home Decor,5406.68,880.48,2829,115,30
+2010,3,2010-03,Western Europe,Jewellery & Fashion,1167.15,82.56,444,35,17
+2010,3,2010-03,Western Europe,Kitchen & Dining,11429.44,1070.32,6299,373,54
+2010,3,2010-03,Western Europe,Lighting & Candles,4882.90,594.68,3334,60,29
+2010,3,2010-03,Western Europe,Stationery & Wrap,3599.47,175.08,3708,144,36
+2010,3,2010-03,Western Europe,Toys & Games,3040.31,263.20,2272,64,31
+2010,4,2010-04,Northern Europe,Bags & Storage,4239.70,584.80,2550,47,12
+2010,4,2010-04,Northern Europe,Garden & Outdoor,53.40,0.00,36,4,1
+2010,4,2010-04,Northern Europe,Gifts & Other,3533.48,578.24,3716,35,9
+2010,4,2010-04,Northern Europe,Home Decor,264.90,32.20,84,9,4
+2010,4,2010-04,Northern Europe,Jewellery & Fashion,72.30,0.00,24,4,1
+2010,4,2010-04,Northern Europe,Kitchen & Dining,4207.75,433.00,3049,57,14
+2010,4,2010-04,Northern Europe,Lighting & Candles,552.60,76.80,228,7,5
+2010,4,2010-04,Northern Europe,Stationery & Wrap,1737.60,151.20,4272,13,9
+2010,4,2010-04,Northern Europe,Toys & Games,3129.84,396.96,5908,41,8
+2010,4,2010-04,Rest of World,Bags & Storage,812.55,52.00,742,26,4
+2010,4,2010-04,Rest of World,Christmas & Seasonal,53.10,0.00,18,1,1
+2010,4,2010-04,Rest of World,Garden & Outdoor,154.00,47.52,32,3,1
+2010,4,2010-04,Rest of World,Gifts & Other,423.15,14.40,205,16,4
+2010,4,2010-04,Rest of World,Home Decor,224.60,2.76,87,11,4
+2010,4,2010-04,Rest of World,Jewellery & Fashion,58.50,0.00,18,2,2
+2010,4,2010-04,Rest of World,Kitchen & Dining,2047.51,244.56,1229,37,5
+2010,4,2010-04,Rest of World,Lighting & Candles,143.92,12.80,84,3,2
+2010,4,2010-04,Rest of World,Stationery & Wrap,35.40,0.00,36,3,2
+2010,4,2010-04,Rest of World,Toys & Games,420.30,0.00,138,13,4
+2010,4,2010-04,Southern & Eastern Europe,Bags & Storage,619.85,28.00,242,24,6
+2010,4,2010-04,Southern & Eastern Europe,Garden & Outdoor,344.40,44.20,188,6,4
+2010,4,2010-04,Southern & Eastern Europe,Gifts & Other,671.92,20.80,358,30,7
+2010,4,2010-04,Southern & Eastern Europe,Home Decor,715.23,54.84,265,22,6
+2010,4,2010-04,Southern & Eastern Europe,Jewellery & Fashion,40.20,0.00,12,2,1
+2010,4,2010-04,Southern & Eastern Europe,Kitchen & Dining,554.57,0.00,221,34,6
+2010,4,2010-04,Southern & Eastern Europe,Lighting & Candles,197.25,0.00,153,6,3
+2010,4,2010-04,Southern & Eastern Europe,Stationery & Wrap,373.98,0.00,399,22,6
+2010,4,2010-04,Southern & Eastern Europe,Toys & Games,195.60,3.00,136,13,4
+2010,4,2010-04,UK & Ireland,Bags & Storage,83194.12,5778.17,50235,4491,895
+2010,4,2010-04,UK & Ireland,Christmas & Seasonal,905.04,35.01,636,127,65
+2010,4,2010-04,UK & Ireland,Garden & Outdoor,36482.33,3173.27,13846,1824,652
+2010,4,2010-04,UK & Ireland,Gifts & Other,77641.72,5788.80,43960,4640,991
+2010,4,2010-04,UK & Ireland,Home Decor,96924.12,8937.62,35177,4521,861
+2010,4,2010-04,UK & Ireland,Jewellery & Fashion,12656.01,1351.43,11075,780,328
+2010,4,2010-04,UK & Ireland,Kitchen & Dining,137941.72,11987.55,73270,7098,1028
+2010,4,2010-04,UK & Ireland,Lighting & Candles,57309.29,16229.86,34646,2566,744
+2010,4,2010-04,UK & Ireland,Stationery & Wrap,36207.21,3511.77,33250,2558,657
+2010,4,2010-04,UK & Ireland,Toys & Games,40594.72,3284.26,20604,2210,653
+2010,4,2010-04,Western Europe,Bags & Storage,12154.16,837.78,7243,342,52
+2010,4,2010-04,Western Europe,Christmas & Seasonal,184.99,48.24,237,6,4
+2010,4,2010-04,Western Europe,Garden & Outdoor,1418.27,72.00,739,54,25
+2010,4,2010-04,Western Europe,Gifts & Other,5308.92,130.30,3278,212,50
+2010,4,2010-04,Western Europe,Home Decor,2063.70,268.92,862,72,36
+2010,4,2010-04,Western Europe,Jewellery & Fashion,450.35,0.00,141,22,16
+2010,4,2010-04,Western Europe,Kitchen & Dining,9022.08,538.76,5282,326,52
+2010,4,2010-04,Western Europe,Lighting & Candles,1935.66,36.00,1142,56,26
+2010,4,2010-04,Western Europe,Stationery & Wrap,4180.04,306.32,3205,147,36
+2010,4,2010-04,Western Europe,Toys & Games,3999.51,351.18,2812,127,42
+2010,5,2010-05,Northern Europe,Bags & Storage,720.90,120.00,437,7,4
+2010,5,2010-05,Northern Europe,Garden & Outdoor,37.65,0.00,15,2,1
+2010,5,2010-05,Northern Europe,Gifts & Other,623.70,62.40,376,18,6
+2010,5,2010-05,Northern Europe,Home Decor,100.60,0.00,51,6,1
+2010,5,2010-05,Northern Europe,Jewellery & Fashion,66.15,0.00,15,3,1
+2010,5,2010-05,Northern Europe,Kitchen & Dining,2129.67,394.64,2464,39,11
+2010,5,2010-05,Northern Europe,Stationery & Wrap,680.10,172.80,3078,5,5
+2010,5,2010-05,Northern Europe,Toys & Games,35.10,0.00,18,2,1
+2010,5,2010-05,Rest of World,Bags & Storage,498.35,145.68,141,18,4
+2010,5,2010-05,Rest of World,Christmas & Seasonal,48.15,0.00,15,3,1
+2010,5,2010-05,Rest of World,Garden & Outdoor,52.80,0.00,24,4,1
+2010,5,2010-05,Rest of World,Gifts & Other,141.07,4.80,59,9,3
+2010,5,2010-05,Rest of World,Home Decor,110.00,0.00,28,4,4
+2010,5,2010-05,Rest of World,Jewellery & Fashion,35.70,0.00,6,2,1
+2010,5,2010-05,Rest of World,Kitchen & Dining,537.34,0.00,450,26,6
+2010,5,2010-05,Rest of World,Lighting & Candles,440.90,49.20,318,12,3
+2010,5,2010-05,Rest of World,Stationery & Wrap,218.76,0.00,223,11,4
+2010,5,2010-05,Rest of World,Toys & Games,231.90,120.00,166,10,4
+2010,5,2010-05,Southern & Eastern Europe,Bags & Storage,904.31,12.00,371,41,10
+2010,5,2010-05,Southern & Eastern Europe,Christmas & Seasonal,20.40,0.00,8,1,1
+2010,5,2010-05,Southern & Eastern Europe,Garden & Outdoor,611.08,67.84,224,26,8
+2010,5,2010-05,Southern & Eastern Europe,Gifts & Other,607.78,10.40,347,41,10
+2010,5,2010-05,Southern & Eastern Europe,Home Decor,1643.94,237.36,390,52,6
+2010,5,2010-05,Southern & Eastern Europe,Jewellery & Fashion,110.13,0.00,64,9,3
+2010,5,2010-05,Southern & Eastern Europe,Kitchen & Dining,1768.03,67.16,827,85,10
+2010,5,2010-05,Southern & Eastern Europe,Lighting & Candles,1391.54,66.80,926,22,7
+2010,5,2010-05,Southern & Eastern Europe,Stationery & Wrap,507.40,0.00,402,30,6
+2010,5,2010-05,Southern & Eastern Europe,Toys & Games,243.45,4.50,125,16,5
+2010,5,2010-05,UK & Ireland,Bags & Storage,94420.16,13885.15,63725,4803,950
+2010,5,2010-05,UK & Ireland,Christmas & Seasonal,1326.75,943.61,1286,92,68
+2010,5,2010-05,UK & Ireland,Garden & Outdoor,40974.13,13961.92,19544,1830,681
+2010,5,2010-05,UK & Ireland,Gifts & Other,88805.93,30084.69,52468,4885,1002
+2010,5,2010-05,UK & Ireland,Home Decor,74600.57,5113.65,29572,4342,854
+2010,5,2010-05,UK & Ireland,Jewellery & Fashion,7868.24,708.16,9728,625,280
+2010,5,2010-05,UK & Ireland,Kitchen & Dining,130668.14,20106.96,74876,7222,1075
+2010,5,2010-05,UK & Ireland,Lighting & Candles,52690.97,8069.66,38495,2520,760
+2010,5,2010-05,UK & Ireland,Stationery & Wrap,36956.74,1828.77,38421,2946,721
+2010,5,2010-05,UK & Ireland,Toys & Games,46806.32,5145.97,21253,2155,673
+2010,5,2010-05,Western Europe,Bags & Storage,10251.04,924.64,6156,243,41
+2010,5,2010-05,Western Europe,Christmas & Seasonal,309.36,37.44,408,2,2
+2010,5,2010-05,Western Europe,Garden & Outdoor,1798.66,230.60,754,49,21
+2010,5,2010-05,Western Europe,Gifts & Other,6380.42,521.00,4566,194,39
+2010,5,2010-05,Western Europe,Home Decor,5878.56,757.90,3499,93,21
+2010,5,2010-05,Western Europe,Jewellery & Fashion,1164.95,34.56,419,26,12
+2010,5,2010-05,Western Europe,Kitchen & Dining,16700.76,1482.96,9436,411,42
+2010,5,2010-05,Western Europe,Lighting & Candles,4536.81,571.02,3485,69,25
+2010,5,2010-05,Western Europe,Stationery & Wrap,3504.02,111.12,3236,125,32
+2010,5,2010-05,Western Europe,Toys & Games,3426.21,358.86,2547,94,29
+2010,6,2010-06,Northern Europe,Bags & Storage,948.44,0.00,522,38,7
+2010,6,2010-06,Northern Europe,Christmas & Seasonal,17.70,0.00,6,1,1
+2010,6,2010-06,Northern Europe,Garden & Outdoor,167.00,0.00,52,7,4
+2010,6,2010-06,Northern Europe,Gifts & Other,367.70,0.00,258,21,5
+2010,6,2010-06,Northern Europe,Home Decor,540.30,64.32,262,8,3
+2010,6,2010-06,Northern Europe,Jewellery & Fashion,51.60,0.00,48,3,2
+2010,6,2010-06,Northern Europe,Kitchen & Dining,861.69,45.84,695,36,6
+2010,6,2010-06,Northern Europe,Lighting & Candles,172.80,28.80,64,4,3
+2010,6,2010-06,Northern Europe,Stationery & Wrap,453.78,0.00,378,20,5
+2010,6,2010-06,Northern Europe,Toys & Games,450.94,25.60,306,14,6
+2010,6,2010-06,Rest of World,Bags & Storage,3027.40,349.08,1772,43,7
+2010,6,2010-06,Rest of World,Christmas & Seasonal,106.20,0.00,36,1,1
+2010,6,2010-06,Rest of World,Garden & Outdoor,47.40,0.00,36,2,2
+2010,6,2010-06,Rest of World,Gifts & Other,809.96,145.20,856,25,8
+2010,6,2010-06,Rest of World,Home Decor,262.28,29.24,64,6,3
+2010,6,2010-06,Rest of World,Jewellery & Fashion,191.16,0.00,144,10,2
+2010,6,2010-06,Rest of World,Kitchen & Dining,1379.06,46.40,904,53,8
+2010,6,2010-06,Rest of World,Lighting & Candles,774.00,86.40,448,14,5
+2010,6,2010-06,Rest of World,Stationery & Wrap,1379.40,371.52,1860,59,10
+2010,6,2010-06,Rest of World,Toys & Games,534.44,38.64,328,17,3
+2010,6,2010-06,Southern & Eastern Europe,Bags & Storage,1586.35,40.80,631,59,8
+2010,6,2010-06,Southern & Eastern Europe,Garden & Outdoor,218.09,0.00,99,11,8
+2010,6,2010-06,Southern & Eastern Europe,Gifts & Other,617.28,0.00,284,33,9
+2010,6,2010-06,Southern & Eastern Europe,Home Decor,348.57,4.24,149,18,7
+2010,6,2010-06,Southern & Eastern Europe,Jewellery & Fashion,66.00,0.00,42,4,3
+2010,6,2010-06,Southern & Eastern Europe,Kitchen & Dining,3543.86,198.24,1202,77,9
+2010,6,2010-06,Southern & Eastern Europe,Lighting & Candles,316.20,25.60,172,6,5
+2010,6,2010-06,Southern & Eastern Europe,Stationery & Wrap,307.02,0.00,420,21,4
+2010,6,2010-06,Southern & Eastern Europe,Toys & Games,206.10,0.00,138,13,4
+2010,6,2010-06,UK & Ireland,Bags & Storage,97860.77,6278.25,54864,5817,1045
+2010,6,2010-06,UK & Ireland,Christmas & Seasonal,1956.86,409.16,1610,122,82
+2010,6,2010-06,UK & Ireland,Garden & Outdoor,37153.17,6215.44,17761,1817,676
+2010,6,2010-06,UK & Ireland,Gifts & Other,85055.89,7765.69,55640,5566,1091
+2010,6,2010-06,UK & Ireland,Home Decor,83643.84,6722.43,30304,4802,925
+2010,6,2010-06,UK & Ireland,Jewellery & Fashion,11120.35,343.53,9352,1082,355
+2010,6,2010-06,UK & Ireland,Kitchen & Dining,161475.44,17665.60,86492,8528,1137
+2010,6,2010-06,UK & Ireland,Lighting & Candles,52700.67,4100.08,35517,2721,807
+2010,6,2010-06,UK & Ireland,Stationery & Wrap,56251.72,4517.86,52921,3564,774
+2010,6,2010-06,UK & Ireland,Toys & Games,36821.65,2044.25,15206,2096,685
+2010,6,2010-06,Western Europe,Bags & Storage,16675.54,1820.56,10750,372,51
+2010,6,2010-06,Western Europe,Christmas & Seasonal,304.40,37.44,340,6,5
+2010,6,2010-06,Western Europe,Garden & Outdoor,1005.40,38.40,654,39,21
+2010,6,2010-06,Western Europe,Gifts & Other,5484.55,460.00,4293,184,50
+2010,6,2010-06,Western Europe,Home Decor,3086.65,396.32,2191,50,23
+2010,6,2010-06,Western Europe,Jewellery & Fashion,746.90,17.28,294,31,18
+2010,6,2010-06,Western Europe,Kitchen & Dining,13355.13,944.86,7314,428,52
+2010,6,2010-06,Western Europe,Lighting & Candles,3301.24,345.44,2398,66,31
+2010,6,2010-06,Western Europe,Stationery & Wrap,4590.60,225.04,4249,200,45
+2010,6,2010-06,Western Europe,Toys & Games,4307.78,385.60,1914,98,35
+2010,7,2010-07,Northern Europe,Bags & Storage,1341.82,0.00,622,38,4
+2010,7,2010-07,Northern Europe,Garden & Outdoor,211.25,0.00,51,9,2
+2010,7,2010-07,Northern Europe,Gifts & Other,836.17,46.08,985,32,3
+2010,7,2010-07,Northern Europe,Home Decor,93.90,2.40,58,7,3
+2010,7,2010-07,Northern Europe,Jewellery & Fashion,181.05,0.00,57,7,2
+2010,7,2010-07,Northern Europe,Kitchen & Dining,1916.79,77.76,1223,28,6
+2010,7,2010-07,Northern Europe,Lighting & Candles,33.30,0.00,14,2,1
+2010,7,2010-07,Northern Europe,Stationery & Wrap,606.32,0.00,832,27,4
+2010,7,2010-07,Northern Europe,Toys & Games,268.30,0.00,158,14,3
+2010,7,2010-07,Rest of World,Bags & Storage,737.40,33.60,314,36,8
+2010,7,2010-07,Rest of World,Garden & Outdoor,16.80,0.00,8,1,1
+2010,7,2010-07,Rest of World,Gifts & Other,1255.90,101.20,632,40,8
+2010,7,2010-07,Rest of World,Home Decor,559.62,31.08,214,21,6
+2010,7,2010-07,Rest of World,Jewellery & Fashion,185.00,0.00,100,9,2
+2010,7,2010-07,Rest of World,Kitchen & Dining,3520.80,127.20,1436,94,7
+2010,7,2010-07,Rest of World,Lighting & Candles,375.60,0.00,216,9,4
+2010,7,2010-07,Rest of World,Stationery & Wrap,916.36,0.00,593,34,9
+2010,7,2010-07,Rest of World,Toys & Games,268.75,28.80,131,6,5
+2010,7,2010-07,Southern & Eastern Europe,Bags & Storage,274.15,0.00,128,22,5
+2010,7,2010-07,Southern & Eastern Europe,Garden & Outdoor,27.30,0.00,18,2,2
+2010,7,2010-07,Southern & Eastern Europe,Gifts & Other,280.45,0.00,113,18,5
+2010,7,2010-07,Southern & Eastern Europe,Home Decor,67.70,0.00,26,4,3
+2010,7,2010-07,Southern & Eastern Europe,Jewellery & Fashion,12.60,0.00,6,1,1
+2010,7,2010-07,Southern & Eastern Europe,Kitchen & Dining,421.10,1.20,218,31,5
+2010,7,2010-07,Southern & Eastern Europe,Lighting & Candles,62.15,0.00,33,5,2
+2010,7,2010-07,Southern & Eastern Europe,Stationery & Wrap,129.73,0.00,137,9,3
+2010,7,2010-07,Southern & Eastern Europe,Toys & Games,330.48,40.32,336,11,3
+2010,7,2010-07,UK & Ireland,Bags & Storage,94536.03,6938.96,50457,4825,969
+2010,7,2010-07,UK & Ireland,Christmas & Seasonal,4863.51,507.92,4595,388,142
+2010,7,2010-07,UK & Ireland,Garden & Outdoor,29737.95,4484.02,14050,1275,572
+2010,7,2010-07,UK & Ireland,Gifts & Other,76744.67,7894.06,42025,4265,967
+2010,7,2010-07,UK & Ireland,Home Decor,101053.10,23366.22,34686,4268,876
+2010,7,2010-07,UK & Ireland,Jewellery & Fashion,9782.18,729.19,6518,675,285
+2010,7,2010-07,UK & Ireland,Kitchen & Dining,157800.51,16030.42,72429,7525,1071
+2010,7,2010-07,UK & Ireland,Lighting & Candles,46993.70,5554.48,30517,2161,736
+2010,7,2010-07,UK & Ireland,Stationery & Wrap,38563.44,3203.42,39457,3011,718
+2010,7,2010-07,UK & Ireland,Toys & Games,24909.27,897.47,11761,1596,583
+2010,7,2010-07,Western Europe,Bags & Storage,7692.31,251.40,4536,348,51
+2010,7,2010-07,Western Europe,Christmas & Seasonal,1603.90,232.36,1624,39,9
+2010,7,2010-07,Western Europe,Garden & Outdoor,631.76,45.60,320,24,16
+2010,7,2010-07,Western Europe,Gifts & Other,4525.04,326.88,3335,187,43
+2010,7,2010-07,Western Europe,Home Decor,2485.99,146.36,797,91,26
+2010,7,2010-07,Western Europe,Jewellery & Fashion,962.15,96.00,260,24,15
+2010,7,2010-07,Western Europe,Kitchen & Dining,9095.47,431.36,5530,410,44
+2010,7,2010-07,Western Europe,Lighting & Candles,1128.42,12.48,654,47,21
+2010,7,2010-07,Western Europe,Stationery & Wrap,2669.43,101.12,3242,166,35
+2010,7,2010-07,Western Europe,Toys & Games,2369.80,57.00,2108,105,32
+2010,8,2010-08,Northern Europe,Bags & Storage,1143.51,19.20,677,42,6
+2010,8,2010-08,Northern Europe,Christmas & Seasonal,207.72,4.80,192,14,2
+2010,8,2010-08,Northern Europe,Gifts & Other,779.70,60.00,550,36,4
+2010,8,2010-08,Northern Europe,Home Decor,505.44,53.61,131,10,3
+2010,8,2010-08,Northern Europe,Jewellery & Fashion,72.20,0.00,20,4,2
+2010,8,2010-08,Northern Europe,Kitchen & Dining,824.87,0.92,583,50,6
+2010,8,2010-08,Northern Europe,Lighting & Candles,616.80,1169.95,652,17,5
+2010,8,2010-08,Northern Europe,Stationery & Wrap,508.28,24.72,656,34,4
+2010,8,2010-08,Northern Europe,Toys & Games,359.85,0.00,385,18,6
+2010,8,2010-08,Rest of World,Bags & Storage,216.19,0.00,191,17,4
+2010,8,2010-08,Rest of World,Christmas & Seasonal,411.70,33.80,418,16,2
+2010,8,2010-08,Rest of World,Garden & Outdoor,64.80,0.00,40,3,3
+2010,8,2010-08,Rest of World,Gifts & Other,481.65,0.20,371,29,4
+2010,8,2010-08,Rest of World,Home Decor,802.98,19.72,342,34,3
+2010,8,2010-08,Rest of World,Jewellery & Fashion,40.26,0.00,42,3,1
+2010,8,2010-08,Rest of World,Kitchen & Dining,363.86,0.00,146,24,4
+2010,8,2010-08,Rest of World,Lighting & Candles,306.35,5.28,247,13,2
+2010,8,2010-08,Rest of World,Stationery & Wrap,58.07,0.00,118,17,3
+2010,8,2010-08,Rest of World,Toys & Games,126.40,0.00,34,9,3
+2010,8,2010-08,Southern & Eastern Europe,Bags & Storage,367.94,70.80,170,18,7
+2010,8,2010-08,Southern & Eastern Europe,Christmas & Seasonal,427.25,59.52,451,32,3
+2010,8,2010-08,Southern & Eastern Europe,Garden & Outdoor,246.20,0.00,124,10,6
+2010,8,2010-08,Southern & Eastern Europe,Gifts & Other,355.98,311.04,242,16,5
+2010,8,2010-08,Southern & Eastern Europe,Home Decor,562.05,6.64,263,30,6
+2010,8,2010-08,Southern & Eastern Europe,Jewellery & Fashion,206.10,0.00,38,9,2
+2010,8,2010-08,Southern & Eastern Europe,Kitchen & Dining,1571.16,174.00,624,81,7
+2010,8,2010-08,Southern & Eastern Europe,Lighting & Candles,449.63,53.72,359,23,4
+2010,8,2010-08,Southern & Eastern Europe,Stationery & Wrap,260.46,0.00,360,31,5
+2010,8,2010-08,Southern & Eastern Europe,Toys & Games,141.15,0.00,45,7,3
+2010,8,2010-08,UK & Ireland,Bags & Storage,96012.59,8892.11,52088,4715,891
+2010,8,2010-08,UK & Ireland,Christmas & Seasonal,13331.67,1232.59,11653,813,266
+2010,8,2010-08,UK & Ireland,Garden & Outdoor,21755.87,1571.12,9855,930,432
+2010,8,2010-08,UK & Ireland,Gifts & Other,75044.83,10537.71,48212,4125,917
+2010,8,2010-08,UK & Ireland,Home Decor,119669.91,25259.86,50794,4913,861
+2010,8,2010-08,UK & Ireland,Jewellery & Fashion,11360.31,1983.36,7622,736,304
+2010,8,2010-08,UK & Ireland,Kitchen & Dining,148672.78,20073.94,76868,7281,1024
+2010,8,2010-08,UK & Ireland,Lighting & Candles,48412.66,9037.54,33154,2093,704
+2010,8,2010-08,UK & Ireland,Stationery & Wrap,45408.18,5636.09,44842,3217,719
+2010,8,2010-08,UK & Ireland,Toys & Games,27379.59,2672.63,12921,1418,510
+2010,8,2010-08,Western Europe,Bags & Storage,13293.32,18409.49,16559,252,43
+2010,8,2010-08,Western Europe,Christmas & Seasonal,1360.37,168.48,1735,34,9
+2010,8,2010-08,Western Europe,Garden & Outdoor,285.87,14.76,121,12,7
+2010,8,2010-08,Western Europe,Gifts & Other,5090.58,13583.88,7334,112,37
+2010,8,2010-08,Western Europe,Home Decor,2992.30,1809.12,2505,46,13
+2010,8,2010-08,Western Europe,Jewellery & Fashion,1090.35,4701.68,2137,27,17
+2010,8,2010-08,Western Europe,Kitchen & Dining,20612.88,61281.62,57571,327,42
+2010,8,2010-08,Western Europe,Lighting & Candles,3874.52,2668.80,8820,47,23
+2010,8,2010-08,Western Europe,Stationery & Wrap,4310.64,12075.02,17689,152,35
+2010,8,2010-08,Western Europe,Toys & Games,1755.12,108.16,988,64,27
+2010,9,2010-09,Northern Europe,Bags & Storage,1351.51,30.00,989,30,6
+2010,9,2010-09,Northern Europe,Christmas & Seasonal,472.80,54.00,240,5,4
+2010,9,2010-09,Northern Europe,Garden & Outdoor,251.70,0.00,54,5,3
+2010,9,2010-09,Northern Europe,Gifts & Other,1334.44,49.92,2024,16,6
+2010,9,2010-09,Northern Europe,Home Decor,772.22,39.56,424,30,5
+2010,9,2010-09,Northern Europe,Jewellery & Fashion,19.50,0.00,6,1,1
+2010,9,2010-09,Northern Europe,Kitchen & Dining,1364.25,41.76,1691,53,7
+2010,9,2010-09,Northern Europe,Lighting & Candles,181.80,0.00,132,7,3
+2010,9,2010-09,Northern Europe,Stationery & Wrap,556.98,31.68,594,29,6
+2010,9,2010-09,Northern Europe,Toys & Games,76.98,0.00,58,5,3
+2010,9,2010-09,Rest of World,Bags & Storage,1695.97,118.40,907,43,7
+2010,9,2010-09,Rest of World,Christmas & Seasonal,369.05,14.40,189,9,3
+2010,9,2010-09,Rest of World,Garden & Outdoor,100.89,0.00,85,6,4
+2010,9,2010-09,Rest of World,Gifts & Other,1188.20,85.20,695,64,8
+2010,9,2010-09,Rest of World,Home Decor,545.83,25.76,299,40,8
+2010,9,2010-09,Rest of World,Jewellery & Fashion,21.36,0.00,72,3,2
+2010,9,2010-09,Rest of World,Kitchen & Dining,2898.50,281.66,966,84,10
+2010,9,2010-09,Rest of World,Lighting & Candles,564.44,67.36,350,28,7
+2010,9,2010-09,Rest of World,Stationery & Wrap,562.17,50.64,759,42,8
+2010,9,2010-09,Rest of World,Toys & Games,514.29,37.44,490,19,8
+2010,9,2010-09,Southern & Eastern Europe,Bags & Storage,2435.87,52.00,1492,111,16
+2010,9,2010-09,Southern & Eastern Europe,Christmas & Seasonal,42.39,0.00,37,4,2
+2010,9,2010-09,Southern & Eastern Europe,Garden & Outdoor,597.70,54.24,318,14,7
+2010,9,2010-09,Southern & Eastern Europe,Gifts & Other,999.79,281.52,907,57,14
+2010,9,2010-09,Southern & Eastern Europe,Home Decor,1338.61,114.80,461,50,15
+2010,9,2010-09,Southern & Eastern Europe,Jewellery & Fashion,45.15,0.00,13,3,3
+2010,9,2010-09,Southern & Eastern Europe,Kitchen & Dining,2041.82,180.00,1028,105,17
+2010,9,2010-09,Southern & Eastern Europe,Lighting & Candles,706.41,33.20,383,43,9
+2010,9,2010-09,Southern & Eastern Europe,Stationery & Wrap,860.66,0.00,1141,67,12
+2010,9,2010-09,Southern & Eastern Europe,Toys & Games,454.90,0.00,258,31,10
+2010,9,2010-09,UK & Ireland,Bags & Storage,135011.69,26165.74,80864,5729,1089
+2010,9,2010-09,UK & Ireland,Christmas & Seasonal,57739.19,5960.65,43867,2879,602
+2010,9,2010-09,UK & Ireland,Garden & Outdoor,22925.33,1683.94,10462,1041,555
+2010,9,2010-09,UK & Ireland,Gifts & Other,96732.27,20662.95,56626,4735,1113
+2010,9,2010-09,UK & Ireland,Home Decor,109059.20,7436.05,46892,5466,1089
+2010,9,2010-09,UK & Ireland,Jewellery & Fashion,14489.37,6608.39,22614,795,366
+2010,9,2010-09,UK & Ireland,Kitchen & Dining,180829.26,70456.68,130264,8687,1219
+2010,9,2010-09,UK & Ireland,Lighting & Candles,61400.57,9362.33,41582,2466,822
+2010,9,2010-09,UK & Ireland,Stationery & Wrap,49977.97,13508.92,63921,3932,876
+2010,9,2010-09,UK & Ireland,Toys & Games,38752.21,3057.78,20774,1868,639
+2010,9,2010-09,Western Europe,Bags & Storage,14930.96,1359.94,8843,376,62
+2010,9,2010-09,Western Europe,Christmas & Seasonal,3853.69,553.02,3741,70,18
+2010,9,2010-09,Western Europe,Garden & Outdoor,1217.72,79.36,684,29,21
+2010,9,2010-09,Western Europe,Gifts & Other,6355.11,592.04,3901,196,59
+2010,9,2010-09,Western Europe,Home Decor,9600.51,1296.08,6416,114,36
+2010,9,2010-09,Western Europe,Jewellery & Fashion,1637.84,81.49,644,54,30
+2010,9,2010-09,Western Europe,Kitchen & Dining,22831.20,2168.02,12664,602,72
+2010,9,2010-09,Western Europe,Lighting & Candles,3962.69,428.16,2457,59,32
+2010,9,2010-09,Western Europe,Stationery & Wrap,5373.17,467.04,4529,188,51
+2010,9,2010-09,Western Europe,Toys & Games,8231.03,898.28,4561,126,45
+2010,10,2010-10,Northern Europe,Bags & Storage,2664.08,9.60,1212,56,11
+2010,10,2010-10,Northern Europe,Christmas & Seasonal,1057.07,52.44,499,36,6
+2010,10,2010-10,Northern Europe,Garden & Outdoor,12.50,0.00,10,1,1
+2010,10,2010-10,Northern Europe,Gifts & Other,940.06,60.00,1038,31,10
+2010,10,2010-10,Northern Europe,Home Decor,253.80,0.00,188,16,5
+2010,10,2010-10,Northern Europe,Jewellery & Fashion,123.00,0.00,42,5,2
+2010,10,2010-10,Northern Europe,Kitchen & Dining,1305.28,93.60,1426,53,10
+2010,10,2010-10,Northern Europe,Lighting & Candles,488.10,0.00,358,25,6
+2010,10,2010-10,Northern Europe,Stationery & Wrap,2911.20,83.44,3076,39,11
+2010,10,2010-10,Northern Europe,Toys & Games,1035.14,0.00,1294,43,11
+2010,10,2010-10,Rest of World,Bags & Storage,782.14,90.04,514,40,10
+2010,10,2010-10,Rest of World,Christmas & Seasonal,616.76,39.48,497,22,8
+2010,10,2010-10,Rest of World,Garden & Outdoor,46.35,0.00,19,4,4
+2010,10,2010-10,Rest of World,Gifts & Other,1061.68,175.68,1266,34,12
+2010,10,2010-10,Rest of World,Home Decor,379.08,52.04,336,13,6
+2010,10,2010-10,Rest of World,Jewellery & Fashion,62.95,0.00,19,4,3
+2010,10,2010-10,Rest of World,Kitchen & Dining,2735.11,85.20,1949,98,13
+2010,10,2010-10,Rest of World,Lighting & Candles,324.65,0.00,239,10,5
+2010,10,2010-10,Rest of World,Stationery & Wrap,1078.43,89.28,1793,46,9
+2010,10,2010-10,Rest of World,Toys & Games,656.55,39.06,817,29,8
+2010,10,2010-10,Southern & Eastern Europe,Bags & Storage,2339.71,52.74,844,90,18
+2010,10,2010-10,Southern & Eastern Europe,Christmas & Seasonal,1272.85,26.64,1195,93,11
+2010,10,2010-10,Southern & Eastern Europe,Garden & Outdoor,318.86,0.00,182,23,10
+2010,10,2010-10,Southern & Eastern Europe,Gifts & Other,6024.62,299.52,3262,107,20
+2010,10,2010-10,Southern & Eastern Europe,Home Decor,2803.88,166.96,1892,92,14
+2010,10,2010-10,Southern & Eastern Europe,Jewellery & Fashion,211.50,0.00,66,11,4
+2010,10,2010-10,Southern & Eastern Europe,Kitchen & Dining,6291.33,290.64,2760,221,21
+2010,10,2010-10,Southern & Eastern Europe,Lighting & Candles,760.95,0.00,373,42,11
+2010,10,2010-10,Southern & Eastern Europe,Stationery & Wrap,2606.52,128.00,1907,76,16
+2010,10,2010-10,Southern & Eastern Europe,Toys & Games,1695.71,57.60,761,56,17
+2010,10,2010-10,UK & Ireland,Bags & Storage,129763.43,11369.60,70320,7046,1403
+2010,10,2010-10,UK & Ireland,Christmas & Seasonal,98159.06,7458.33,66293,5415,1055
+2010,10,2010-10,UK & Ireland,Garden & Outdoor,32210.01,2459.90,15302,1368,707
+2010,10,2010-10,UK & Ireland,Gifts & Other,134811.77,15509.20,86473,7299,1520
+2010,10,2010-10,UK & Ireland,Home Decor,151412.32,18680.91,62489,7619,1417
+2010,10,2010-10,UK & Ireland,Jewellery & Fashion,21622.12,5429.92,14918,1038,440
+2010,10,2010-10,UK & Ireland,Kitchen & Dining,228252.11,17310.96,91862,11947,1635
+2010,10,2010-10,UK & Ireland,Lighting & Candles,83908.12,15438.80,45238,3246,1065
+2010,10,2010-10,UK & Ireland,Stationery & Wrap,70983.94,5228.60,74153,5543,1186
+2010,10,2010-10,UK & Ireland,Toys & Games,39536.38,1608.27,17850,2831,849
+2010,10,2010-10,Western Europe,Bags & Storage,10652.71,728.06,6351,323,68
+2010,10,2010-10,Western Europe,Christmas & Seasonal,5745.75,562.44,5660,168,35
+2010,10,2010-10,Western Europe,Garden & Outdoor,795.72,18.24,398,36,25
+2010,10,2010-10,Western Europe,Gifts & Other,6119.66,794.70,5112,201,65
+2010,10,2010-10,Western Europe,Home Decor,6428.42,852.48,3895,172,51
+2010,10,2010-10,Western Europe,Jewellery & Fashion,610.83,0.00,213,29,19
+2010,10,2010-10,Western Europe,Kitchen & Dining,16037.49,1015.92,9466,535,74
+2010,10,2010-10,Western Europe,Lighting & Candles,3730.91,240.60,2375,96,42
+2010,10,2010-10,Western Europe,Stationery & Wrap,6358.98,546.96,7927,231,58
+2010,10,2010-10,Western Europe,Toys & Games,4564.04,361.32,3386,151,50
+2010,11,2010-11,Northern Europe,Bags & Storage,1626.19,72.48,984,51,11
+2010,11,2010-11,Northern Europe,Christmas & Seasonal,2261.74,427.00,934,22,7
+2010,11,2010-11,Northern Europe,Garden & Outdoor,339.81,18.24,177,7,5
+2010,11,2010-11,Northern Europe,Gifts & Other,975.56,25.80,624,33,9
+2010,11,2010-11,Northern Europe,Home Decor,1257.54,65.04,448,34,8
+2010,11,2010-11,Northern Europe,Jewellery & Fashion,142.50,0.00,30,3,1
+2010,11,2010-11,Northern Europe,Kitchen & Dining,3644.25,227.40,2027,92,11
+2010,11,2010-11,Northern Europe,Lighting & Candles,540.40,24.00,272,13,7
+2010,11,2010-11,Northern Europe,Stationery & Wrap,349.64,0.00,364,20,7
+2010,11,2010-11,Northern Europe,Toys & Games,887.93,9.12,531,31,8
+2010,11,2010-11,Rest of World,Bags & Storage,2501.74,301.60,1127,53,13
+2010,11,2010-11,Rest of World,Christmas & Seasonal,342.98,19.80,230,22,6
+2010,11,2010-11,Rest of World,Garden & Outdoor,507.64,29.76,189,15,6
+2010,11,2010-11,Rest of World,Gifts & Other,1753.73,175.52,991,47,9
+2010,11,2010-11,Rest of World,Home Decor,1304.38,78.60,470,44,7
+2010,11,2010-11,Rest of World,Jewellery & Fashion,65.70,0.00,20,4,3
+2010,11,2010-11,Rest of World,Kitchen & Dining,10630.15,1424.64,5330,110,10
+2010,11,2010-11,Rest of World,Lighting & Candles,1843.15,164.16,1435,30,7
+2010,11,2010-11,Rest of World,Stationery & Wrap,1830.01,311.20,3951,54,8
+2010,11,2010-11,Rest of World,Toys & Games,2448.51,310.04,1419,32,8
+2010,11,2010-11,Southern & Eastern Europe,Bags & Storage,1847.22,53.68,856,87,20
+2010,11,2010-11,Southern & Eastern Europe,Christmas & Seasonal,527.77,8.00,321,24,10
+2010,11,2010-11,Southern & Eastern Europe,Garden & Outdoor,265.27,5.80,85,9,5
+2010,11,2010-11,Southern & Eastern Europe,Gifts & Other,3208.63,338.52,1845,46,21
+2010,11,2010-11,Southern & Eastern Europe,Home Decor,1651.20,147.84,1148,49,14
+2010,11,2010-11,Southern & Eastern Europe,Jewellery & Fashion,208.30,0.00,61,11,7
+2010,11,2010-11,Southern & Eastern Europe,Kitchen & Dining,4640.86,371.72,1618,152,22
+2010,11,2010-11,Southern & Eastern Europe,Lighting & Candles,434.92,17.12,280,21,10
+2010,11,2010-11,Southern & Eastern Europe,Stationery & Wrap,1515.91,128.00,1054,43,19
+2010,11,2010-11,Southern & Eastern Europe,Toys & Games,905.30,82.30,277,29,11
+2010,11,2010-11,UK & Ireland,Bags & Storage,170229.30,8824.99,90986,9197,1666
+2010,11,2010-11,UK & Ireland,Christmas & Seasonal,143194.44,7647.66,75028,6542,1362
+2010,11,2010-11,UK & Ireland,Garden & Outdoor,47594.09,2736.39,21924,2198,982
+2010,11,2010-11,UK & Ireland,Gifts & Other,173636.57,12471.39,97044,10354,1838
+2010,11,2010-11,UK & Ireland,Home Decor,186823.78,14494.43,68724,9788,1746
+2010,11,2010-11,UK & Ireland,Jewellery & Fashion,17715.98,1621.45,16100,1525,499
+2010,11,2010-11,UK & Ireland,Kitchen & Dining,282497.02,14504.16,104822,15418,1982
+2010,11,2010-11,UK & Ireland,Lighting & Candles,122246.54,17055.75,65356,5040,1437
+2010,11,2010-11,UK & Ireland,Stationery & Wrap,86699.38,4659.94,76628,7137,1390
+2010,11,2010-11,UK & Ireland,Toys & Games,47569.03,1387.13,20780,3537,1015
+2010,11,2010-11,Western Europe,Bags & Storage,18496.55,1291.16,10335,567,92
+2010,11,2010-11,Western Europe,Christmas & Seasonal,5260.02,562.00,3721,172,51
+2010,11,2010-11,Western Europe,Garden & Outdoor,3838.06,530.26,1806,66,33
+2010,11,2010-11,Western Europe,Gifts & Other,11322.73,1068.74,6325,330,91
+2010,11,2010-11,Western Europe,Home Decor,13953.29,1460.06,4602,263,65
+2010,11,2010-11,Western Europe,Jewellery & Fashion,1135.21,0.00,359,59,33
+2010,11,2010-11,Western Europe,Kitchen & Dining,27096.59,2447.66,13795,730,105
+2010,11,2010-11,Western Europe,Lighting & Candles,6093.90,457.28,4038,120,63
+2010,11,2010-11,Western Europe,Stationery & Wrap,8412.07,857.04,9530,332,73
+2010,11,2010-11,Western Europe,Toys & Games,5478.36,324.00,3265,209,68
+2010,12,2010-12,Northern Europe,Bags & Storage,3528.37,20.40,2555,78,10
+2010,12,2010-12,Northern Europe,Christmas & Seasonal,273.80,15.60,238,6,4
+2010,12,2010-12,Northern Europe,Garden & Outdoor,345.96,18.24,156,5,3
+2010,12,2010-12,Northern Europe,Gifts & Other,1186.76,27.76,1400,23,5
+2010,12,2010-12,Northern Europe,Home Decor,1133.16,113.04,402,32,6
+2010,12,2010-12,Northern Europe,Jewellery & Fashion,19.50,0.00,6,1,1
+2010,12,2010-12,Northern Europe,Kitchen & Dining,3100.66,148.00,3476,75,7
+2010,12,2010-12,Northern Europe,Lighting & Candles,299.40,24.00,96,6,4
+2010,12,2010-12,Northern Europe,Stationery & Wrap,869.16,0.00,804,19,5
+2010,12,2010-12,Northern Europe,Toys & Games,1027.80,19.20,1068,29,6
+2010,12,2010-12,Rest of World,Bags & Storage,4618.84,686.46,1922,14,4
+2010,12,2010-12,Rest of World,Christmas & Seasonal,410.80,14.40,226,7,3
+2010,12,2010-12,Rest of World,Garden & Outdoor,71.40,0.00,12,1,1
+2010,12,2010-12,Rest of World,Gifts & Other,567.17,38.40,307,10,3
+2010,12,2010-12,Rest of World,Home Decor,245.10,7.40,52,10,2
+2010,12,2010-12,Rest of World,Jewellery & Fashion,53.55,0.00,9,2,1
+2010,12,2010-12,Rest of World,Kitchen & Dining,806.60,59.20,576,15,5
+2010,12,2010-12,Rest of World,Lighting & Candles,205.74,23.76,54,1,1
+2010,12,2010-12,Rest of World,Stationery & Wrap,921.60,56.80,892,21,4
+2010,12,2010-12,Rest of World,Toys & Games,975.36,38.64,554,16,3
+2010,12,2010-12,Southern & Eastern Europe,Bags & Storage,865.97,0.00,444,51,10
+2010,12,2010-12,Southern & Eastern Europe,Christmas & Seasonal,100.40,0.00,54,12,3
+2010,12,2010-12,Southern & Eastern Europe,Garden & Outdoor,248.06,22.40,103,11,6
+2010,12,2010-12,Southern & Eastern Europe,Gifts & Other,1011.68,9.60,504,53,12
+2010,12,2010-12,Southern & Eastern Europe,Home Decor,714.39,10.08,450,40,7
+2010,12,2010-12,Southern & Eastern Europe,Jewellery & Fashion,102.30,23.52,42,4,3
+2010,12,2010-12,Southern & Eastern Europe,Kitchen & Dining,1988.91,82.00,958,72,13
+2010,12,2010-12,Southern & Eastern Europe,Lighting & Candles,897.70,38.40,368,31,7
+2010,12,2010-12,Southern & Eastern Europe,Stationery & Wrap,123.24,8.60,158,19,6
+2010,12,2010-12,Southern & Eastern Europe,Toys & Games,184.78,0.60,97,19,6
+2010,12,2010-12,UK & Ireland,Bags & Storage,91811.75,8875.39,42954,4950,882
+2010,12,2010-12,UK & Ireland,Christmas & Seasonal,41852.75,1697.32,23068,2681,577
+2010,12,2010-12,UK & Ireland,Garden & Outdoor,19428.54,1892.36,8524,1239,450
+2010,12,2010-12,UK & Ireland,Gifts & Other,94951.87,16801.65,48077,5493,1003
+2010,12,2010-12,UK & Ireland,Home Decor,111196.88,12382.47,37442,5540,921
+2010,12,2010-12,UK & Ireland,Jewellery & Fashion,10177.82,451.11,4274,1162,264
+2010,12,2010-12,UK & Ireland,Kitchen & Dining,213555.46,16342.98,70313,9784,1127
+2010,12,2010-12,UK & Ireland,Lighting & Candles,72525.49,12998.08,40586,2932,775
+2010,12,2010-12,UK & Ireland,Stationery & Wrap,42358.99,9199.42,34311,3559,671
+2010,12,2010-12,UK & Ireland,Toys & Games,17446.68,1666.01,8996,1689,479
+2010,12,2010-12,Western Europe,Bags & Storage,5864.74,838.20,3121,196,45
+2010,12,2010-12,Western Europe,Christmas & Seasonal,1283.03,97.92,1019,47,15
+2010,12,2010-12,Western Europe,Garden & Outdoor,1085.06,360.80,488,23,14
+2010,12,2010-12,Western Europe,Gifts & Other,3090.55,898.78,2601,134,40
+2010,12,2010-12,Western Europe,Home Decor,3466.88,1418.74,1790,89,26
+2010,12,2010-12,Western Europe,Jewellery & Fashion,287.66,0.00,112,11,9
+2010,12,2010-12,Western Europe,Kitchen & Dining,12612.65,1218.84,6169,364,52
+2010,12,2010-12,Western Europe,Lighting & Candles,1619.76,112.44,1125,43,25
+2010,12,2010-12,Western Europe,Stationery & Wrap,1844.07,148.56,2191,120,37
+2010,12,2010-12,Western Europe,Toys & Games,2356.16,1001.02,2387,89,27
+2011,1,2011-01,Northern Europe,Bags & Storage,1084.44,0.00,996,16,4
+2011,1,2011-01,Northern Europe,Gifts & Other,595.82,31.68,790,5,3
+2011,1,2011-01,Northern Europe,Home Decor,172.64,41.20,88,8,2
+2011,1,2011-01,Northern Europe,Kitchen & Dining,1338.03,25.92,409,17,3
+2011,1,2011-01,Northern Europe,Lighting & Candles,206.04,160.56,198,9,2
+2011,1,2011-01,Northern Europe,Stationery & Wrap,574.08,0.00,552,8,3
+2011,1,2011-01,Northern Europe,Toys & Games,559.68,40.00,1136,8,2
+2011,1,2011-01,Rest of World,Bags & Storage,2130.52,319.00,1227,39,8
+2011,1,2011-01,Rest of World,Christmas & Seasonal,585.78,49.92,406,9,3
+2011,1,2011-01,Rest of World,Garden & Outdoor,249.50,38.00,218,4,2
+2011,1,2011-01,Rest of World,Gifts & Other,1744.45,132.80,1439,41,7
+2011,1,2011-01,Rest of World,Home Decor,1316.48,189.00,382,37,7
+2011,1,2011-01,Rest of World,Jewellery & Fashion,256.20,24.00,84,7,4
+2011,1,2011-01,Rest of World,Kitchen & Dining,5597.35,490.40,2527,96,10
+2011,1,2011-01,Rest of World,Lighting & Candles,239.70,0.00,118,7,4
+2011,1,2011-01,Rest of World,Stationery & Wrap,1255.14,120.48,838,19,8
+2011,1,2011-01,Rest of World,Toys & Games,2000.34,231.16,1043,36,8
+2011,1,2011-01,Southern & Eastern Europe,Bags & Storage,1908.27,299.40,873,96,15
+2011,1,2011-01,Southern & Eastern Europe,Christmas & Seasonal,42.45,0.00,15,3,2
+2011,1,2011-01,Southern & Eastern Europe,Garden & Outdoor,396.66,62.32,182,15,7
+2011,1,2011-01,Southern & Eastern Europe,Gifts & Other,1171.11,240.96,625,69,15
+2011,1,2011-01,Southern & Eastern Europe,Home Decor,2045.82,336.20,664,64,16
+2011,1,2011-01,Southern & Eastern Europe,Jewellery & Fashion,82.50,0.00,26,7,4
+2011,1,2011-01,Southern & Eastern Europe,Kitchen & Dining,11124.74,1185.56,3793,275,18
+2011,1,2011-01,Southern & Eastern Europe,Lighting & Candles,594.28,0.00,440,27,9
+2011,1,2011-01,Southern & Eastern Europe,Stationery & Wrap,1040.49,120.84,1026,74,11
+2011,1,2011-01,Southern & Eastern Europe,Toys & Games,655.95,83.00,321,40,11
+2011,1,2011-01,UK & Ireland,Bags & Storage,151005.77,25461.07,111519,4029,666
+2011,1,2011-01,UK & Ireland,Christmas & Seasonal,6040.15,427.47,3707,728,215
+2011,1,2011-01,UK & Ireland,Garden & Outdoor,16025.29,3062.30,7322,1021,376
+2011,1,2011-01,UK & Ireland,Gifts & Other,47845.87,8472.58,25877,3943,670
+2011,1,2011-01,UK & Ireland,Home Decor,82171.69,8580.50,33651,4958,680
+2011,1,2011-01,UK & Ireland,Jewellery & Fashion,7394.22,885.64,6099,878,179
+2011,1,2011-01,UK & Ireland,Kitchen & Dining,159936.78,23118.44,65918,8316,806
+2011,1,2011-01,UK & Ireland,Lighting & Candles,49693.25,7521.01,25946,2369,536
+2011,1,2011-01,UK & Ireland,Stationery & Wrap,28736.52,4382.02,34588,3307,528
+2011,1,2011-01,UK & Ireland,Toys & Games,19442.91,2271.15,9433,1495,405
+2011,1,2011-01,Western Europe,Bags & Storage,17008.60,1788.76,10183,394,59
+2011,1,2011-01,Western Europe,Christmas & Seasonal,686.70,72.00,394,18,14
+2011,1,2011-01,Western Europe,Garden & Outdoor,973.94,38.40,428,36,22
+2011,1,2011-01,Western Europe,Gifts & Other,5574.28,767.84,4036,185,50
+2011,1,2011-01,Western Europe,Home Decor,2693.76,338.40,1001,93,28
+2011,1,2011-01,Western Europe,Jewellery & Fashion,1988.88,221.52,556,43,19
+2011,1,2011-01,Western Europe,Kitchen & Dining,22596.83,2534.64,14269,654,64
+2011,1,2011-01,Western Europe,Lighting & Candles,3138.51,298.24,1973,57,32
+2011,1,2011-01,Western Europe,Stationery & Wrap,4738.36,691.12,6857,230,52
+2011,1,2011-01,Western Europe,Toys & Games,3778.69,405.94,2568,115,39
+2011,2,2011-02,Northern Europe,Bags & Storage,221.20,0.00,104,12,3
+2011,2,2011-02,Northern Europe,Gifts & Other,349.95,0.00,145,17,4
+2011,2,2011-02,Northern Europe,Home Decor,98.40,0.00,48,4,2
+2011,2,2011-02,Northern Europe,Kitchen & Dining,426.11,0.00,267,23,5
+2011,2,2011-02,Northern Europe,Lighting & Candles,94.00,0.00,56,4,2
+2011,2,2011-02,Northern Europe,Stationery & Wrap,69.90,0.00,99,5,2
+2011,2,2011-02,Northern Europe,Toys & Games,329.22,0.00,186,7,2
+2011,2,2011-02,Rest of World,Bags & Storage,4310.92,738.80,1874,44,7
+2011,2,2011-02,Rest of World,Christmas & Seasonal,483.00,57.60,340,7,2
+2011,2,2011-02,Rest of World,Garden & Outdoor,70.35,0.00,37,5,3
+2011,2,2011-02,Rest of World,Gifts & Other,1867.36,243.20,1096,28,9
+2011,2,2011-02,Rest of World,Home Decor,853.64,49.20,322,20,5
+2011,2,2011-02,Rest of World,Kitchen & Dining,9463.83,1488.20,4735,62,8
+2011,2,2011-02,Rest of World,Lighting & Candles,864.60,124.80,660,5,4
+2011,2,2011-02,Rest of World,Stationery & Wrap,2378.68,310.08,2395,28,7
+2011,2,2011-02,Rest of World,Toys & Games,1998.11,319.52,1082,30,6
+2011,2,2011-02,Southern & Eastern Europe,Bags & Storage,1328.98,52.74,512,54,11
+2011,2,2011-02,Southern & Eastern Europe,Christmas & Seasonal,120.00,0.00,96,6,4
+2011,2,2011-02,Southern & Eastern Europe,Garden & Outdoor,289.05,0.00,207,18,7
+2011,2,2011-02,Southern & Eastern Europe,Gifts & Other,745.20,0.00,314,38,11
+2011,2,2011-02,Southern & Eastern Europe,Home Decor,1211.68,50.72,862,47,11
+2011,2,2011-02,Southern & Eastern Europe,Jewellery & Fashion,51.30,0.00,54,2,2
+2011,2,2011-02,Southern & Eastern Europe,Kitchen & Dining,2771.43,222.40,889,122,14
+2011,2,2011-02,Southern & Eastern Europe,Lighting & Candles,889.24,53.12,840,33,8
+2011,2,2011-02,Southern & Eastern Europe,Stationery & Wrap,438.58,0.00,411,23,8
+2011,2,2011-02,Southern & Eastern Europe,Toys & Games,274.80,1.50,164,13,6
+2011,2,2011-02,UK & Ireland,Bags & Storage,71247.97,6954.62,47755,3414,649
+2011,2,2011-02,UK & Ireland,Christmas & Seasonal,6893.21,150.04,4170,626,240
+2011,2,2011-02,UK & Ireland,Garden & Outdoor,16986.04,973.66,7430,996,389
+2011,2,2011-02,UK & Ireland,Gifts & Other,54938.13,8714.46,35444,2776,691
+2011,2,2011-02,UK & Ireland,Home Decor,71218.55,3575.86,27221,4247,688
+2011,2,2011-02,UK & Ireland,Jewellery & Fashion,4516.33,252.30,1728,445,159
+2011,2,2011-02,UK & Ireland,Kitchen & Dining,122725.85,8051.08,51783,7088,796
+2011,2,2011-02,UK & Ireland,Lighting & Candles,31670.77,2281.37,20369,1637,549
+2011,2,2011-02,UK & Ireland,Stationery & Wrap,28634.59,2626.85,31113,2431,536
+2011,2,2011-02,UK & Ireland,Toys & Games,22951.30,997.15,9425,1332,429
+2011,2,2011-02,Western Europe,Bags & Storage,8345.54,855.12,5208,204,42
+2011,2,2011-02,Western Europe,Christmas & Seasonal,785.46,73.44,686,26,15
+2011,2,2011-02,Western Europe,Garden & Outdoor,1006.32,21.80,336,40,18
+2011,2,2011-02,Western Europe,Gifts & Other,1959.82,118.02,1350,73,29
+2011,2,2011-02,Western Europe,Home Decor,4830.36,358.06,1836,92,28
+2011,2,2011-02,Western Europe,Jewellery & Fashion,600.15,48.00,247,18,11
+2011,2,2011-02,Western Europe,Kitchen & Dining,16812.81,1621.98,9690,392,57
+2011,2,2011-02,Western Europe,Lighting & Candles,2137.62,287.76,1628,45,19
+2011,2,2011-02,Western Europe,Stationery & Wrap,4983.60,597.68,5185,117,36
+2011,2,2011-02,Western Europe,Toys & Games,2622.59,163.92,2231,88,28
+2011,3,2011-03,Northern Europe,Bags & Storage,1484.09,45.76,845,38,6
+2011,3,2011-03,Northern Europe,Christmas & Seasonal,24.90,0.00,10,2,1
+2011,3,2011-03,Northern Europe,Garden & Outdoor,511.00,44.60,252,26,3
+2011,3,2011-03,Northern Europe,Gifts & Other,1985.05,82.32,1333,42,8
+2011,3,2011-03,Northern Europe,Home Decor,1031.30,103.68,340,22,5
+2011,3,2011-03,Northern Europe,Jewellery & Fashion,96.00,0.00,28,5,2
+2011,3,2011-03,Northern Europe,Kitchen & Dining,4625.42,263.11,3094,80,10
+2011,3,2011-03,Northern Europe,Lighting & Candles,923.60,96.00,244,12,4
+2011,3,2011-03,Northern Europe,Stationery & Wrap,1444.46,0.00,1929,35,4
+2011,3,2011-03,Northern Europe,Toys & Games,1744.38,139.60,882,20,4
+2011,3,2011-03,Rest of World,Bags & Storage,3171.96,468.24,2826,20,3
+2011,3,2011-03,Rest of World,Christmas & Seasonal,23.40,0.00,12,1,1
+2011,3,2011-03,Rest of World,Garden & Outdoor,30.52,0.00,12,2,1
+2011,3,2011-03,Rest of World,Gifts & Other,765.22,127.20,284,10,4
+2011,3,2011-03,Rest of World,Home Decor,96.05,0.00,17,4,2
+2011,3,2011-03,Rest of World,Jewellery & Fashion,17.70,0.00,6,1,1
+2011,3,2011-03,Rest of World,Kitchen & Dining,8533.70,1224.32,3937,47,5
+2011,3,2011-03,Rest of World,Lighting & Candles,459.50,57.60,364,8,4
+2011,3,2011-03,Rest of World,Stationery & Wrap,929.52,150.24,1472,23,5
+2011,3,2011-03,Rest of World,Toys & Games,3385.86,434.64,1618,18,3
+2011,3,2011-03,Southern & Eastern Europe,Bags & Storage,2125.45,0.00,1073,97,17
+2011,3,2011-03,Southern & Eastern Europe,Christmas & Seasonal,192.00,0.00,148,16,6
+2011,3,2011-03,Southern & Eastern Europe,Garden & Outdoor,384.61,22.40,231,18,8
+2011,3,2011-03,Southern & Eastern Europe,Gifts & Other,1291.85,153.12,1181,55,14
+2011,3,2011-03,Southern & Eastern Europe,Home Decor,845.06,0.00,342,42,11
+2011,3,2011-03,Southern & Eastern Europe,Jewellery & Fashion,20.10,0.00,6,1,1
+2011,3,2011-03,Southern & Eastern Europe,Kitchen & Dining,3622.44,105.60,1842,126,18
+2011,3,2011-03,Southern & Eastern Europe,Lighting & Candles,508.60,0.00,240,22,8
+2011,3,2011-03,Southern & Eastern Europe,Stationery & Wrap,812.58,0.00,907,49,12
+2011,3,2011-03,Southern & Eastern Europe,Toys & Games,813.60,24.00,313,38,11
+2011,3,2011-03,UK & Ireland,Bags & Storage,106113.01,7156.32,59581,4664,864
+2011,3,2011-03,UK & Ireland,Christmas & Seasonal,9363.83,437.76,5918,815,319
+2011,3,2011-03,UK & Ireland,Garden & Outdoor,27577.39,1351.10,12077,1462,544
+2011,3,2011-03,UK & Ireland,Gifts & Other,70432.64,5344.72,40706,3965,923
+2011,3,2011-03,UK & Ireland,Home Decor,87879.65,3917.27,34119,5140,862
+2011,3,2011-03,UK & Ireland,Jewellery & Fashion,7440.36,1038.48,6347,505,216
+2011,3,2011-03,UK & Ireland,Kitchen & Dining,163404.73,13824.65,76163,9236,1075
+2011,3,2011-03,UK & Ireland,Lighting & Candles,38962.36,1867.65,23496,2008,668
+2011,3,2011-03,UK & Ireland,Stationery & Wrap,41499.60,2428.75,41849,3244,736
+2011,3,2011-03,UK & Ireland,Toys & Games,40620.89,2284.60,15322,1900,652
+2011,3,2011-03,Western Europe,Bags & Storage,12246.11,1216.68,7753,292,54
+2011,3,2011-03,Western Europe,Christmas & Seasonal,662.96,40.32,500,25,14
+2011,3,2011-03,Western Europe,Garden & Outdoor,987.28,62.80,530,37,20
+2011,3,2011-03,Western Europe,Gifts & Other,6044.59,512.88,3739,152,46
+2011,3,2011-03,Western Europe,Home Decor,2888.01,252.56,1343,69,33
+2011,3,2011-03,Western Europe,Jewellery & Fashion,362.90,0.00,80,15,9
+2011,3,2011-03,Western Europe,Kitchen & Dining,22494.79,2491.62,13627,603,71
+2011,3,2011-03,Western Europe,Lighting & Candles,1376.00,48.83,723,42,29
+2011,3,2011-03,Western Europe,Stationery & Wrap,3764.25,264.00,4076,140,48
+2011,3,2011-03,Western Europe,Toys & Games,3820.57,296.76,2446,108,44
+2011,4,2011-04,Northern Europe,Bags & Storage,226.30,0.00,100,13,4
+2011,4,2011-04,Northern Europe,Garden & Outdoor,42.55,0.00,9,3,2
+2011,4,2011-04,Northern Europe,Gifts & Other,651.40,50.40,608,14,5
+2011,4,2011-04,Northern Europe,Jewellery & Fashion,17.70,0.00,6,1,1
+2011,4,2011-04,Northern Europe,Kitchen & Dining,1384.10,48.96,590,45,6
+2011,4,2011-04,Northern Europe,Lighting & Candles,101.20,0.00,56,4,4
+2011,4,2011-04,Northern Europe,Stationery & Wrap,214.02,0.00,210,11,4
+2011,4,2011-04,Northern Europe,Toys & Games,17.00,0.00,20,1,1
+2011,4,2011-04,Rest of World,Bags & Storage,2084.68,187.08,1258,34,7
+2011,4,2011-04,Rest of World,Garden & Outdoor,125.20,0.00,34,7,4
+2011,4,2011-04,Rest of World,Gifts & Other,1711.89,224.68,1931,27,7
+2011,4,2011-04,Rest of World,Home Decor,1177.28,94.40,350,26,6
+2011,4,2011-04,Rest of World,Jewellery & Fashion,71.70,0.00,24,3,3
+2011,4,2011-04,Rest of World,Kitchen & Dining,4956.99,463.38,2989,92,9
+2011,4,2011-04,Rest of World,Lighting & Candles,343.40,28.80,172,6,3
+2011,4,2011-04,Rest of World,Stationery & Wrap,688.77,95.52,993,12,6
+2011,4,2011-04,Rest of World,Toys & Games,1405.22,208.80,3452,16,4
+2011,4,2011-04,Southern & Eastern Europe,Bags & Storage,890.60,22.38,599,50,9
+2011,4,2011-04,Southern & Eastern Europe,Christmas & Seasonal,61.20,0.00,72,1,1
+2011,4,2011-04,Southern & Eastern Europe,Garden & Outdoor,75.20,0.00,80,4,3
+2011,4,2011-04,Southern & Eastern Europe,Gifts & Other,745.63,44.16,559,34,9
+2011,4,2011-04,Southern & Eastern Europe,Home Decor,419.78,0.00,126,22,6
+2011,4,2011-04,Southern & Eastern Europe,Kitchen & Dining,2499.01,155.52,1237,114,10
+2011,4,2011-04,Southern & Eastern Europe,Lighting & Candles,240.40,0.00,162,11,7
+2011,4,2011-04,Southern & Eastern Europe,Stationery & Wrap,366.04,0.00,356,14,6
+2011,4,2011-04,Southern & Eastern Europe,Toys & Games,144.35,0.00,85,8,3
+2011,4,2011-04,UK & Ireland,Bags & Storage,70864.88,3351.76,41501,3983,765
+2011,4,2011-04,UK & Ireland,Christmas & Seasonal,4156.58,147.40,2275,521,176
+2011,4,2011-04,UK & Ireland,Garden & Outdoor,26504.46,1371.58,13111,1429,535
+2011,4,2011-04,UK & Ireland,Gifts & Other,51572.14,4517.44,37838,3218,783
+2011,4,2011-04,UK & Ireland,Home Decor,73122.87,5333.51,30258,3981,738
+2011,4,2011-04,UK & Ireland,Jewellery & Fashion,4596.22,1302.47,2757,385,170
+2011,4,2011-04,UK & Ireland,Kitchen & Dining,131188.52,19627.11,69829,7512,934
+2011,4,2011-04,UK & Ireland,Lighting & Candles,36776.08,3828.87,25603,1745,577
+2011,4,2011-04,UK & Ireland,Stationery & Wrap,40318.96,2375.79,42119,2890,664
+2011,4,2011-04,UK & Ireland,Toys & Games,33796.48,1585.76,14201,1638,564
+2011,4,2011-04,Western Europe,Bags & Storage,6086.11,471.58,3520,186,40
+2011,4,2011-04,Western Europe,Christmas & Seasonal,59.00,0.00,32,6,5
+2011,4,2011-04,Western Europe,Garden & Outdoor,837.09,5.04,333,40,17
+2011,4,2011-04,Western Europe,Gifts & Other,3432.31,118.02,1893,129,36
+2011,4,2011-04,Western Europe,Home Decor,1535.34,40.20,462,54,17
+2011,4,2011-04,Western Europe,Jewellery & Fashion,184.20,0.00,54,9,7
+2011,4,2011-04,Western Europe,Kitchen & Dining,6465.10,358.80,3267,293,40
+2011,4,2011-04,Western Europe,Lighting & Candles,595.09,42.24,707,18,13
+2011,4,2011-04,Western Europe,Stationery & Wrap,1207.86,0.00,1178,84,27
+2011,4,2011-04,Western Europe,Toys & Games,1508.76,66.40,639,52,19
+2011,5,2011-05,Northern Europe,Bags & Storage,663.80,0.00,394,9,2
+2011,5,2011-05,Northern Europe,Gifts & Other,830.64,0.00,1296,5,2
+2011,5,2011-05,Northern Europe,Home Decor,75.60,16.20,36,1,1
+2011,5,2011-05,Northern Europe,Kitchen & Dining,777.90,16.80,538,8,2
+2011,5,2011-05,Northern Europe,Lighting & Candles,8.50,0.00,2,1,1
+2011,5,2011-05,Northern Europe,Stationery & Wrap,765.24,0.00,932,12,2
+2011,5,2011-05,Rest of World,Bags & Storage,2651.29,276.00,1149,36,7
+2011,5,2011-05,Rest of World,Christmas & Seasonal,9.90,0.00,6,1,1
+2011,5,2011-05,Rest of World,Garden & Outdoor,822.49,144.00,823,11,3
+2011,5,2011-05,Rest of World,Gifts & Other,2792.44,234.00,2888,35,7
+2011,5,2011-05,Rest of World,Home Decor,2200.35,302.32,1217,35,6
+2011,5,2011-05,Rest of World,Jewellery & Fashion,324.45,78.00,95,5,3
+2011,5,2011-05,Rest of World,Kitchen & Dining,6203.10,825.60,3914,111,11
+2011,5,2011-05,Rest of World,Lighting & Candles,951.61,86.40,583,18,6
+2011,5,2011-05,Rest of World,Stationery & Wrap,1179.60,146.40,1210,27,5
+2011,5,2011-05,Rest of World,Toys & Games,1959.30,257.60,686,18,4
+2011,5,2011-05,Southern & Eastern Europe,Bags & Storage,1517.81,12.00,707,72,8
+2011,5,2011-05,Southern & Eastern Europe,Christmas & Seasonal,30.60,0.00,36,1,1
+2011,5,2011-05,Southern & Eastern Europe,Garden & Outdoor,376.50,44.80,142,15,5
+2011,5,2011-05,Southern & Eastern Europe,Gifts & Other,487.37,17.40,245,24,6
+2011,5,2011-05,Southern & Eastern Europe,Home Decor,652.55,12.00,189,25,5
+2011,5,2011-05,Southern & Eastern Europe,Jewellery & Fashion,167.31,0.00,57,11,4
+2011,5,2011-05,Southern & Eastern Europe,Kitchen & Dining,1500.79,28.80,689,81,9
+2011,5,2011-05,Southern & Eastern Europe,Lighting & Candles,71.80,0.00,28,2,2
+2011,5,2011-05,Southern & Eastern Europe,Stationery & Wrap,285.36,0.00,406,25,5
+2011,5,2011-05,Southern & Eastern Europe,Toys & Games,200.16,0.00,140,12,4
+2011,5,2011-05,UK & Ireland,Bags & Storage,113611.99,7336.18,59529,5586,1028
+2011,5,2011-05,UK & Ireland,Christmas & Seasonal,1439.07,167.24,1014,126,83
+2011,5,2011-05,UK & Ireland,Garden & Outdoor,28579.29,1409.39,10820,1642,622
+2011,5,2011-05,UK & Ireland,Gifts & Other,70161.20,5322.46,43961,3932,999
+2011,5,2011-05,UK & Ireland,Home Decor,103066.34,11827.34,37171,5141,961
+2011,5,2011-05,UK & Ireland,Jewellery & Fashion,7297.04,1235.07,5723,503,233
+2011,5,2011-05,UK & Ireland,Kitchen & Dining,171373.26,16067.84,80558,8952,1186
+2011,5,2011-05,UK & Ireland,Lighting & Candles,55887.37,5050.08,33825,2440,836
+2011,5,2011-05,UK & Ireland,Stationery & Wrap,36859.25,2206.03,42401,3061,747
+2011,5,2011-05,UK & Ireland,Toys & Games,48658.16,2978.70,14205,1784,701
+2011,5,2011-05,Western Europe,Bags & Storage,15888.65,1315.02,9934,411,75
+2011,5,2011-05,Western Europe,Christmas & Seasonal,360.36,56.64,372,3,3
+2011,5,2011-05,Western Europe,Garden & Outdoor,3770.19,636.22,1887,72,36
+2011,5,2011-05,Western Europe,Gifts & Other,6363.06,499.92,4453,201,61
+2011,5,2011-05,Western Europe,Home Decor,6992.46,715.16,3776,145,42
+2011,5,2011-05,Western Europe,Jewellery & Fashion,1349.58,163.92,706,25,16
+2011,5,2011-05,Western Europe,Kitchen & Dining,26687.14,2552.44,15424,711,90
+2011,5,2011-05,Western Europe,Lighting & Candles,5182.14,478.32,2862,93,47
+2011,5,2011-05,Western Europe,Stationery & Wrap,3655.20,230.84,4539,183,52
+2011,5,2011-05,Western Europe,Toys & Games,5348.12,407.80,3089,124,46
+2011,6,2011-06,Northern Europe,Bags & Storage,1799.91,28.70,789,71,10
+2011,6,2011-06,Northern Europe,Christmas & Seasonal,41.40,0.00,54,2,2
+2011,6,2011-06,Northern Europe,Garden & Outdoor,270.92,12.00,100,7,3
+2011,6,2011-06,Northern Europe,Gifts & Other,1516.32,15.24,870,52,9
+2011,6,2011-06,Northern Europe,Home Decor,1330.57,38.04,388,44,8
+2011,6,2011-06,Northern Europe,Jewellery & Fashion,92.90,0.00,32,3,2
+2011,6,2011-06,Northern Europe,Kitchen & Dining,2995.90,148.00,1284,108,9
+2011,6,2011-06,Northern Europe,Lighting & Candles,564.64,6.96,272,16,7
+2011,6,2011-06,Northern Europe,Stationery & Wrap,176.76,11.04,168,10,7
+2011,6,2011-06,Northern Europe,Toys & Games,808.77,110.88,335,18,6
+2011,6,2011-06,Rest of World,Bags & Storage,5794.33,677.84,2795,41,5
+2011,6,2011-06,Rest of World,Christmas & Seasonal,126.60,0.00,68,3,1
+2011,6,2011-06,Rest of World,Garden & Outdoor,180.00,28.80,144,1,1
+2011,6,2011-06,Rest of World,Gifts & Other,2892.28,775.28,2648,33,6
+2011,6,2011-06,Rest of World,Home Decor,920.33,81.60,391,14,6
+2011,6,2011-06,Rest of World,Kitchen & Dining,12041.15,1902.62,6581,93,6
+2011,6,2011-06,Rest of World,Lighting & Candles,1654.12,268.32,964,6,3
+2011,6,2011-06,Rest of World,Stationery & Wrap,3116.20,432.32,5408,47,5
+2011,6,2011-06,Rest of World,Toys & Games,2046.00,175.68,944,18,5
+2011,6,2011-06,Southern & Eastern Europe,Bags & Storage,1285.73,0.00,599,66,14
+2011,6,2011-06,Southern & Eastern Europe,Garden & Outdoor,224.00,0.00,72,11,7
+2011,6,2011-06,Southern & Eastern Europe,Gifts & Other,794.96,41.58,506,53,12
+2011,6,2011-06,Southern & Eastern Europe,Home Decor,718.39,76.48,255,40,9
+2011,6,2011-06,Southern & Eastern Europe,Jewellery & Fashion,110.10,0.00,26,6,3
+2011,6,2011-06,Southern & Eastern Europe,Kitchen & Dining,2070.54,14.40,872,111,15
+2011,6,2011-06,Southern & Eastern Europe,Lighting & Candles,439.51,12.36,222,30,7
+2011,6,2011-06,Southern & Eastern Europe,Stationery & Wrap,331.54,0.00,314,26,9
+2011,6,2011-06,Southern & Eastern Europe,Toys & Games,208.15,0.00,83,13,5
+2011,6,2011-06,UK & Ireland,Bags & Storage,146100.85,6018.41,55665,5824,960
+2011,6,2011-06,UK & Ireland,Christmas & Seasonal,3720.81,693.93,3017,298,123
+2011,6,2011-06,UK & Ireland,Garden & Outdoor,23951.78,2853.71,13531,1470,553
+2011,6,2011-06,UK & Ireland,Gifts & Other,65602.94,8813.16,39065,4050,938
+2011,6,2011-06,UK & Ireland,Home Decor,111842.67,25010.23,39783,4944,860
+2011,6,2011-06,UK & Ireland,Jewellery & Fashion,7239.74,1224.11,7802,636,252
+2011,6,2011-06,UK & Ireland,Kitchen & Dining,160644.38,14931.81,74832,8662,1115
+2011,6,2011-06,UK & Ireland,Lighting & Candles,41610.13,2708.59,25651,2089,715
+2011,6,2011-06,UK & Ireland,Stationery & Wrap,33284.86,4418.91,47006,3146,711
+2011,6,2011-06,UK & Ireland,Toys & Games,33930.99,2050.94,11676,1599,598
+2011,6,2011-06,Western Europe,Bags & Storage,19312.77,1539.99,11572,472,66
+2011,6,2011-06,Western Europe,Christmas & Seasonal,300.61,37.44,366,11,6
+2011,6,2011-06,Western Europe,Garden & Outdoor,1409.38,103.88,854,43,24
+2011,6,2011-06,Western Europe,Gifts & Other,5649.19,458.48,4053,209,56
+2011,6,2011-06,Western Europe,Home Decor,3833.10,390.84,1722,104,34
+2011,6,2011-06,Western Europe,Jewellery & Fashion,607.72,42.40,516,23,18
+2011,6,2011-06,Western Europe,Kitchen & Dining,22730.76,2280.98,14122,629,70
+2011,6,2011-06,Western Europe,Lighting & Candles,4308.38,462.32,3049,84,38
+2011,6,2011-06,Western Europe,Stationery & Wrap,3878.75,176.68,5126,191,49
+2011,6,2011-06,Western Europe,Toys & Games,3172.16,244.08,1537,90,36
+2011,7,2011-07,Northern Europe,Bags & Storage,1894.39,0.00,965,48,7
+2011,7,2011-07,Northern Europe,Christmas & Seasonal,490.90,0.00,496,5,2
+2011,7,2011-07,Northern Europe,Gifts & Other,794.53,36.36,1283,19,5
+2011,7,2011-07,Northern Europe,Home Decor,249.00,0.00,86,12,4
+2011,7,2011-07,Northern Europe,Jewellery & Fashion,186.24,0.00,420,5,4
+2011,7,2011-07,Northern Europe,Kitchen & Dining,5513.73,0.00,3559,76,8
+2011,7,2011-07,Northern Europe,Lighting & Candles,34.68,0.00,12,1,1
+2011,7,2011-07,Northern Europe,Stationery & Wrap,763.46,36.96,1162,20,6
+2011,7,2011-07,Northern Europe,Toys & Games,330.20,0.00,102,10,4
+2011,7,2011-07,Rest of World,Bags & Storage,3068.91,352.29,1734,96,11
+2011,7,2011-07,Rest of World,Christmas & Seasonal,1349.24,52.80,1103,33,5
+2011,7,2011-07,Rest of World,Garden & Outdoor,334.31,37.57,387,16,7
+2011,7,2011-07,Rest of World,Gifts & Other,2050.35,482.18,1957,87,11
+2011,7,2011-07,Rest of World,Home Decor,1786.01,180.16,720,58,10
+2011,7,2011-07,Rest of World,Jewellery & Fashion,205.84,50.64,152,11,5
+2011,7,2011-07,Rest of World,Kitchen & Dining,5115.26,553.22,3385,158,14
+2011,7,2011-07,Rest of World,Lighting & Candles,723.46,32.44,405,39,9
+2011,7,2011-07,Rest of World,Stationery & Wrap,1267.87,129.56,2212,65,13
+2011,7,2011-07,Rest of World,Toys & Games,934.35,78.16,459,32,10
+2011,7,2011-07,Southern & Eastern Europe,Bags & Storage,1390.66,0.86,705,68,10
+2011,7,2011-07,Southern & Eastern Europe,Christmas & Seasonal,105.00,0.00,76,5,2
+2011,7,2011-07,Southern & Eastern Europe,Garden & Outdoor,300.85,27.53,103,10,7
+2011,7,2011-07,Southern & Eastern Europe,Gifts & Other,823.17,26.64,588,53,10
+2011,7,2011-07,Southern & Eastern Europe,Home Decor,572.51,58.71,249,36,8
+2011,7,2011-07,Southern & Eastern Europe,Jewellery & Fashion,35.10,0.00,18,2,2
+2011,7,2011-07,Southern & Eastern Europe,Kitchen & Dining,6773.63,200.24,3244,123,17
+2011,7,2011-07,Southern & Eastern Europe,Lighting & Candles,350.75,0.00,149,15,6
+2011,7,2011-07,Southern & Eastern Europe,Stationery & Wrap,473.54,0.00,543,26,8
+2011,7,2011-07,Southern & Eastern Europe,Toys & Games,159.85,0.00,55,10,4
+2011,7,2011-07,UK & Ireland,Bags & Storage,107873.02,7047.78,60259,6285,929
+2011,7,2011-07,UK & Ireland,Christmas & Seasonal,12015.31,1232.80,8752,649,201
+2011,7,2011-07,UK & Ireland,Garden & Outdoor,25343.49,3100.29,11461,1357,513
+2011,7,2011-07,UK & Ireland,Gifts & Other,62216.16,8173.41,46718,4551,892
+2011,7,2011-07,UK & Ireland,Home Decor,109191.68,23719.29,41814,5191,856
+2011,7,2011-07,UK & Ireland,Jewellery & Fashion,9575.83,1671.89,7654,861,279
+2011,7,2011-07,UK & Ireland,Kitchen & Dining,175817.35,14153.16,88612,9042,1068
+2011,7,2011-07,UK & Ireland,Lighting & Candles,43118.56,3161.69,23613,1967,653
+2011,7,2011-07,UK & Ireland,Stationery & Wrap,35083.91,4218.67,51549,3771,703
+2011,7,2011-07,UK & Ireland,Toys & Games,39185.78,3700.49,13828,1863,582
+2011,7,2011-07,Western Europe,Bags & Storage,6484.29,128.68,3570,305,53
+2011,7,2011-07,Western Europe,Christmas & Seasonal,314.73,14.40,171,13,5
+2011,7,2011-07,Western Europe,Garden & Outdoor,1138.31,0.00,487,43,27
+2011,7,2011-07,Western Europe,Gifts & Other,3674.75,237.12,2692,187,45
+2011,7,2011-07,Western Europe,Home Decor,2674.77,194.04,819,117,40
+2011,7,2011-07,Western Europe,Jewellery & Fashion,731.16,59.04,194,21,13
+2011,7,2011-07,Western Europe,Kitchen & Dining,11410.27,348.84,6596,569,62
+2011,7,2011-07,Western Europe,Lighting & Candles,1012.49,73.28,693,36,21
+2011,7,2011-07,Western Europe,Stationery & Wrap,1900.79,32.36,2823,152,38
+2011,7,2011-07,Western Europe,Toys & Games,1412.23,23.20,657,75,26
+2011,8,2011-08,Northern Europe,Bags & Storage,859.10,0.00,439,44,7
+2011,8,2011-08,Northern Europe,Christmas & Seasonal,52.70,0.00,51,4,1
+2011,8,2011-08,Northern Europe,Garden & Outdoor,125.47,0.00,25,8,4
+2011,8,2011-08,Northern Europe,Gifts & Other,695.47,21.60,807,10,5
+2011,8,2011-08,Northern Europe,Home Decor,285.06,21.60,77,11,6
+2011,8,2011-08,Northern Europe,Kitchen & Dining,1365.64,0.00,614,65,10
+2011,8,2011-08,Northern Europe,Lighting & Candles,312.67,20.64,197,20,6
+2011,8,2011-08,Northern Europe,Stationery & Wrap,636.64,110.40,912,32,7
+2011,8,2011-08,Northern Europe,Toys & Games,199.98,0.00,104,11,4
+2011,8,2011-08,Rest of World,Bags & Storage,8027.57,887.40,4053,66,5
+2011,8,2011-08,Rest of World,Christmas & Seasonal,6619.61,1163.40,3005,24,4
+2011,8,2011-08,Rest of World,Garden & Outdoor,142.38,27.84,82,6,1
+2011,8,2011-08,Rest of World,Gifts & Other,2249.42,162.04,1745,49,6
+2011,8,2011-08,Rest of World,Home Decor,348.04,51.96,303,13,3
+2011,8,2011-08,Rest of World,Jewellery & Fashion,19.50,0.00,6,1,1
+2011,8,2011-08,Rest of World,Kitchen & Dining,7190.02,706.88,3264,116,6
+2011,8,2011-08,Rest of World,Lighting & Candles,1750.34,340.80,1078,12,4
+2011,8,2011-08,Rest of World,Stationery & Wrap,1598.52,200.64,1663,41,5
+2011,8,2011-08,Rest of World,Toys & Games,2654.15,370.40,1371,26,4
+2011,8,2011-08,Southern & Eastern Europe,Bags & Storage,1230.42,0.00,718,65,11
+2011,8,2011-08,Southern & Eastern Europe,Christmas & Seasonal,127.94,0.00,85,10,3
+2011,8,2011-08,Southern & Eastern Europe,Garden & Outdoor,159.95,0.00,63,9,6
+2011,8,2011-08,Southern & Eastern Europe,Gifts & Other,795.70,40.62,438,45,11
+2011,8,2011-08,Southern & Eastern Europe,Home Decor,369.58,0.00,206,24,8
+2011,8,2011-08,Southern & Eastern Europe,Jewellery & Fashion,36.00,0.00,108,2,2
+2011,8,2011-08,Southern & Eastern Europe,Kitchen & Dining,2881.07,7.56,1174,173,16
+2011,8,2011-08,Southern & Eastern Europe,Lighting & Candles,589.88,24.49,309,33,10
+2011,8,2011-08,Southern & Eastern Europe,Stationery & Wrap,829.22,20.28,1084,65,10
+2011,8,2011-08,Southern & Eastern Europe,Toys & Games,375.80,0.00,131,23,7
+2011,8,2011-08,UK & Ireland,Bags & Storage,121513.34,6535.54,66740,5440,818
+2011,8,2011-08,UK & Ireland,Christmas & Seasonal,17734.06,1183.02,11659,915,270
+2011,8,2011-08,UK & Ireland,Garden & Outdoor,26387.50,2985.69,12920,959,435
+2011,8,2011-08,UK & Ireland,Gifts & Other,63515.86,5350.03,43779,3689,807
+2011,8,2011-08,UK & Ireland,Home Decor,97542.85,9424.61,43366,5013,774
+2011,8,2011-08,UK & Ireland,Jewellery & Fashion,6917.98,1137.35,6156,562,235
+2011,8,2011-08,UK & Ireland,Kitchen & Dining,157627.83,9180.38,79688,8273,950
+2011,8,2011-08,UK & Ireland,Lighting & Candles,40124.61,3056.21,24138,1764,589
+2011,8,2011-08,UK & Ireland,Stationery & Wrap,34347.36,2984.75,44042,2953,633
+2011,8,2011-08,UK & Ireland,Toys & Games,36007.40,2212.35,11524,1411,509
+2011,8,2011-08,Western Europe,Bags & Storage,18540.94,1638.36,11093,425,62
+2011,8,2011-08,Western Europe,Christmas & Seasonal,2877.31,240.00,2469,93,24
+2011,8,2011-08,Western Europe,Garden & Outdoor,1169.07,48.08,533,50,22
+2011,8,2011-08,Western Europe,Gifts & Other,6159.06,702.28,5394,224,56
+2011,8,2011-08,Western Europe,Home Decor,6329.03,539.36,3205,129,35
+2011,8,2011-08,Western Europe,Jewellery & Fashion,1360.69,96.52,1113,46,25
+2011,8,2011-08,Western Europe,Kitchen & Dining,28942.21,2936.28,17092,725,78
+2011,8,2011-08,Western Europe,Lighting & Candles,5102.41,409.64,3247,85,38
+2011,8,2011-08,Western Europe,Stationery & Wrap,4917.66,354.04,5538,215,55
+2011,8,2011-08,Western Europe,Toys & Games,4663.15,509.62,2893,133,43
+2011,9,2011-09,Northern Europe,Bags & Storage,4004.40,213.88,2418,72,10
+2011,9,2011-09,Northern Europe,Christmas & Seasonal,286.20,16.32,396,6,4
+2011,9,2011-09,Northern Europe,Garden & Outdoor,185.00,0.00,53,6,3
+2011,9,2011-09,Northern Europe,Gifts & Other,1892.12,97.12,1864,36,13
+2011,9,2011-09,Northern Europe,Home Decor,2411.20,271.62,617,28,11
+2011,9,2011-09,Northern Europe,Jewellery & Fashion,429.12,0.00,768,5,3
+2011,9,2011-09,Northern Europe,Kitchen & Dining,6536.47,351.20,3401,96,13
+2011,9,2011-09,Northern Europe,Lighting & Candles,650.88,59.04,420,14,5
+2011,9,2011-09,Northern Europe,Stationery & Wrap,730.52,21.16,612,19,8
+2011,9,2011-09,Northern Europe,Toys & Games,1205.85,78.24,555,25,10
+2011,9,2011-09,Rest of World,Bags & Storage,1490.09,145.44,1075,42,8
+2011,9,2011-09,Rest of World,Christmas & Seasonal,317.20,4.32,210,8,5
+2011,9,2011-09,Rest of World,Garden & Outdoor,115.20,10.26,94,5,3
+2011,9,2011-09,Rest of World,Gifts & Other,1560.53,231.05,1953,31,7
+2011,9,2011-09,Rest of World,Home Decor,236.69,0.00,241,11,3
+2011,9,2011-09,Rest of World,Jewellery & Fashion,55.32,0.00,48,2,2
+2011,9,2011-09,Rest of World,Kitchen & Dining,958.80,11.20,497,56,7
+2011,9,2011-09,Rest of World,Lighting & Candles,168.22,0.00,127,7,3
+2011,9,2011-09,Rest of World,Stationery & Wrap,351.87,0.00,328,30,5
+2011,9,2011-09,Rest of World,Toys & Games,1648.46,110.40,625,43,9
+2011,9,2011-09,Southern & Eastern Europe,Bags & Storage,947.21,0.00,507,50,11
+2011,9,2011-09,Southern & Eastern Europe,Christmas & Seasonal,369.06,0.00,294,25,5
+2011,9,2011-09,Southern & Eastern Europe,Garden & Outdoor,446.70,56.64,284,13,10
+2011,9,2011-09,Southern & Eastern Europe,Gifts & Other,944.29,47.16,613,46,13
+2011,9,2011-09,Southern & Eastern Europe,Home Decor,748.07,29.28,277,41,10
+2011,9,2011-09,Southern & Eastern Europe,Jewellery & Fashion,128.10,1.96,34,7,3
+2011,9,2011-09,Southern & Eastern Europe,Kitchen & Dining,1814.61,34.08,858,95,13
+2011,9,2011-09,Southern & Eastern Europe,Lighting & Candles,309.48,50.40,192,16,8
+2011,9,2011-09,Southern & Eastern Europe,Stationery & Wrap,644.34,5.16,602,37,10
+2011,9,2011-09,Southern & Eastern Europe,Toys & Games,452.00,0.00,226,22,9
+2011,9,2011-09,UK & Ireland,Bags & Storage,142060.16,6239.18,79717,7235,1125
+2011,9,2011-09,UK & Ireland,Christmas & Seasonal,83980.67,12238.89,59023,3825,722
+2011,9,2011-09,UK & Ireland,Garden & Outdoor,21135.66,2414.82,11210,1130,549
+2011,9,2011-09,UK & Ireland,Gifts & Other,99303.28,7368.97,62492,5388,1148
+2011,9,2011-09,UK & Ireland,Home Decor,187076.41,33779.16,75659,7402,1171
+2011,9,2011-09,UK & Ireland,Jewellery & Fashion,10626.19,1252.90,7404,765,319
+2011,9,2011-09,UK & Ireland,Kitchen & Dining,237933.52,15479.12,101050,11015,1307
+2011,9,2011-09,UK & Ireland,Lighting & Candles,58326.89,3052.23,32040,2392,753
+2011,9,2011-09,UK & Ireland,Stationery & Wrap,47588.04,3428.57,60384,4502,921
+2011,9,2011-09,UK & Ireland,Toys & Games,31692.91,1260.13,12069,1802,630
+2011,9,2011-09,Western Europe,Bags & Storage,15066.51,891.48,9083,439,82
+2011,9,2011-09,Western Europe,Christmas & Seasonal,3157.39,361.84,1997,72,32
+2011,9,2011-09,Western Europe,Garden & Outdoor,1276.47,86.68,627,34,22
+2011,9,2011-09,Western Europe,Gifts & Other,8206.74,713.60,4715,268,78
+2011,9,2011-09,Western Europe,Home Decor,6481.90,506.78,3010,170,56
+2011,9,2011-09,Western Europe,Jewellery & Fashion,1678.51,22.44,889,54,31
+2011,9,2011-09,Western Europe,Kitchen & Dining,25589.88,1767.08,14547,816,94
+2011,9,2011-09,Western Europe,Lighting & Candles,4276.24,563.18,2620,86,44
+2011,9,2011-09,Western Europe,Stationery & Wrap,4688.69,211.40,6478,255,71
+2011,9,2011-09,Western Europe,Toys & Games,6161.32,439.52,3498,152,57
+2011,10,2011-10,Northern Europe,Bags & Storage,1282.91,38.64,773,30,8
+2011,10,2011-10,Northern Europe,Christmas & Seasonal,730.16,116.16,933,16,8
+2011,10,2011-10,Northern Europe,Garden & Outdoor,124.50,0.00,30,3,2
+2011,10,2011-10,Northern Europe,Gifts & Other,1183.05,35.64,1195,33,9
+2011,10,2011-10,Northern Europe,Home Decor,933.19,74.40,345,44,9
+2011,10,2011-10,Northern Europe,Jewellery & Fashion,566.50,96.00,110,5,4
+2011,10,2011-10,Northern Europe,Kitchen & Dining,5914.06,327.92,3664,128,16
+2011,10,2011-10,Northern Europe,Lighting & Candles,715.54,49.68,410,25,10
+2011,10,2011-10,Northern Europe,Stationery & Wrap,2193.10,0.00,2892,41,8
+2011,10,2011-10,Northern Europe,Toys & Games,180.08,16.96,110,11,4
+2011,10,2011-10,Rest of World,Bags & Storage,1356.64,79.04,676,48,11
+2011,10,2011-10,Rest of World,Christmas & Seasonal,344.38,52.86,282,20,6
+2011,10,2011-10,Rest of World,Garden & Outdoor,310.30,21.60,70,7,5
+2011,10,2011-10,Rest of World,Gifts & Other,1417.79,109.49,716,40,8
+2011,10,2011-10,Rest of World,Home Decor,6164.99,686.46,1435,50,7
+2011,10,2011-10,Rest of World,Jewellery & Fashion,148.75,0.00,35,9,6
+2011,10,2011-10,Rest of World,Kitchen & Dining,6161.36,648.16,2539,118,11
+2011,10,2011-10,Rest of World,Lighting & Candles,2773.90,372.03,1552,21,8
+2011,10,2011-10,Rest of World,Stationery & Wrap,3794.16,543.92,3042,59,8
+2011,10,2011-10,Rest of World,Toys & Games,1805.77,174.80,1323,37,8
+2011,10,2011-10,Southern & Eastern Europe,Bags & Storage,4440.93,629.44,1917,190,23
+2011,10,2011-10,Southern & Eastern Europe,Christmas & Seasonal,1954.64,228.12,1835,135,16
+2011,10,2011-10,Southern & Eastern Europe,Garden & Outdoor,533.17,71.72,315,21,10
+2011,10,2011-10,Southern & Eastern Europe,Gifts & Other,2516.01,234.43,1264,121,23
+2011,10,2011-10,Southern & Eastern Europe,Home Decor,2761.56,250.72,1344,131,23
+2011,10,2011-10,Southern & Eastern Europe,Jewellery & Fashion,156.27,0.00,69,10,5
+2011,10,2011-10,Southern & Eastern Europe,Kitchen & Dining,4882.45,187.36,1662,237,23
+2011,10,2011-10,Southern & Eastern Europe,Lighting & Candles,2185.09,1584.96,995,44,12
+2011,10,2011-10,Southern & Eastern Europe,Stationery & Wrap,1141.01,35.04,1253,126,19
+2011,10,2011-10,Southern & Eastern Europe,Toys & Games,618.98,0.00,259,41,14
+2011,10,2011-10,UK & Ireland,Bags & Storage,137200.73,13335.17,76295,7075,1234
+2011,10,2011-10,UK & Ireland,Christmas & Seasonal,104036.47,15569.95,78878,6240,997
+2011,10,2011-10,UK & Ireland,Garden & Outdoor,29060.51,4107.60,12205,1267,593
+2011,10,2011-10,UK & Ireland,Gifts & Other,100167.03,11305.21,64682,6541,1288
+2011,10,2011-10,UK & Ireland,Home Decor,200462.52,22234.38,71902,8907,1316
+2011,10,2011-10,UK & Ireland,Jewellery & Fashion,13184.77,3439.74,9976,840,374
+2011,10,2011-10,UK & Ireland,Kitchen & Dining,185429.02,12092.14,76627,11589,1384
+2011,10,2011-10,UK & Ireland,Lighting & Candles,70675.94,23589.64,40884,3244,944
+2011,10,2011-10,UK & Ireland,Stationery & Wrap,56461.33,3934.37,71455,5597,1017
+2011,10,2011-10,UK & Ireland,Toys & Games,41231.97,3326.48,16625,2161,705
+2011,10,2011-10,Western Europe,Bags & Storage,18649.58,1038.68,11600,579,86
+2011,10,2011-10,Western Europe,Christmas & Seasonal,5352.54,880.10,3562,188,53
+2011,10,2011-10,Western Europe,Garden & Outdoor,1263.81,25.46,723,48,23
+2011,10,2011-10,Western Europe,Gifts & Other,11348.42,1221.42,7133,385,92
+2011,10,2011-10,Western Europe,Home Decor,10453.09,1163.44,6443,229,69
+2011,10,2011-10,Western Europe,Jewellery & Fashion,1385.81,159.00,943,34,22
+2011,10,2011-10,Western Europe,Kitchen & Dining,30088.64,2140.26,16097,872,100
+2011,10,2011-10,Western Europe,Lighting & Candles,11651.94,843.72,6138,131,49
+2011,10,2011-10,Western Europe,Stationery & Wrap,9953.14,844.23,11147,394,75
+2011,10,2011-10,Western Europe,Toys & Games,5982.42,408.32,3238,185,57
+2011,11,2011-11,Northern Europe,Bags & Storage,2266.47,99.60,1225,61,16
+2011,11,2011-11,Northern Europe,Christmas & Seasonal,552.05,171.28,429,23,10
+2011,11,2011-11,Northern Europe,Garden & Outdoor,6.00,0.00,6,1,1
+2011,11,2011-11,Northern Europe,Gifts & Other,1398.09,44.20,1309,47,12
+2011,11,2011-11,Northern Europe,Home Decor,2016.77,254.34,1055,56,12
+2011,11,2011-11,Northern Europe,Kitchen & Dining,4743.62,117.36,2174,113,14
+2011,11,2011-11,Northern Europe,Lighting & Candles,1133.55,101.04,853,44,13
+2011,11,2011-11,Northern Europe,Stationery & Wrap,517.00,0.00,626,32,9
+2011,11,2011-11,Northern Europe,Toys & Games,651.99,30.00,281,23,7
+2011,11,2011-11,Rest of World,Bags & Storage,1665.50,169.30,930,23,4
+2011,11,2011-11,Rest of World,Christmas & Seasonal,1051.04,16.56,404,9,3
+2011,11,2011-11,Rest of World,Gifts & Other,1339.36,144.16,576,13,5
+2011,11,2011-11,Rest of World,Home Decor,730.14,99.00,270,6,4
+2011,11,2011-11,Rest of World,Kitchen & Dining,2358.63,360.52,1433,30,4
+2011,11,2011-11,Rest of World,Lighting & Candles,8040.60,1281.12,4440,14,7
+2011,11,2011-11,Rest of World,Stationery & Wrap,724.76,81.80,596,16,3
+2011,11,2011-11,Rest of World,Toys & Games,758.52,94.40,340,15,5
+2011,11,2011-11,Southern & Eastern Europe,Bags & Storage,1670.06,0.00,895,96,21
+2011,11,2011-11,Southern & Eastern Europe,Christmas & Seasonal,1016.33,263.44,794,75,18
+2011,11,2011-11,Southern & Eastern Europe,Garden & Outdoor,305.56,0.00,150,15,10
+2011,11,2011-11,Southern & Eastern Europe,Gifts & Other,1757.86,111.64,1033,101,25
+2011,11,2011-11,Southern & Eastern Europe,Home Decor,1564.08,58.56,641,80,23
+2011,11,2011-11,Southern & Eastern Europe,Jewellery & Fashion,151.13,0.00,81,9,7
+2011,11,2011-11,Southern & Eastern Europe,Kitchen & Dining,7625.47,243.44,2760,245,31
+2011,11,2011-11,Southern & Eastern Europe,Lighting & Candles,663.22,47.04,382,36,15
+2011,11,2011-11,Southern & Eastern Europe,Stationery & Wrap,929.95,115.92,1074,80,18
+2011,11,2011-11,Southern & Eastern Europe,Toys & Games,601.10,0.00,197,41,11
+2011,11,2011-11,UK & Ireland,Bags & Storage,190034.59,7181.93,93052,10298,1640
+2011,11,2011-11,UK & Ireland,Christmas & Seasonal,168336.69,18789.03,101884,8697,1523
+2011,11,2011-11,UK & Ireland,Garden & Outdoor,26716.14,1755.00,13324,1632,758
+2011,11,2011-11,UK & Ireland,Gifts & Other,157063.00,14321.15,88834,10189,1793
+2011,11,2011-11,UK & Ireland,Home Decor,213075.31,13684.92,81048,11410,1732
+2011,11,2011-11,UK & Ireland,Jewellery & Fashion,13227.64,1066.23,9280,1402,471
+2011,11,2011-11,UK & Ireland,Kitchen & Dining,285120.92,24671.94,112520,16510,1904
+2011,11,2011-11,UK & Ireland,Lighting & Candles,131154.80,14126.32,60014,5361,1431
+2011,11,2011-11,UK & Ireland,Stationery & Wrap,83986.35,3978.90,88407,8514,1416
+2011,11,2011-11,UK & Ireland,Toys & Games,43425.40,1575.86,16990,3152,944
+2011,11,2011-11,Western Europe,Bags & Storage,15859.67,1019.88,9311,514,127
+2011,11,2011-11,Western Europe,Christmas & Seasonal,5935.83,906.14,5002,296,74
+2011,11,2011-11,Western Europe,Garden & Outdoor,1583.27,43.92,633,59,32
+2011,11,2011-11,Western Europe,Gifts & Other,10014.91,1105.20,7807,360,110
+2011,11,2011-11,Western Europe,Home Decor,8617.09,588.78,3621,316,78
+2011,11,2011-11,Western Europe,Jewellery & Fashion,878.11,48.00,333,29,20
+2011,11,2011-11,Western Europe,Kitchen & Dining,30120.02,2415.74,15188,927,144
+2011,11,2011-11,Western Europe,Lighting & Candles,8896.47,761.20,4495,201,91
+2011,11,2011-11,Western Europe,Stationery & Wrap,6889.20,299.68,6928,382,94
+2011,11,2011-11,Western Europe,Toys & Games,4941.72,335.20,3327,174,67
+2011,12,2011-12,Northern Europe,Bags & Storage,724.08,192.00,526,14,4
+2011,12,2011-12,Northern Europe,Christmas & Seasonal,13.28,0.00,16,1,1
+2011,12,2011-12,Northern Europe,Gifts & Other,620.42,13.00,684,14,5
+2011,12,2011-12,Northern Europe,Home Decor,728.52,124.80,464,18,2
+2011,12,2011-12,Northern Europe,Kitchen & Dining,1929.18,92.20,802,40,5
+2011,12,2011-12,Northern Europe,Lighting & Candles,280.80,71.28,300,7,4
+2011,12,2011-12,Northern Europe,Stationery & Wrap,135.90,0.00,276,10,4
+2011,12,2011-12,Rest of World,Bags & Storage,102.16,8.64,34,2,2
+2011,12,2011-12,Rest of World,Christmas & Seasonal,20.80,0.00,10,1,1
+2011,12,2011-12,Rest of World,Gifts & Other,104.88,0.00,60,2,1
+2011,12,2011-12,Rest of World,Kitchen & Dining,463.36,0.00,284,20,2
+2011,12,2011-12,Rest of World,Stationery & Wrap,144.12,0.00,192,6,2
+2011,12,2011-12,Rest of World,Toys & Games,49.92,0.00,24,1,1
+2011,12,2011-12,Southern & Eastern Europe,Bags & Storage,367.85,25.92,235,22,8
+2011,12,2011-12,Southern & Eastern Europe,Christmas & Seasonal,102.23,0.00,71,8,3
+2011,12,2011-12,Southern & Eastern Europe,Garden & Outdoor,33.00,40.00,20,2,2
+2011,12,2011-12,Southern & Eastern Europe,Gifts & Other,492.39,260.76,577,26,5
+2011,12,2011-12,Southern & Eastern Europe,Home Decor,708.13,27.72,307,35,6
+2011,12,2011-12,Southern & Eastern Europe,Kitchen & Dining,1025.67,91.64,465,63,8
+2011,12,2011-12,Southern & Eastern Europe,Lighting & Candles,403.96,25.96,169,18,8
+2011,12,2011-12,Southern & Eastern Europe,Stationery & Wrap,129.01,1.92,138,20,4
+2011,12,2011-12,Southern & Eastern Europe,Toys & Games,188.60,0.00,124,10,3
+2011,12,2011-12,UK & Ireland,Bags & Storage,59315.48,9125.36,30588,3055,479
+2011,12,2011-12,UK & Ireland,Christmas & Seasonal,37660.86,4943.82,22941,2193,413
+2011,12,2011-12,UK & Ireland,Garden & Outdoor,10315.26,1515.09,4856,535,205
+2011,12,2011-12,UK & Ireland,Gifts & Other,52055.43,12467.02,32168,3272,538
+2011,12,2011-12,UK & Ireland,Home Decor,79791.20,13520.91,29005,3322,493
+2011,12,2011-12,UK & Ireland,Jewellery & Fashion,6107.22,4141.58,3578,524,127
+2011,12,2011-12,UK & Ireland,Kitchen & Dining,95512.97,18315.35,37542,5490,559
+2011,12,2011-12,UK & Ireland,Lighting & Candles,36805.51,5882.54,19396,1759,444
+2011,12,2011-12,UK & Ireland,Stationery & Wrap,189315.81,4882.60,102918,2550,399
+2011,12,2011-12,UK & Ireland,Toys & Games,11748.21,2596.47,6979,924,272
+2011,12,2011-12,Western Europe,Bags & Storage,4293.02,575.92,2028,146,32
+2011,12,2011-12,Western Europe,Christmas & Seasonal,1098.80,169.72,851,33,16
+2011,12,2011-12,Western Europe,Garden & Outdoor,1004.35,207.46,378,17,7
+2011,12,2011-12,Western Europe,Gifts & Other,2376.26,562.56,1730,84,29
+2011,12,2011-12,Western Europe,Home Decor,1473.37,561.00,699,47,16
+2011,12,2011-12,Western Europe,Jewellery & Fashion,282.27,21.12,293,8,5
+2011,12,2011-12,Western Europe,Kitchen & Dining,7354.29,1243.92,3339,245,35
+2011,12,2011-12,Western Europe,Lighting & Candles,4102.69,555.36,2289,35,16
+2011,12,2011-12,Western Europe,Stationery & Wrap,3447.72,923.12,3872,124,24
+2011,12,2011-12,Western Europe,Toys & Games,1670.27,378.60,1420,51,18
