@@ -16,3 +16,6 @@ derby.log
 metastore_db/
 
 .streamlit/secrets.toml
+
+# local editor/agent config
+.claude/
