@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!-- Project-local Hive 3.1.3 config. scripts/hive_local.py renders it to hive-site.xml with
+     @ROOT@ replaced by the project folder. Embedded Derby metastore + local filesystem + local
+     MapReduce runner, so this HiveServer2 never touches an existing HDFS, YARN or Derby setup. -->
+<configuration>
+  <property><name>javax.jdo.option.ConnectionURL</name>
+    <value>jdbc:derby:;databaseName=@ROOT@/hive_local/metastore_db;create=true</value></property>
+  <property><name>javax.jdo.option.ConnectionDriverName</name>
+    <value>org.apache.derby.jdbc.EmbeddedDriver</value></property>
+  <property><name>hive.metastore.uris</name><value></value></property>
+  <property><name>datanucleus.schema.autoCreateAll</name><value>true</value></property>
+  <property><name>hive.metastore.schema.verification</name><value>false</value></property>
+  <property><name>hive.metastore.warehouse.dir</name><value>file:///@ROOT@/hive_local/warehouse</value></property>
+  <property><name>hive.exec.scratchdir</name><value>@ROOT@/hive_local/scratch</value></property>
+  <property><name>hive.exec.local.scratchdir</name><value>@ROOT@/hive_local/scratch_local</value></property>
+  <property><name>hive.downloaded.resources.dir</name><value>@ROOT@/hive_local/resources</value></property>
+  <property><name>hive.querylog.location</name><value>@ROOT@/hive_local/logs</value></property>
+  <property><name>hive.server2.logging.operation.log.location</name><value>@ROOT@/hive_local/logs/operation</value></property>
+  <property><name>hive.server2.logging.operation.level</name><value>EXECUTION</value></property>
+  <property><name>hive.scratch.dir.permission</name><value>777</value></property>
+
+  <property><name>hive.server2.thrift.port</name><value>10000</value></property>
+  <property><name>hive.server2.thrift.bind.host</name><value>localhost</value></property>
+  <property><name>hive.server2.webui.port</name><value>10002</value></property>
+  <property><name>hive.server2.authentication</name><value>NONE</value></property>
+  <property><name>hive.server2.enable.doAs</name><value>false</value></property>
+
+  <property><name>hive.execution.engine</name><value>mr</value></property>
+  <property><name>hive.exec.mode.local.auto</name><value>false</value></property>
+  <!-- Map-joins build their hash table in a child JVM launched through the bash `hadoop`
+       script, which fails on Windows. Use shuffle (common) joins instead. -->
+  <property><name>hive.auto.convert.join</name><value>false</value></property>
+  <property><name>hive.exec.dynamic.partition</name><value>true</value></property>
+  <property><name>hive.exec.dynamic.partition.mode</name><value>nonstrict</value></property>
+  <property><name>hive.exec.max.dynamic.partitions.pernode</name><value>200</value></property>
+  <property><name>hive.stats.autogather</name><value>false</value></property>
+  <property><name>hive.txn.manager</name><value>org.apache.hadoop.hive.ql.lockmgr.DummyTxnManager</value></property>
+  <property><name>hive.support.concurrency</name><value>false</value></property>
+  <property><name>hive.strict.managed.tables</name><value>false</value></property>
+  <property><name>hive.create.as.insert.only</name><value>false</value></property>
+  <property><name>metastore.create.as.acid</name><value>false</value></property>
+</configuration>

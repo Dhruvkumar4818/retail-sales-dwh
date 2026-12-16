@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!-- Project-local Hadoop config: local filesystem only, no HDFS daemons are used. -->
+<configuration>
+  <property><name>fs.defaultFS</name><value>file:///</value></property>
+  <property><name>hadoop.proxyuser.hive.hosts</name><value>*</value></property>
+  <property><name>hadoop.proxyuser.hive.groups</name><value>*</value></property>
+</configuration>

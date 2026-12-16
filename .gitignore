@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# raw dataset (95 MB) and generated staging files: rebuilt by `make load`
+data/raw/*
+!data/raw/README.md
+data/staging/
+
+# HiveServer2 runtime state (only the config templates are versioned)
+hive_local/*
+!hive_local/conf/
+hive_local/conf/hive-site.xml
+derby.log
+metastore_db/
+
+.streamlit/secrets.toml

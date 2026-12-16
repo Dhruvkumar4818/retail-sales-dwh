@@ -1,0 +1,7 @@
+# Local development (Hive pipeline + tests). Streamlit Cloud only uses requirements.txt.
+-r requirements.txt
+pyhive[hive_pure_sasl]==0.7.0
+thrift
+thrift-sasl
+pure-sasl
+pytest
